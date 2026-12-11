@@ -1,0 +1,334 @@
+{
+ "video_id": "T8IKonjHcu0",
+ "title": "[AST SpaceMobile Podcast] The spectrum story | AST SpaceMobile Explained (Episode 16)",
+ "url": "https://youtu.be/T8IKonjHcu0",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.76,
+   "text": "This is Episode 16 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.76,
+   "duration": 2.0,
+   "text": "The Spectrum Story."
+  },
+  {
+   "start": 6.76,
+   "duration": 4.7,
+   "text": "Radio spectrum is the invisible land that every wireless service is built on."
+  },
+  {
+   "start": 11.46,
+   "duration": 4.8,
+   "text": "And in the race to connect satellites to phones, spectrum may matter even more than satellites."
+  },
+  {
+   "start": 16.26,
+   "duration": 1.5,
+   "text": "Let's see why."
+  },
+  {
+   "start": 17.76,
+   "duration": 1.5,
+   "text": "First, the basics."
+  },
+  {
+   "start": 19.26,
+   "duration": 2.5,
+   "text": "Spectrum is a range of radio frequencies."
+  },
+  {
+   "start": 21.76,
+   "duration": 5.24,
+   "text": "Governments license it, usually in blocks, to specific companies for specific uses."
+  },
+  {
+   "start": 27.0,
+   "duration": 5.26,
+   "text": "Mobile carriers have paid enormous sums for the right to use frequency bands for 4G and 5G."
+  },
+  {
+   "start": 32.26,
+   "duration": 4.0,
+   "text": "Your phone is built to talk on those bands, and only those bands."
+  },
+  {
+   "start": 36.26,
+   "duration": 2.5,
+   "text": "That is the key to direct-to-sell."
+  },
+  {
+   "start": 38.76,
+   "duration": 3.5,
+   "text": "A phone can only receive signals on the frequencies its radio supports."
+  },
+  {
+   "start": 42.26,
+   "duration": 5.0,
+   "text": "So for a satellite to talk to an ordinary phone, it has to use cellular frequencies."
+  },
+  {
+   "start": 47.26,
+   "duration": 3.0,
+   "text": "And that means someone has to hold the license."
+  },
+  {
+   "start": 50.26,
+   "duration": 2.0,
+   "text": "Low-band spectrum is gold here."
+  },
+  {
+   "start": 52.26,
+   "duration": 4.5,
+   "text": "Lower frequencies travel farther and pass through buildings and trees better than higher ones."
+  },
+  {
+   "start": 57.02,
+   "duration": 2.5,
+   "text": "That makes them ideal for reaching a phone from space."
+  },
+  {
+   "start": 59.52,
+   "duration": 4.0,
+   "text": "But low-band is limited, and carriers hold most of it."
+  },
+  {
+   "start": 63.52,
+   "duration": 3.0,
+   "text": "AST has three layers to its spectrum plan."
+  },
+  {
+   "start": 66.52,
+   "duration": 2.5,
+   "text": "Layer 1. Carrier spectrum."
+  },
+  {
+   "start": 69.02,
+   "duration": 4.0,
+   "text": "Partners lend their licensed cellular spectrum to the satellite service."
+  },
+  {
+   "start": 73.02,
+   "duration": 4.5,
+   "text": "In the United States, the FCC created a framework called Supplemental Coverage from Space,"
+  },
+  {
+   "start": 77.52,
+   "duration": 3.5,
+   "text": "which lets carriers extend their terrestrial licenses to satellites."
+  },
+  {
+   "start": 81.28,
+   "duration": 6.0,
+   "text": "In April 2026, the FCC granted AST authorization to provide commercial service in the United States"
+  },
+  {
+   "start": 87.28,
+   "duration": 2.5,
+   "text": "using up to 248 satellites."
+  },
+  {
+   "start": 89.78,
+   "duration": 5.5,
+   "text": "The company says it has access to about 1,150 MHz of low- and mid-band spectrum globally"
+  },
+  {
+   "start": 95.28,
+   "duration": 2.0,
+   "text": "through its operator partners."
+  },
+  {
+   "start": 97.28,
+   "duration": 2.5,
+   "text": "Layer 2. L-band."
+  },
+  {
+   "start": 99.78,
+   "duration": 4.5,
+   "text": "AST agreed to acquire long-term rights to up to 40 MHz of L-band satellite spectrum"
+  },
+  {
+   "start": 104.28,
+   "duration": 2.5,
+   "text": "in the United States and Canada from Legato Networks."
+  },
+  {
+   "start": 106.78,
+   "duration": 4.26,
+   "text": "That spectrum is licensed for satellite use, so it does not depend on a carrier."
+  },
+  {
+   "start": 111.04,
+   "duration": 2.0,
+   "text": "Layer 3. S-band."
+  },
+  {
+   "start": 113.04,
+   "duration": 5.0,
+   "text": "AST agreed to acquire priority rights held under the International Telecommunication Union"
+  },
+  {
+   "start": 118.04,
+   "duration": 4.0,
+   "text": "for 60 MHz of S-band spectrum for about $64 million."
+  },
+  {
+   "start": 122.04,
+   "duration": 4.5,
+   "text": "These rights give a path to use the band in many countries, subject to approval in each one."
+  },
+  {
+   "start": 126.54,
+   "duration": 2.5,
+   "text": "Why does the company want its own spectrum?"
+  },
+  {
+   "start": 129.04,
+   "duration": 4.5,
+   "text": "More spectrum means more capacity, which means higher speeds and more simultaneous users."
+  },
+  {
+   "start": 133.8,
+   "duration": 4.5,
+   "text": "The company has said additional bands support its goal of peak speeds near 200 Mbps,"
+  },
+  {
+   "start": 138.3,
+   "duration": 3.5,
+   "text": "but it is a complicated area and not everything is settled."
+  },
+  {
+   "start": 141.8,
+   "duration": 3.0,
+   "text": "Some of the rights are contested or are still working through regulators."
+  },
+  {
+   "start": 144.8,
+   "duration": 4.5,
+   "text": "A rival, Viasat, argued in court that its Inmarsat rights limit how L-band can be used"
+  },
+  {
+   "start": 149.3,
+   "duration": 3.5,
+   "text": "outside North America, and every country has its own approvals."
+  },
+  {
+   "start": 152.8,
+   "duration": 2.0,
+   "text": "Meanwhile, rivals are moving."
+  },
+  {
+   "start": 154.8,
+   "duration": 4.5,
+   "text": "SpaceX agreed in 2025 to buy spectrum from EchoStar for around $1.7 billion,"
+  },
+  {
+   "start": 159.56,
+   "duration": 4.5,
+   "text": "and in May 2026, AT&T, Verizon, and T-Mobile announced a joint venture"
+  },
+  {
+   "start": 164.06,
+   "duration": 2.0,
+   "text": "to pool spectrum for satellite service."
+  },
+  {
+   "start": 166.06,
+   "duration": 2.5,
+   "text": "How would more spectrum change what you experience?"
+  },
+  {
+   "start": 168.56,
+   "duration": 2.0,
+   "text": "Think of spectrum as road width."
+  },
+  {
+   "start": 170.56,
+   "duration": 3.0,
+   "text": "A narrow road carries few cars, a wide road carries many."
+  },
+  {
+   "start": 173.56,
+   "duration": 3.0,
+   "text": "With more spectrum, each satellite can serve more users at the same time,"
+  },
+  {
+   "start": 176.56,
+   "duration": 2.0,
+   "text": "and each user can get higher speeds."
+  },
+  {
+   "start": 178.56,
+   "duration": 1.5,
+   "text": "There is a trade-off."
+  },
+  {
+   "start": 180.06,
+   "duration": 3.0,
+   "text": "Low-band spectrum reaches phones best, but it is narrow."
+  },
+  {
+   "start": 183.06,
+   "duration": 3.5,
+   "text": "Mid-band spectrum, such as the S-band, is wider, which means more capacity,"
+  },
+  {
+   "start": 186.56,
+   "duration": 3.76,
+   "text": "but it does not penetrate buildings as well, and not every phone supports it."
+  },
+  {
+   "start": 190.32,
+   "duration": 3.5,
+   "text": "A network that can use several bands can pick the best one for each situation."
+  },
+  {
+   "start": 193.82,
+   "duration": 2.5,
+   "text": "Over time, as phone makers add support for more bands,"
+  },
+  {
+   "start": 196.32,
+   "duration": 3.0,
+   "text": "and as regulators approve satellite spectrum country by country,"
+  },
+  {
+   "start": 199.32,
+   "duration": 4.0,
+   "text": "the capacity of the whole system can increase without launching a single new satellite."
+  },
+  {
+   "start": 203.32,
+   "duration": 1.5,
+   "text": "The lesson is simple."
+  },
+  {
+   "start": 204.82,
+   "duration": 2.5,
+   "text": "Satellites get the headlines, but spectrum sets the limit."
+  },
+  {
+   "start": 207.32,
+   "duration": 3.0,
+   "text": "The more spectrum a network can use, the better it can serve you."
+  },
+  {
+   "start": 210.32,
+   "duration": 1.0,
+   "text": "Watch that space."
+  },
+  {
+   "start": 211.32,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 212.32,
+   "duration": 4.76,
+   "text": "This was Episode 16 in the series AST Space Mobile Explained."
+  }
+ ]
+}

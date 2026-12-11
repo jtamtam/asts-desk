@@ -1,0 +1,354 @@
+{
+ "video_id": "Aya9Qz5jCdE",
+ "title": "[AST SpaceMobile Podcast] The scorecard: what to watch | AST SpaceMobile Explained (Episode 30)",
+ "url": "https://youtu.be/Aya9Qz5jCdE",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.56,
+   "text": "This is episode 30 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.56,
+   "duration": 2.74,
+   "text": "The scorecard, what to watch."
+  },
+  {
+   "start": 7.3,
+   "duration": 2.4,
+   "text": "Every story like this needs a scoreboard."
+  },
+  {
+   "start": 9.7,
+   "duration": 4.7,
+   "text": "Otherwise, it is easy to get swept up in headlines and forget what actually matters."
+  },
+  {
+   "start": 14.4,
+   "duration": 2.76,
+   "text": "So here's a scorecard for AST SpaceMobile."
+  },
+  {
+   "start": 17.16,
+   "duration": 4.64,
+   "text": "The milestones that tell you how things are really going and how to follow them."
+  },
+  {
+   "start": 21.8,
+   "duration": 1.96,
+   "text": "One, launch cadence."
+  },
+  {
+   "start": 23.76,
+   "duration": 5.0,
+   "text": "The company says it aims for one to two launches a month on average, using several rockets."
+  },
+  {
+   "start": 28.76,
+   "duration": 2.1,
+   "text": "The number to watch is not announcements."
+  },
+  {
+   "start": 30.86,
+   "duration": 2.9,
+   "text": "It is launches that happen on the date given."
+  },
+  {
+   "start": 33.76,
+   "duration": 2.66,
+   "text": "Two, satellites in service."
+  },
+  {
+   "start": 36.42,
+   "duration": 3.64,
+   "text": "The company has said around 45 satellites give serviceable coverage,"
+  },
+  {
+   "start": 40.06,
+   "duration": 3.4,
+   "text": "about 60 move toward continuous service in the United States,"
+  },
+  {
+   "start": 43.46,
+   "duration": 3.96,
+   "text": "and around 90 for continuous service across its target markets."
+  },
+  {
+   "start": 47.42,
+   "duration": 3.94,
+   "text": "Note that a satellite in orbit is not the same as one carrying customers."
+  },
+  {
+   "start": 51.36,
+   "duration": 3.7,
+   "text": "So look for the number that has finished its checks and is working."
+  },
+  {
+   "start": 55.06,
+   "duration": 2.86,
+   "text": "Three, the start of beta service."
+  },
+  {
+   "start": 57.98,
+   "duration": 4.4,
+   "text": "Carriers have talked about beta programs for select customers and public safety users,"
+  },
+  {
+   "start": 62.38,
+   "duration": 4.24,
+   "text": "when one actually starts and with how many users is a real marker."
+  },
+  {
+   "start": 66.62,
+   "duration": 2.06,
+   "text": "Four, commercial launch."
+  },
+  {
+   "start": 68.68,
+   "duration": 5.04,
+   "text": "This is the day a paying customer can use it through AT&T, Verizon, or another carrier."
+  },
+  {
+   "start": 73.72,
+   "duration": 2.76,
+   "text": "Everything before that is preparation."
+  },
+  {
+   "start": 76.48,
+   "duration": 2.14,
+   "text": "Five, gateways."
+  },
+  {
+   "start": 78.62,
+   "duration": 4.0,
+   "text": "The company reports nearly 50 gateways in various stages of installation."
+  },
+  {
+   "start": 82.62,
+   "duration": 4.16,
+   "text": "What counts is how many are finished and connected to a carrier's network."
+  },
+  {
+   "start": 86.78,
+   "duration": 2.9,
+   "text": "Six, real speeds and quality."
+  },
+  {
+   "start": 89.68,
+   "duration": 4.04,
+   "text": "Peak speeds of nearly 100 megabits per second have been shown on the first generation,"
+  },
+  {
+   "start": 93.72,
+   "duration": 2.32,
+   "text": "with around 200 targeted for the next."
+  },
+  {
+   "start": 96.04,
+   "duration": 4.34,
+   "text": "The real test is typical speed, delay, and drop rates for ordinary users,"
+  },
+  {
+   "start": 100.38,
+   "duration": 4.2,
+   "text": "because carriers will only push a service that does not disappoint customers."
+  },
+  {
+   "start": 104.58,
+   "duration": 2.86,
+   "text": "Seven, spectrum and approvals."
+  },
+  {
+   "start": 107.44,
+   "duration": 4.24,
+   "text": "Watch for the L-band and S-band rights and approvals in each country."
+  },
+  {
+   "start": 111.68,
+   "duration": 3.1,
+   "text": "Some are contested, so each decision matters."
+  },
+  {
+   "start": 114.78,
+   "duration": 2.34,
+   "text": "Eight, Europe and Japan."
+  },
+  {
+   "start": 117.12,
+   "duration": 3.76,
+   "text": "The Vodafone joint venture, SATCOM, plans service across Europe."
+  },
+  {
+   "start": 120.88,
+   "duration": 4.14,
+   "text": "In Japan, the Rakuten venture has been selected for a national program."
+  },
+  {
+   "start": 125.02,
+   "duration": 4.42,
+   "text": "Their launch dates are signposts that the model works outside the United States."
+  },
+  {
+   "start": 129.44,
+   "duration": 1.64,
+   "text": "Nine, government."
+  },
+  {
+   "start": 131.08,
+   "duration": 4.8,
+   "text": "Under the Space Development Agency, there are demonstrations due by the end of 2027."
+  },
+  {
+   "start": 135.88,
+   "duration": 3.44,
+   "text": "And the Missile Defense Agency's SHIELD program is a contract position"
+  },
+  {
+   "start": 139.32,
+   "duration": 2.56,
+   "text": "with no money until task orders are awarded."
+  },
+  {
+   "start": 141.88,
+   "duration": 2.6,
+   "text": "Watch for awards, not just positions."
+  },
+  {
+   "start": 144.48,
+   "duration": 1.5,
+   "text": "Ten, the money."
+  },
+  {
+   "start": 145.98,
+   "duration": 4.4,
+   "text": "The company guided to $150 to $200 million in revenue for 2026,"
+  },
+  {
+   "start": 150.38,
+   "duration": 4.74,
+   "text": "reported a backlog of about $1.3 billion, and holds billions in cash."
+  },
+  {
+   "start": 155.12,
+   "duration": 3.92,
+   "text": "Look at how much of the backlog turns into actual revenue and how fast."
+  },
+  {
+   "start": 159.04,
+   "duration": 1.74,
+   "text": "Eleven, the competition."
+  },
+  {
+   "start": 160.78,
+   "duration": 4.64,
+   "text": "SpaceX has its own direct-to-sell service and a large spectrum purchase from Echostar."
+  },
+  {
+   "start": 165.42,
+   "duration": 3.82,
+   "text": "And the three big United States carriers have a joint venture to pool spectrum."
+  },
+  {
+   "start": 169.24,
+   "duration": 3.08,
+   "text": "How these play out affects every other line on this list."
+  },
+  {
+   "start": 172.32,
+   "duration": 2.12,
+   "text": "How do you keep score honestly?"
+  },
+  {
+   "start": 174.44,
+   "duration": 2.46,
+   "text": "Write down the target and the date when it is announced."
+  },
+  {
+   "start": 176.9,
+   "duration": 1.94,
+   "text": "Then compare it with what happens."
+  },
+  {
+   "start": 178.84,
+   "duration": 4.5,
+   "text": "Slips are normal in space, and the point is to see whether they are small or large."
+  },
+  {
+   "start": 183.34,
+   "duration": 6.44,
+   "text": "Use primary sources, company press releases, SEC filings, FCC filings, and carrier announcements."
+  },
+  {
+   "start": 189.78,
+   "duration": 3.16,
+   "text": "A good rule is to trust the document over the summary."
+  },
+  {
+   "start": 192.94,
+   "duration": 1.96,
+   "text": "A scorecard also keeps you calm."
+  },
+  {
+   "start": 194.9,
+   "duration": 2.3,
+   "text": "A launch delay is a data point, not a verdict."
+  },
+  {
+   "start": 197.2,
+   "duration": 3.58,
+   "text": "And a big announcement is not a result until it shows up in service."
+  },
+  {
+   "start": 200.78,
+   "duration": 2.56,
+   "text": "A simple way to score each item is a traffic light."
+  },
+  {
+   "start": 203.34,
+   "duration": 1.94,
+   "text": "Green, on time or early."
+  },
+  {
+   "start": 205.28,
+   "duration": 3.4,
+   "text": "Amber, a modest slip, a few weeks or a couple of months."
+  },
+  {
+   "start": 208.68,
+   "duration": 3.56,
+   "text": "Red, a major slip or a target that was quietly dropped."
+  },
+  {
+   "start": 212.24,
+   "duration": 3.46,
+   "text": "Do it for every line above and over a year you will have a clear picture,"
+  },
+  {
+   "start": 215.7,
+   "duration": 3.44,
+   "text": "far clearer than any headline, of whether the plan is working."
+  },
+  {
+   "start": 219.14,
+   "duration": 4.54,
+   "text": "The story of AST will be decided by a handful of numbers over a handful of years."
+  },
+  {
+   "start": 223.68,
+   "duration": 1.12,
+   "text": "Keep score."
+  },
+  {
+   "start": 224.8,
+   "duration": 1.04,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 225.84,
+   "duration": 2.96,
+   "text": "This was episode 30 in the series AST Space Mobile Explained."
+  }
+ ]
+}

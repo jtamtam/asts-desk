@@ -1,0 +1,374 @@
+{
+ "video_id": "mk-Dl4ZOBag",
+ "title": "[AST SpaceMobile Podcast] The problem: dead zones | AST SpaceMobile Explained (Episode 3)",
+ "url": "https://youtu.be/mk-Dl4ZOBag",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.5,
+   "text": "This is episode 3 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.5,
+   "duration": 2.5,
+   "text": "The problem, dead zones."
+  },
+  {
+   "start": 7.0,
+   "duration": 1.5,
+   "text": "Look at your phone's coverage map."
+  },
+  {
+   "start": 8.5,
+   "duration": 2.5,
+   "text": "It looks like most of the world is covered."
+  },
+  {
+   "start": 11.0,
+   "duration": 1.0,
+   "text": "It is not."
+  },
+  {
+   "start": 12.0,
+   "duration": 2.0,
+   "text": "The map is drawn around where people live,"
+  },
+  {
+   "start": 14.0,
+   "duration": 2.5,
+   "text": "and even there it has holes."
+  },
+  {
+   "start": 16.5,
+   "duration": 2.0,
+   "text": "Let's start with the big picture."
+  },
+  {
+   "start": 18.5,
+   "duration": 2.5,
+   "text": "According to the International Telecommunication Union,"
+  },
+  {
+   "start": 21.0,
+   "duration": 3.5,
+   "text": "about 6 billion people use the Internet in 2025."
+  },
+  {
+   "start": 24.5,
+   "duration": 3.0,
+   "text": "That leaves roughly 2.2 billion still offline."
+  },
+  {
+   "start": 27.5,
+   "duration": 4.0,
+   "text": "And about 96% of them live in low- and middle-income countries."
+  },
+  {
+   "start": 31.5,
+   "duration": 3.0,
+   "text": "But being offline is not the same as having no coverage."
+  },
+  {
+   "start": 34.5,
+   "duration": 3.5,
+   "text": "The mobile industry body GSMA separates two problems."
+  },
+  {
+   "start": 38.0,
+   "duration": 4.0,
+   "text": "The coverage gap is people who live where there is no mobile broadband signal at all."
+  },
+  {
+   "start": 42.0,
+   "duration": 3.5,
+   "text": "The usage gap is people who live under a signal but do not use it,"
+  },
+  {
+   "start": 45.5,
+   "duration": 3.0,
+   "text": "often because of costs, devices, or skills."
+  },
+  {
+   "start": 48.5,
+   "duration": 5.0,
+   "text": "GSMA's 2025 report puts the coverage gap at about 4% of the world's population."
+  },
+  {
+   "start": 53.5,
+   "duration": 2.5,
+   "text": "The usage gap is roughly 10 times bigger,"
+  },
+  {
+   "start": 56.0,
+   "duration": 3.0,
+   "text": "with around 3 billion people covered but not connected."
+  },
+  {
+   "start": 59.0,
+   "duration": 3.0,
+   "text": "Satellites help with the first problem, the coverage gap."
+  },
+  {
+   "start": 62.0,
+   "duration": 2.0,
+   "text": "Why does it persist?"
+  },
+  {
+   "start": 64.0,
+   "duration": 1.5,
+   "text": "Towers are expensive."
+  },
+  {
+   "start": 65.5,
+   "duration": 5.0,
+   "text": "Each one needs land, power, a way to connect back to the network, and maintenance."
+  },
+  {
+   "start": 70.5,
+   "duration": 3.5,
+   "text": "To cover a remote valley, a forced road, or a stretch of coast,"
+  },
+  {
+   "start": 74.0,
+   "duration": 2.5,
+   "text": "the cost can be far higher than the revenue it brings,"
+  },
+  {
+   "start": 76.5,
+   "duration": 2.0,
+   "text": "so carriers do not build there."
+  },
+  {
+   "start": 78.5,
+   "duration": 3.5,
+   "text": "Then there is the ocean, the polar regions, and mountain and desert terrain,"
+  },
+  {
+   "start": 82.0,
+   "duration": 2.5,
+   "text": "where a tower is physically impractical."
+  },
+  {
+   "start": 84.5,
+   "duration": 2.0,
+   "text": "It happens in rich countries, too."
+  },
+  {
+   "start": 86.5,
+   "duration": 2.5,
+   "text": "T-Mobile and SpaceX describe their satellite service"
+  },
+  {
+   "start": 89.0,
+   "duration": 4.0,
+   "text": "as reaching more than 500,000 square miles of United States territory"
+  },
+  {
+   "start": 93.0,
+   "duration": 2.0,
+   "text": "that ground networks do not cover."
+  },
+  {
+   "start": 95.0,
+   "duration": 3.0,
+   "text": "Now the part the maps hide, gray zones."
+  },
+  {
+   "start": 98.0,
+   "duration": 2.0,
+   "text": "A dead zone is no signal."
+  },
+  {
+   "start": 100.0,
+   "duration": 3.5,
+   "text": "A gray zone is a signal that is there but too weak to use."
+  },
+  {
+   "start": 103.5,
+   "duration": 2.0,
+   "text": "You know it as the one bar problem."
+  },
+  {
+   "start": 105.5,
+   "duration": 5.0,
+   "text": "One bar on the screen, a text that hangs, a call that drops, a page that never loads."
+  },
+  {
+   "start": 110.5,
+   "duration": 4.0,
+   "text": "On the coverage map, that spot counts as covered, so it is never counted as a gap."
+  },
+  {
+   "start": 114.5,
+   "duration": 3.0,
+   "text": "Gray zones sit at the edge of a rural cell,"
+  },
+  {
+   "start": 117.5,
+   "duration": 4.5,
+   "text": "behind a hill, along a long highway, inside thick-walled buildings,"
+  },
+  {
+   "start": 122.0,
+   "duration": 3.0,
+   "text": "and in crowded places where everyone shares one tower."
+  },
+  {
+   "start": 125.0,
+   "duration": 2.0,
+   "text": "A satellite can help here, too."
+  },
+  {
+   "start": 127.0,
+   "duration": 4.5,
+   "text": "If the phone can see a satellite when the tower is too weak, it has a second path."
+  },
+  {
+   "start": 131.5,
+   "duration": 4.0,
+   "text": "It works best outdoors with a view of the sky, so it will not fix the basement."
+  },
+  {
+   "start": 135.5,
+   "duration": 3.5,
+   "text": "And how well it works will depend on when carriers let the phone switch."
+  },
+  {
+   "start": 139.0,
+   "duration": 5.0,
+   "text": "But on a rural road or a trail, it could turn one bar into a connection that works."
+  },
+  {
+   "start": 144.0,
+   "duration": 2.5,
+   "text": "What about satellite options today?"
+  },
+  {
+   "start": 146.5,
+   "duration": 5.0,
+   "text": "Satellite phones work almost anywhere, but they need dedicated hardware and expensive plans."
+  },
+  {
+   "start": 151.5,
+   "duration": 3.5,
+   "text": "Many modern smartphones can send an emergency text through a satellite,"
+  },
+  {
+   "start": 155.0,
+   "duration": 3.0,
+   "text": "which is useful, but it is limited to short messages."
+  },
+  {
+   "start": 158.0,
+   "duration": 3.0,
+   "text": "None of these gives an ordinary phone ordinary service."
+  },
+  {
+   "start": 161.0,
+   "duration": 3.5,
+   "text": "That is the gap AST SpaceMobile is going after."
+  },
+  {
+   "start": 164.5,
+   "duration": 3.5,
+   "text": "The goal is a satellite network that connects to the phone you already have."
+  },
+  {
+   "start": 168.0,
+   "duration": 2.0,
+   "text": "Through the carrier you already pay."
+  },
+  {
+   "start": 170.0,
+   "duration": 4.0,
+   "text": "With real voice, text, and data, not just an emergency button."
+  },
+  {
+   "start": 174.0,
+   "duration": 2.0,
+   "text": "Of course, it does not fix everything."
+  },
+  {
+   "start": 176.0,
+   "duration": 2.0,
+   "text": "But dead zones are not a rounding error."
+  },
+  {
+   "start": 178.0,
+   "duration": 3.5,
+   "text": "They are where people get lost, where emergencies go unreported,"
+  },
+  {
+   "start": 181.5,
+   "duration": 2.0,
+   "text": "and where businesses cannot operate."
+  },
+  {
+   "start": 183.5,
+   "duration": 3.0,
+   "text": "Coverage is not just a rich versus poor question."
+  },
+  {
+   "start": 186.5,
+   "duration": 4.5,
+   "text": "The ITU reports that 5G reaches 84% of people in high-income countries,"
+  },
+  {
+   "start": 191.0,
+   "duration": 2.5,
+   "text": "but only 4% in low-income countries."
+  },
+  {
+   "start": 193.5,
+   "duration": 3.5,
+   "text": "And even in the best-covered countries, dead zones persist,"
+  },
+  {
+   "start": 197.0,
+   "duration": 3.5,
+   "text": "and appear suddenly in disasters when towers lose power or burn."
+  },
+  {
+   "start": 200.5,
+   "duration": 2.0,
+   "text": "The economics are the trap."
+  },
+  {
+   "start": 202.5,
+   "duration": 4.0,
+   "text": "The places with the fewest people are the most expensive per person to cover."
+  },
+  {
+   "start": 206.5,
+   "duration": 2.0,
+   "text": "Satellites change that math."
+  },
+  {
+   "start": 208.5,
+   "duration": 2.5,
+   "text": "Because one satellite covers an enormous area,"
+  },
+  {
+   "start": 211.0,
+   "duration": 3.0,
+   "text": "with no new roads, power lines, or land to buy."
+  },
+  {
+   "start": 214.0,
+   "duration": 2.5,
+   "text": "In the next video, we look at how it actually works."
+  },
+  {
+   "start": 216.5,
+   "duration": 1.5,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 218.0,
+   "duration": 3.0,
+   "text": "This was Episode 3 in the series AST SpaceMobile Explained."
+  }
+ ]
+}

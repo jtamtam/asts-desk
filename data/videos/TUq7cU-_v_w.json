@@ -1,0 +1,339 @@
+{
+ "video_id": "TUq7cU-_v_w",
+ "title": "[AST SpaceMobile Podcast] The BlueWalker 3 test satellite | AST SpaceMobile Explained (Episode 7)",
+ "url": "https://youtu.be/TUq7cU-_v_w",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 7.0,
+   "text": "This is Episode 7 in the series AST SpaceMobile Explained, the BlueWalker 3 test satellite."
+  },
+  {
+   "start": 7.0,
+   "duration": 3.0,
+   "text": "Before you build a fleet, you build a prototype."
+  },
+  {
+   "start": 10.0,
+   "duration": 4.0,
+   "text": "For AST SpaceMobile, that prototype was a satellite called BlueWalker 3."
+  },
+  {
+   "start": 14.0,
+   "duration": 2.0,
+   "text": "It was the second step."
+  },
+  {
+   "start": 16.0,
+   "duration": 6.0,
+   "text": "The first, a small satellite in 2019 that worked like a 4G phone in space, is told in the founding story."
+  },
+  {
+   "start": 22.0,
+   "duration": 5.0,
+   "text": "BlueWalker 3 is the reason everything else in this series is possible."
+  },
+  {
+   "start": 27.0,
+   "duration": 3.0,
+   "text": "BlueWalker 3 launched in September 2022."
+  },
+  {
+   "start": 30.0,
+   "duration": 4.0,
+   "text": "It carried a phased array antenna of about 693 square feet,"
+  },
+  {
+   "start": 34.0,
+   "duration": 5.0,
+   "text": "which at the time made it one of the largest commercial antennas ever put into low Earth orbit."
+  },
+  {
+   "start": 39.0,
+   "duration": 2.0,
+   "text": "It was not meant to be the product."
+  },
+  {
+   "start": 41.0,
+   "duration": 2.0,
+   "text": "It was meant to answer one question."
+  },
+  {
+   "start": 43.0,
+   "duration": 5.0,
+   "text": "Can a very large satellite antenna talk to a completely ordinary phone?"
+  },
+  {
+   "start": 48.0,
+   "duration": 2.0,
+   "text": "The test was demanding."
+  },
+  {
+   "start": 50.0,
+   "duration": 3.0,
+   "text": "The phones were off the shelf with no modifications."
+  },
+  {
+   "start": 54.0,
+   "duration": 4.0,
+   "text": "The satellite was hundreds of kilometers away and moving at orbital speed."
+  },
+  {
+   "start": 58.0,
+   "duration": 5.0,
+   "text": "And the signal had to travel both ways, with a phone transmitting at less than a quarter of a watt."
+  },
+  {
+   "start": 63.0,
+   "duration": 2.0,
+   "text": "Then came the results."
+  },
+  {
+   "start": 65.0,
+   "duration": 2.0,
+   "text": "And they came in steps."
+  },
+  {
+   "start": 67.0,
+   "duration": 6.0,
+   "text": "In April 2023, the company announced what it called the first space-based voice call to a standard smartphone,"
+  },
+  {
+   "start": 73.0,
+   "duration": 3.0,
+   "text": "between Midland, Texas, and Rakuten in Japan."
+  },
+  {
+   "start": 76.0,
+   "duration": 3.0,
+   "text": "In June 2023, a video call followed."
+  },
+  {
+   "start": 79.0,
+   "duration": 7.0,
+   "text": "In September 2023, the company reported a 5G connection with a data rate of 14 megabits per second."
+  },
+  {
+   "start": 86.0,
+   "duration": 2.0,
+   "text": "Why do these firsts matter?"
+  },
+  {
+   "start": 88.0,
+   "duration": 2.0,
+   "text": "Because each one removed a doubt."
+  },
+  {
+   "start": 90.0,
+   "duration": 6.0,
+   "text": "A voice call shows the link works, and that timing can be managed, even with a satellite racing overhead."
+  },
+  {
+   "start": 96.0,
+   "duration": 4.0,
+   "text": "A video call shows there is enough bandwidth for real use."
+  },
+  {
+   "start": 100.0,
+   "duration": 5.0,
+   "text": "A 5G data session shows it is not only a trick for the old networks."
+  },
+  {
+   "start": 105.0,
+   "duration": 2.0,
+   "text": "The test satellite then kept working."
+  },
+  {
+   "start": 107.0,
+   "duration": 3.0,
+   "text": "Carriers used it to test integration with their core networks."
+  },
+  {
+   "start": 110.0,
+   "duration": 2.0,
+   "text": "Government customers used it, too."
+  },
+  {
+   "start": 112.0,
+   "duration": 8.0,
+   "text": "The company has said that successful testing on Blue Walker 3 led to follow-on contract awards from the United States Space Development Agency."
+  },
+  {
+   "start": 120.0,
+   "duration": 3.0,
+   "text": "The satellite became a flying laboratory."
+  },
+  {
+   "start": 123.0,
+   "duration": 2.0,
+   "text": "And it shaped the design of what came next."
+  },
+  {
+   "start": 125.0,
+   "duration": 7.0,
+   "text": "The first commercial satellites, Bluebirds 1 to 5, launched in September 2024, kept the same sized array."
+  },
+  {
+   "start": 132.0,
+   "duration": 6.0,
+   "text": "Then, the next generation design, about 2,400 square feet and 3.5 times the area,"
+  },
+  {
+   "start": 138.0,
+   "duration": 6.0,
+   "text": "built on what the prototype taught the engineers about folding, deploying, and controlling a big array in orbit."
+  },
+  {
+   "start": 144.0,
+   "duration": 2.0,
+   "text": "Here is what to take away."
+  },
+  {
+   "start": 146.0,
+   "duration": 3.0,
+   "text": "Blue Walker 3 was a proof of concept."
+  },
+  {
+   "start": 149.0,
+   "duration": 3.0,
+   "text": "And proofs of concept are not the same as proofs of business."
+  },
+  {
+   "start": 152.0,
+   "duration": 2.0,
+   "text": "A test shows the physics works."
+  },
+  {
+   "start": 154.0,
+   "duration": 6.0,
+   "text": "It does not show that you can build dozens of satellites, launch them on schedule, and serve millions of users at once."
+  },
+  {
+   "start": 160.0,
+   "duration": 2.0,
+   "text": "That is the challenge ahead."
+  },
+  {
+   "start": 162.0,
+   "duration": 2.0,
+   "text": "And later videos cover it."
+  },
+  {
+   "start": 164.0,
+   "duration": 3.0,
+   "text": "But it is worth recognizing how far the idea moved."
+  },
+  {
+   "start": 167.0,
+   "duration": 2.0,
+   "text": "In 2017, it was a claim."
+  },
+  {
+   "start": 169.0,
+   "duration": 3.0,
+   "text": "By 2023, it was a phone call."
+  },
+  {
+   "start": 172.0,
+   "duration": 3.0,
+   "text": "From Texas through space to Japan."
+  },
+  {
+   "start": 175.0,
+   "duration": 2.0,
+   "text": "Why prototype first?"
+  },
+  {
+   "start": 177.0,
+   "duration": 2.0,
+   "text": "In space, mistakes are expensive."
+  },
+  {
+   "start": 179.0,
+   "duration": 2.0,
+   "text": "A satellite cannot be repaired once launched."
+  },
+  {
+   "start": 181.0,
+   "duration": 3.0,
+   "text": "By flying one large test satellite before the fleet,"
+  },
+  {
+   "start": 184.0,
+   "duration": 3.0,
+   "text": "the company could discover problems in unfolding the array,"
+  },
+  {
+   "start": 187.0,
+   "duration": 3.0,
+   "text": "pointing the beams, handling the changing speed of the satellite,"
+  },
+  {
+   "start": 190.0,
+   "duration": 4.0,
+   "text": "and managing interference, with only one satellite at stake."
+  },
+  {
+   "start": 194.0,
+   "duration": 2.0,
+   "text": "It also let partners test their own systems."
+  },
+  {
+   "start": 196.0,
+   "duration": 5.0,
+   "text": "Carriers connected their core networks to the satellite through the company's ground stations."
+  },
+  {
+   "start": 201.0,
+   "duration": 2.0,
+   "text": "Engineers could study how real phones behaved,"
+  },
+  {
+   "start": 203.0,
+   "duration": 4.0,
+   "text": "and how the connection changed as the satellite moved across the sky."
+  },
+  {
+   "start": 207.0,
+   "duration": 4.0,
+   "text": "And it gave the company something just as valuable for fundraising and partnerships."
+  },
+  {
+   "start": 211.0,
+   "duration": 2.0,
+   "text": "Evidence, not just promises."
+  },
+  {
+   "start": 213.0,
+   "duration": 3.0,
+   "text": "When AT&T, Vodafone, and Rockerton signed up,"
+  },
+  {
+   "start": 216.0,
+   "duration": 4.0,
+   "text": "it was in part because they could see real calls on real phones from orbit."
+  },
+  {
+   "start": 220.0,
+   "duration": 5.0,
+   "text": "If you wanted to point to one moment where the idea became credible, this is it."
+  },
+  {
+   "start": 225.0,
+   "duration": 4.0,
+   "text": "One prototype, a set of firsts, and a design that is now being repeated."
+  },
+  {
+   "start": 229.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 230.0,
+   "duration": 4.0,
+   "text": "This was Episode 7 in the series AST Space Mobile Explained."
+  }
+ ]
+}

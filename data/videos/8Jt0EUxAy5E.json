@@ -1,0 +1,229 @@
+{
+ "video_id": "8Jt0EUxAy5E",
+ "title": "[AST official] Building a more connected world with custom ASICs for space",
+ "url": "https://youtu.be/8Jt0EUxAy5E",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 9.8,
+   "text": "It's in our interest to make sure that 5G is available and used in as many places as"
+  },
+  {
+   "start": 9.8,
+   "duration": 1.28,
+   "text": "possible."
+  },
+  {
+   "start": 11.08,
+   "duration": 6.0,
+   "text": "The ambition of AST SpaceMobile is very much in line with that, and they try to bring cellular"
+  },
+  {
+   "start": 17.08,
+   "duration": 6.12,
+   "text": "connectivity to places where it hasn't been before."
+  },
+  {
+   "start": 23.2,
+   "duration": 3.72,
+   "text": "I'm Paul de Bot, I'm general manager of TSMC in Europe."
+  },
+  {
+   "start": 26.92,
+   "duration": 4.12,
+   "text": "TSMC is Taiwan's semiconductor manufacturing company, which is the largest semiconductor"
+  },
+  {
+   "start": 31.04,
+   "duration": 1.2,
+   "text": "foundry in the world."
+  },
+  {
+   "start": 32.24,
+   "duration": 4.28,
+   "text": "We serve some of the largest mobile phone companies, and also companies doing graphics"
+  },
+  {
+   "start": 36.52,
+   "duration": 5.8,
+   "text": "processors, computer CPUs, but also a lot of customers in the automotive space."
+  },
+  {
+   "start": 42.32,
+   "duration": 5.16,
+   "text": "You can hardly find any mobile phone, or PC, or consumer electronic device, or other large"
+  },
+  {
+   "start": 47.48,
+   "duration": 2.88,
+   "text": "electronics device that does not contain a TSMC chip."
+  },
+  {
+   "start": 50.36,
+   "duration": 4.84,
+   "text": "When we first learned about AST SpaceMobile and their idea to connect the unconnected,"
+  },
+  {
+   "start": 55.48,
+   "duration": 5.48,
+   "text": "we quickly followed up with direct meetings between our staff, technical and commercial,"
+  },
+  {
+   "start": 60.96,
+   "duration": 5.04,
+   "text": "with AST to further work out their plans."
+  },
+  {
+   "start": 66.0,
+   "duration": 3.92,
+   "text": "Only a fraction of Earth's surface today has cellular broadband coverage, causing more"
+  },
+  {
+   "start": 69.92,
+   "duration": 4.32,
+   "text": "than 5 billion cellular devices to move in and out of connectivity."
+  },
+  {
+   "start": 74.24,
+   "duration": 4.88,
+   "text": "Meanwhile, roughly half of the world population does not have cellular broadband."
+  },
+  {
+   "start": 79.12,
+   "duration": 5.0,
+   "text": "At AST SpaceMobile, we're building a space-based network to fill connectivity gaps for standard,"
+  },
+  {
+   "start": 84.12,
+   "duration": 3.28,
+   "text": "unmodified mobile phones and other cellular devices."
+  },
+  {
+   "start": 87.4,
+   "duration": 4.76,
+   "text": "We plan to accomplish this by designing commercial satellites, called Bluebirds, that to ordinary"
+  },
+  {
+   "start": 92.16,
+   "duration": 3.92,
+   "text": "phones would seem like ordinary cell towers."
+  },
+  {
+   "start": 96.08,
+   "duration": 2.52,
+   "text": "Connectivity is extremely important for our industry."
+  },
+  {
+   "start": 98.6,
+   "duration": 3.56,
+   "text": "All devices need to be connected nowadays to function well."
+  },
+  {
+   "start": 102.16,
+   "duration": 3.8,
+   "text": "Key to our approach is a powerful yet efficient microchip that would enable connectivity to"
+  },
+  {
+   "start": 105.96,
+   "duration": 3.24,
+   "text": "phones on the ground, from space."
+  },
+  {
+   "start": 109.2,
+   "duration": 4.9,
+   "text": "We intend to take some of TSMC's state-of-the-art, commercially available technologies, and use"
+  },
+  {
+   "start": 114.1,
+   "duration": 3.0,
+   "text": "them to design such a chip and manufacture it for us."
+  },
+  {
+   "start": 117.1,
+   "duration": 3.0,
+   "text": "The Foundry model was created 35 years ago by TSMC."
+  },
+  {
+   "start": 120.1,
+   "duration": 5.8,
+   "text": "In the past, when you wanted to do semiconductors as a company, you needed to build the fat."
+  },
+  {
+   "start": 125.9,
+   "duration": 4.4,
+   "text": "You needed to invest hundreds of millions of dollars to build your own production capacity."
+  },
+  {
+   "start": 130.3,
+   "duration": 7.4,
+   "text": "TSMC provides a full ecosystem of partners that complement our offering with IP blocks,"
+  },
+  {
+   "start": 137.7,
+   "duration": 3.0,
+   "text": "with design services, and also with design tools."
+  },
+  {
+   "start": 140.7,
+   "duration": 5.12,
+   "text": "We have almost 8,000 R&D people that are pushing the boundary and are continuously"
+  },
+  {
+   "start": 145.82,
+   "duration": 4.24,
+   "text": "trying to get more performance, lower power, at a smaller footprint."
+  },
+  {
+   "start": 150.06,
+   "duration": 3.76,
+   "text": "The chips we plan to create for Bluebirds must tolerate the harsh forces of launching"
+  },
+  {
+   "start": 153.82,
+   "duration": 1.24,
+   "text": "on a rocket."
+  },
+  {
+   "start": 155.06,
+   "duration": 4.28,
+   "text": "They also need to weather major swings in temperature and be resilient to space radiation."
+  },
+  {
+   "start": 159.34,
+   "duration": 5.16,
+   "text": "TSMC offers a chip solution that combines fast computing, low power consumption, and"
+  },
+  {
+   "start": 164.5,
+   "duration": 5.24,
+   "text": "high reliability on a mass-produced, relatively low-cost scale, one that our engineers believe"
+  },
+  {
+   "start": 169.78,
+   "duration": 1.8,
+   "text": "can be used in space."
+  },
+  {
+   "start": 171.58,
+   "duration": 4.92,
+   "text": "TSMC wants to innovate, and we'd like to innovate together with AST Space Mobile."
+  },
+  {
+   "start": 176.5,
+   "duration": 4.4,
+   "text": "Therefore, we have all the interest to support their roadmap in the years to come."
+  },
+  {
+   "start": 180.9,
+   "duration": 4.56,
+   "text": "Their ambition to connect the unconnected is very much in line with our vision to get"
+  },
+  {
+   "start": 185.46,
+   "duration": 0.76,
+   "text": "a more connected world."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "video_id": "DYwrLvqpnP0",
+ "title": "[AST official] Telefónica explains how AST SpaceMobile's planned network could promote human connectivity",
+ "url": "https://youtu.be/DYwrLvqpnP0",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 23.0,
+   "text": "Creo que lo que es innovador de la tecnología que es AST SpaceMobile es que los clientes van a utilizar el servicio basado en satélite directamente en los móviles que usan actualmente, sin usar la tecnología móvil de hoy, sino directamente a través del enlace satelital."
+  },
+  {
+   "start": 23.0,
+   "duration": 12.0,
+   "text": "Mi nombre es Andrea Folgueras, soy la CTO de Telefónica en Hispanoamérica. Mi responsabilidad tiene que ver con todas las redes, el IT, la tecnología de la región."
+  },
+  {
+   "start": 36.0,
+   "duration": 21.0,
+   "text": "Telefónica es una de las empresas de telecomunicaciones más grandes del mundo. Operamos en Europa y en Latinoamérica, sirviendo más de 300 millones de accesos. De esos accesos, 110 millones están en nuestra región de Hispanoamérica, en 8 países diferentes, que son México, Venezuela, Colombia, Ecuador, Perú, Chile, Argentina y Uruguay."
+  },
+  {
+   "start": 58.0,
+   "duration": 23.0,
+   "text": "Ofrecemos servicios móviles de 4G y de 5G, también servicios fijos, voz, banda ancha y televisión. Todo esto para clientes de consumo masivo y para los clientes de empresas ofrecemos conectividad también, obviamente fija y móvil, y también ofrecemos servicios de IoT, de cloud, de ciberseguridad y de puestos de trabajo."
+  },
+  {
+   "start": 82.0,
+   "duration": 18.0,
+   "text": "La misión de Telefónica es conectar a las personas, así que desde la tecnología, eso es lo que tratamos de facilitar. Desde el punto de vista de la cobertura celular, hoy cubrimos la mayor parte de la población de la región, pero claramente no cubrimos toda la geografía."
+  },
+  {
+   "start": 101.0,
+   "duration": 14.0,
+   "text": "Para cubrir toda la geografía de la región, sabemos que tenemos que trabajar con otras empresas en modo colaborativo, con soluciones innovadoras, porque la posibilidad de cubrir una geografía completa es algo que una empresa sola no puede hacer."
+  },
+  {
+   "start": 116.0,
+   "duration": 18.0,
+   "text": "En las zonas rurales, para poder conseguir cobertura de datos móviles, tenemos muchos desafíos. Esos desafíos son el de conseguir un sitio, construir una torre, acceder al sitio físicamente, tener disponibilidad de fibra óptica, tener disponibilidad de energía y, por supuesto, un desafío de costos."
+  },
+  {
+   "start": 135.0,
+   "duration": 9.0,
+   "text": "Para resolver este problema, en Telefónica tenemos algo que se llama el Manifiesto Rural, que está basado en tres pilares. Los tres pilares son la innovación, la cooperación y la sostenibilidad."
+  },
+  {
+   "start": 144.0,
+   "duration": 23.0,
+   "text": "Hemos venido hablando con ACT desde hace algunos años, pero hemos empezado a colaborar de la manera más cercana el año pasado. Queremos probar la tecnología que ACT nos provee, nos sirve y es útil para dar cobertura y servicio celular de banda ancha en las zonas rurales de nuestra región."
+  },
+  {
+   "start": 168.0,
+   "duration": 20.0,
+   "text": "Hemos decidido probar la tecnología satelital usando el satélite Blue Walker 3 en dos regiones de Colombia. En esas dos regiones nosotros hoy no tenemos cobertura móvil y lo que queremos probar son las características normales de un servicio móvil, como ser el throughput, la latencia o la disponibilidad."
+  },
+  {
+   "start": 189.0,
+   "duration": 22.0,
+   "text": "Creo que si pudiéramos conseguir la solución que es T-Space Mobile, podríamos cambiar la vida de un montón de personas. Si pienso en negocios, pienso, por ejemplo, en negocios que ocurren en zonas rurales en la región, como la agricultura o la minería, esas compañías podrían beneficiarse enormemente de digitalización y automatización."
+  },
+  {
+   "start": 212.0,
+   "duration": 14.0,
+   "text": "Y si pienso en individuos, pienso en servicios de salud o en contenido de educación o incluso en pequeños emprendedores que venden sus servicios o sus productos, mejor dicho, y podrían venderlos al resto del mundo sin moverse de su localidad."
+  },
+  {
+   "start": 226.0,
+   "duration": 15.0,
+   "text": "Nuestra misión en Telefónica es hacer un mundo más humano conectando la vida de las personas. Básicamente lo que queremos es conectar a la gente, porque lo que creemos en Telefónica es que lo que define la tecnología son las personas y no al revés."
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "video_id": "iydVKzC4YcU",
+ "title": "[AST SpaceMobile Podcast] PNT: positioning, navigation and timing | AST SpaceMobile Explained (Episode 19)",
+ "url": "https://youtu.be/iydVKzC4YcU",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.34,
+   "text": "This is episode 19 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.34,
+   "duration": 4.0,
+   "text": "P&T, Positioning, Navigation, and Timing."
+  },
+  {
+   "start": 8.34,
+   "duration": 4.26,
+   "text": "You use P&T every day, and you probably have never heard the term."
+  },
+  {
+   "start": 12.6,
+   "duration": 3.4,
+   "text": "It stands for Positioning, Navigation, and Timing."
+  },
+  {
+   "start": 16.0,
+   "duration": 3.84,
+   "text": "It is how your phone knows where you are, how a ship finds its course,"
+  },
+  {
+   "start": 19.84,
+   "duration": 4.46,
+   "text": "and how a bank, a power grid, and a cell network keep their clocks in sync."
+  },
+  {
+   "start": 24.3,
+   "duration": 4.9,
+   "text": "And right now, it depends heavily on one system, GPS."
+  },
+  {
+   "start": 29.4,
+   "duration": 1.76,
+   "text": "Let's start with the weakness."
+  },
+  {
+   "start": 31.16,
+   "duration": 3.74,
+   "text": "GPS satellites orbit about 20,000 kilometers up."
+  },
+  {
+   "start": 34.9,
+   "duration": 4.9,
+   "text": "By the time the signal reaches the ground, it is extremely weak, weaker than a whisper."
+  },
+  {
+   "start": 39.8,
+   "duration": 4.14,
+   "text": "That makes it easy to jam, by broadcasting noise on the same frequency,"
+  },
+  {
+   "start": 43.94,
+   "duration": 5.06,
+   "text": "and to spoof, by sending fake signals that make a receiver think it is somewhere else."
+  },
+  {
+   "start": 49.0,
+   "duration": 4.76,
+   "text": "Both are now common in conflict zones, and they have hit shipping and aviation."
+  },
+  {
+   "start": 53.76,
+   "duration": 2.54,
+   "text": "That is why governments are looking for backup."
+  },
+  {
+   "start": 56.3,
+   "duration": 3.16,
+   "text": "One idea is to use satellites in low Earth orbit."
+  },
+  {
+   "start": 59.46,
+   "duration": 6.1,
+   "text": "They are around 20 to 40 times closer, so their signals arrive far stronger and are harder to drown out."
+  },
+  {
+   "start": 65.56,
+   "duration": 3.1,
+   "text": "Iridium already offers a timing and location service,"
+  },
+  {
+   "start": 68.66,
+   "duration": 5.24,
+   "text": "and startups such as Zona Space Systems are building dedicated navigation constellations."
+  },
+  {
+   "start": 73.9,
+   "duration": 2.5,
+   "text": "Where does AST SpaceMobile fit in?"
+  },
+  {
+   "start": 76.4,
+   "duration": 4.14,
+   "text": "Let's be precise, because this is a place where it is easy to over-claim."
+  },
+  {
+   "start": 80.54,
+   "duration": 3.16,
+   "text": "AST is not building a GPS replacement."
+  },
+  {
+   "start": 83.7,
+   "duration": 3.6,
+   "text": "What the company has said in a July 2026 announcement"
+  },
+  {
+   "start": 87.3,
+   "duration": 5.36,
+   "text": "is that it is designing dedicated secure frequency partitions into its large satellite arrays"
+  },
+  {
+   "start": 92.66,
+   "duration": 4.7,
+   "text": "to support tactical over-the-horizon communications, telemetry backhaul,"
+  },
+  {
+   "start": 97.36,
+   "duration": 2.8,
+   "text": "and what it calls alternative PNT data,"
+  },
+  {
+   "start": 100.16,
+   "duration": 5.64,
+   "text": "reaching unmodified military equipment in contested electronic warfare heavy environments."
+  },
+  {
+   "start": 105.8,
+   "duration": 3.4,
+   "text": "That is a short statement, and the details have not been published."
+  },
+  {
+   "start": 109.2,
+   "duration": 1.76,
+   "text": "But we can see the logic."
+  },
+  {
+   "start": 110.96,
+   "duration": 3.0,
+   "text": "A communications network with many satellites in low orbit,"
+  },
+  {
+   "start": 113.96,
+   "duration": 4.54,
+   "text": "strong signals, and precise timing carries the ingredients that navigation needs."
+  },
+  {
+   "start": 118.5,
+   "duration": 5.62,
+   "text": "Researchers are already studying how satellite networks built for phones could also provide positioning,"
+  },
+  {
+   "start": 124.12,
+   "duration": 5.54,
+   "text": "and the standards that govern satellite access to 5G are being developed with positioning in mind."
+  },
+  {
+   "start": 129.66,
+   "duration": 1.36,
+   "text": "What would be the benefit?"
+  },
+  {
+   "start": 131.02,
+   "duration": 1.24,
+   "text": "A backup layer."
+  },
+  {
+   "start": 132.26,
+   "duration": 4.84,
+   "text": "If GPS is jammed, a device that can also use a second source of time and position"
+  },
+  {
+   "start": 137.1,
+   "duration": 2.76,
+   "text": "delivered through its communication link keeps working."
+  },
+  {
+   "start": 139.86,
+   "duration": 2.06,
+   "text": "For militaries, that is critical."
+  },
+  {
+   "start": 141.92,
+   "duration": 3.48,
+   "text": "For civilians, it could protect things like shipping, logistics,"
+  },
+  {
+   "start": 145.4,
+   "duration": 3.36,
+   "text": "and the timing that financial and power networks depend on."
+  },
+  {
+   "start": 148.76,
+   "duration": 1.5,
+   "text": "What are the open questions?"
+  },
+  {
+   "start": 150.26,
+   "duration": 1.66,
+   "text": "How accurate would it be?"
+  },
+  {
+   "start": 151.92,
+   "duration": 3.18,
+   "text": "Is it dedicated to government users or available commercially?"
+  },
+  {
+   "start": 155.1,
+   "duration": 2.2,
+   "text": "How would it be secured against spoofing?"
+  },
+  {
+   "start": 157.3,
+   "duration": 3.4,
+   "text": "And would it need a different receiver or work on a standard device?"
+  },
+  {
+   "start": 160.7,
+   "duration": 1.56,
+   "text": "None of this is public yet."
+  },
+  {
+   "start": 162.26,
+   "duration": 2.6,
+   "text": "It also connects to AST's other government work."
+  },
+  {
+   "start": 164.86,
+   "duration": 5.14,
+   "text": "The company holds contract positions with the Space Development Agency and the Missile Defense Agency,"
+  },
+  {
+   "start": 170.0,
+   "duration": 3.36,
+   "text": "and PNT is the kind of capability those customers prize."
+  },
+  {
+   "start": 173.36,
+   "duration": 2.36,
+   "text": "So treat this as an option, not a product."
+  },
+  {
+   "start": 175.72,
+   "duration": 2.74,
+   "text": "It shows where a communications network can go next,"
+  },
+  {
+   "start": 178.46,
+   "duration": 3.6,
+   "text": "and why governments care about a resilient layer beyond GPS."
+  },
+  {
+   "start": 182.06,
+   "duration": 3.1,
+   "text": "To make it concrete, picture a ship in a contested sea."
+  },
+  {
+   "start": 185.16,
+   "duration": 3.4,
+   "text": "Its GPS receiver is being jammed, and its position drifts."
+  },
+  {
+   "start": 188.56,
+   "duration": 5.0,
+   "text": "If it also has a link to a communications satellite that delivers time and location data from low orbit,"
+  },
+  {
+   "start": 193.62,
+   "duration": 3.54,
+   "text": "the crew can compare the two sources and notice that GPS is wrong."
+  },
+  {
+   "start": 197.16,
+   "duration": 2.1,
+   "text": "That cross-check is worth a lot."
+  },
+  {
+   "start": 199.26,
+   "duration": 4.04,
+   "text": "In the same way, a mobile network that depends on precise timing between towers"
+  },
+  {
+   "start": 203.3,
+   "duration": 3.4,
+   "text": "could use a second source to keep its clocks accurate during an outage."
+  },
+  {
+   "start": 206.7,
+   "duration": 2.6,
+   "text": "These are the kinds of uses that make governments interested,"
+  },
+  {
+   "start": 209.3,
+   "duration": 2.0,
+   "text": "whichever company ends up providing them."
+  },
+  {
+   "start": 211.3,
+   "duration": 4.06,
+   "text": "The takeaway, knowing where you are and exactly when, is infrastructure."
+  },
+  {
+   "start": 215.36,
+   "duration": 2.7,
+   "text": "And more than one satellite network wants to provide it."
+  },
+  {
+   "start": 218.06,
+   "duration": 0.94,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 219.0,
+   "duration": 3.32,
+   "text": "This was Episode 19 in the series AST Space Mobile Explained."
+  }
+ ]
+}

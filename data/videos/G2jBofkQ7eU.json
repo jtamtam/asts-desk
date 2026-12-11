@@ -1,0 +1,429 @@
+{
+ "video_id": "G2jBofkQ7eU",
+ "title": "[AST SpaceMobile Podcast] A world without dead zones: what changes | AST SpaceMobile Explained (Episode 24)",
+ "url": "https://youtu.be/G2jBofkQ7eU",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.0,
+   "text": "This is episode 24 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.0,
+   "duration": 3.0,
+   "text": "A world without dead zones. What changes?"
+  },
+  {
+   "start": 7.0,
+   "duration": 3.0,
+   "text": "Picture a world where no phone ever says no service."
+  },
+  {
+   "start": 10.0,
+   "duration": 2.0,
+   "text": "Not as a promise, but as a fact."
+  },
+  {
+   "start": 12.0,
+   "duration": 2.0,
+   "text": "What actually changes?"
+  },
+  {
+   "start": 14.0,
+   "duration": 3.0,
+   "text": "Let's walk through it, from the personal to the global."
+  },
+  {
+   "start": 17.0,
+   "duration": 2.0,
+   "text": "Start with an ordinary day."
+  },
+  {
+   "start": 19.0,
+   "duration": 2.0,
+   "text": "A drive across a remote state."
+  },
+  {
+   "start": 21.0,
+   "duration": 2.0,
+   "text": "Today you might lose signal for an hour."
+  },
+  {
+   "start": 23.0,
+   "duration": 3.0,
+   "text": "And if you break down, you wait for a passing car."
+  },
+  {
+   "start": 26.0,
+   "duration": 4.0,
+   "text": "In a world without dead zones, you can call for help, share your location,"
+  },
+  {
+   "start": 30.0,
+   "duration": 3.0,
+   "text": "and keep a call going from the first mile to the last."
+  },
+  {
+   "start": 33.0,
+   "duration": 5.0,
+   "text": "Across the United States, more than 500,000 square miles lack ground coverage today,"
+  },
+  {
+   "start": 38.0,
+   "duration": 2.0,
+   "text": "according to the company's building satellite service."
+  },
+  {
+   "start": 40.0,
+   "duration": 2.0,
+   "text": "That is a lot of road."
+  },
+  {
+   "start": 42.0,
+   "duration": 2.0,
+   "text": "Now the outdoors."
+  },
+  {
+   "start": 44.0,
+   "duration": 4.0,
+   "text": "Hikers, climbers, campers, and sailors currently carry special devices,"
+  },
+  {
+   "start": 48.0,
+   "duration": 3.0,
+   "text": "such as satellite messengers for a safety net."
+  },
+  {
+   "start": 51.0,
+   "duration": 4.0,
+   "text": "With satellite service on a normal phone, the safety net comes built in."
+  },
+  {
+   "start": 55.0,
+   "duration": 2.0,
+   "text": "The effect is not only on emergencies."
+  },
+  {
+   "start": 57.0,
+   "duration": 4.0,
+   "text": "It changes how many people feel comfortable going out in the first place."
+  },
+  {
+   "start": 61.0,
+   "duration": 2.0,
+   "text": "Next, work."
+  },
+  {
+   "start": 63.0,
+   "duration": 3.0,
+   "text": "Remote work has mostly meant working from places with decent internet,"
+  },
+  {
+   "start": 66.0,
+   "duration": 2.0,
+   "text": "mainly cities and towns."
+  },
+  {
+   "start": 68.0,
+   "duration": 3.0,
+   "text": "A network with no gaps opens up a different kind of remote work."
+  },
+  {
+   "start": 71.0,
+   "duration": 6.0,
+   "text": "Field engineers, surveyors, geologists, conservation teams, and crews on ships and rigs,"
+  },
+  {
+   "start": 77.0,
+   "duration": 4.0,
+   "text": "all able to send data, take video calls, and file reports from the field."
+  },
+  {
+   "start": 82.0,
+   "duration": 4.0,
+   "text": "And a rancher, farmer, or logger can use the same tools as an office worker."
+  },
+  {
+   "start": 86.0,
+   "duration": 1.0,
+   "text": "Healthcare."
+  },
+  {
+   "start": 87.0,
+   "duration": 2.0,
+   "text": "Telemedicine depends on a connection."
+  },
+  {
+   "start": 89.0,
+   "duration": 3.0,
+   "text": "A nurse in a remote clinic can consult a specialist."
+  },
+  {
+   "start": 92.0,
+   "duration": 4.0,
+   "text": "A paramedic can send vitals to an emergency room while still on the road."
+  },
+  {
+   "start": 96.0,
+   "duration": 4.0,
+   "text": "And in a disaster, patients and doctors are not cut off."
+  },
+  {
+   "start": 100.0,
+   "duration": 2.0,
+   "text": "Education and access."
+  },
+  {
+   "start": 102.0,
+   "duration": 2.0,
+   "text": "For people in places with no coverage,"
+  },
+  {
+   "start": 104.0,
+   "duration": 4.0,
+   "text": "a signal can mean access to information, banking, and services."
+  },
+  {
+   "start": 108.0,
+   "duration": 3.0,
+   "text": "As we saw earlier, satellite will not fix affordability,"
+  },
+  {
+   "start": 111.0,
+   "duration": 3.0,
+   "text": "but it removes the most basic barrier, no signal."
+  },
+  {
+   "start": 114.0,
+   "duration": 2.0,
+   "text": "Business and logistics."
+  },
+  {
+   "start": 116.0,
+   "duration": 3.0,
+   "text": "Fleets, shipments, and equipment can be tracked everywhere."
+  },
+  {
+   "start": 119.0,
+   "duration": 4.0,
+   "text": "Insurers, shippers, and farms get better data,"
+  },
+  {
+   "start": 123.0,
+   "duration": 2.0,
+   "text": "which can reduce loss and waste."
+  },
+  {
+   "start": 125.0,
+   "duration": 2.0,
+   "text": "Governments and security."
+  },
+  {
+   "start": 127.0,
+   "duration": 4.0,
+   "text": "Emergency responders, border agencies, and defense forces"
+  },
+  {
+   "start": 131.0,
+   "duration": 4.0,
+   "text": "can use standard devices in places they could not before."
+  },
+  {
+   "start": 135.0,
+   "duration": 4.0,
+   "text": "And governments gain a resilient backup if ground networks fail."
+  },
+  {
+   "start": 139.0,
+   "duration": 2.0,
+   "text": "Now the other side."
+  },
+  {
+   "start": 141.0,
+   "duration": 2.0,
+   "text": "Always on has costs."
+  },
+  {
+   "start": 143.0,
+   "duration": 3.0,
+   "text": "People may be expected to be reachable everywhere."
+  },
+  {
+   "start": 146.0,
+   "duration": 3.0,
+   "text": "Remote places may lose some of their solitude."
+  },
+  {
+   "start": 149.0,
+   "duration": 3.0,
+   "text": "And a connected wilderness raises questions about privacy,"
+  },
+  {
+   "start": 152.0,
+   "duration": 3.0,
+   "text": "tracking, and who controls the network."
+  },
+  {
+   "start": 155.0,
+   "duration": 2.0,
+   "text": "And the change will not be sudden."
+  },
+  {
+   "start": 157.0,
+   "duration": 2.0,
+   "text": "Coverage will start intermittent,"
+  },
+  {
+   "start": 159.0,
+   "duration": 3.0,
+   "text": "with a text or a call that works where it did not before."
+  },
+  {
+   "start": 162.0,
+   "duration": 3.0,
+   "text": "Speeds will be modest compared with city 5G."
+  },
+  {
+   "start": 165.0,
+   "duration": 2.0,
+   "text": "Prices will be set by carriers."
+  },
+  {
+   "start": 167.0,
+   "duration": 4.0,
+   "text": "Then, step by step, more satellites mean more continuous service."
+  },
+  {
+   "start": 171.0,
+   "duration": 3.0,
+   "text": "So, if you want a single image of the change,"
+  },
+  {
+   "start": 174.0,
+   "duration": 2.0,
+   "text": "it is not a faster phone."
+  },
+  {
+   "start": 176.0,
+   "duration": 3.0,
+   "text": "It is the disappearance of a question you have asked your whole life."
+  },
+  {
+   "start": 179.0,
+   "duration": 2.0,
+   "text": "Do I have a signal here?"
+  },
+  {
+   "start": 181.0,
+   "duration": 2.0,
+   "text": "There is also a quieter effect."
+  },
+  {
+   "start": 183.0,
+   "duration": 2.0,
+   "text": "Planning."
+  },
+  {
+   "start": 185.0,
+   "duration": 2.0,
+   "text": "Today, we schedule around coverage."
+  },
+  {
+   "start": 187.0,
+   "duration": 3.0,
+   "text": "Surveyors wait until they are back at the truck to upload data."
+  },
+  {
+   "start": 190.0,
+   "duration": 3.0,
+   "text": "Delivery drivers lose their route when the signal drops."
+  },
+  {
+   "start": 193.0,
+   "duration": 3.0,
+   "text": "Without dead zones, work becomes continuous."
+  },
+  {
+   "start": 196.0,
+   "duration": 2.0,
+   "text": "Data flows as it is collected."
+  },
+  {
+   "start": 198.0,
+   "duration": 2.0,
+   "text": "Decisions get made on site."
+  },
+  {
+   "start": 200.0,
+   "duration": 2.0,
+   "text": "And mistakes are caught earlier."
+  },
+  {
+   "start": 202.0,
+   "duration": 2.0,
+   "text": "The same goes for families."
+  },
+  {
+   "start": 204.0,
+   "duration": 2.0,
+   "text": "A teenager hiking with friends."
+  },
+  {
+   "start": 206.0,
+   "duration": 2.0,
+   "text": "A parent traveling for work."
+  },
+  {
+   "start": 208.0,
+   "duration": 2.0,
+   "text": "A grandparent living in a rural area."
+  },
+  {
+   "start": 210.0,
+   "duration": 2.0,
+   "text": "All stay in reach."
+  },
+  {
+   "start": 212.0,
+   "duration": 2.0,
+   "text": "That does not make life better in every way,"
+  },
+  {
+   "start": 214.0,
+   "duration": 2.0,
+   "text": "but it removes a source of worry."
+  },
+  {
+   "start": 216.0,
+   "duration": 2.0,
+   "text": "As with any technology,"
+  },
+  {
+   "start": 219.0,
+   "duration": 2.0,
+   "text": "When that question stops mattering,"
+  },
+  {
+   "start": 221.0,
+   "duration": 2.0,
+   "text": "a lot of other things will start to."
+  },
+  {
+   "start": 223.0,
+   "duration": 2.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 225.0,
+   "duration": 2.0,
+   "text": "This was Episode 24 in the series,"
+  },
+  {
+   "start": 227.0,
+   "duration": 2.0,
+   "text": "AST Space Mobile Explained."
+  }
+ ]
+}

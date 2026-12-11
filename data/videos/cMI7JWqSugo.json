@@ -1,0 +1,334 @@
+{
+ "video_id": "cMI7JWqSugo",
+ "title": "[AST SpaceMobile Podcast] The launch plan | AST SpaceMobile Explained (Episode 17)",
+ "url": "https://youtu.be/cMI7JWqSugo",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 5.76,
+   "text": "This is episode 17 in the series AST SpaceMobile Explained, the launch plan."
+  },
+  {
+   "start": 5.76,
+   "duration": 5.28,
+   "text": "A satellite network is a manufacturing and logistics challenge as much as a technology one."
+  },
+  {
+   "start": 11.04,
+   "duration": 6.26,
+   "text": "To serve phones everywhere, AST has to build a lot of very large satellites and get them to orbit."
+  },
+  {
+   "start": 17.3,
+   "duration": 2.84,
+   "text": "Let's look at the plan going forward."
+  },
+  {
+   "start": 20.14,
+   "duration": 1.66,
+   "text": "The big numbers first."
+  },
+  {
+   "start": 21.8,
+   "duration": 7.16,
+   "text": "The company's stated goal is a constellation of around 90 satellites to deliver continuous service across its target markets."
+  },
+  {
+   "start": 29.0,
+   "duration": 6.42,
+   "text": "The FCC has authorized up to 248 satellites for the United States service, which leaves room to grow."
+  },
+  {
+   "start": 35.42,
+   "duration": 2.74,
+   "text": "The company has also described coverage in phases."
+  },
+  {
+   "start": 38.16,
+   "duration": 6.2,
+   "text": "First, non-continuous service as satellites pass overhead, then continuous service as more are added."
+  },
+  {
+   "start": 44.36,
+   "duration": 2.5,
+   "text": "How does the company plan to build them?"
+  },
+  {
+   "start": 46.86,
+   "duration": 5.34,
+   "text": "It is expanding manufacturing in Texas with more than 500,000 square feet of space globally"
+  },
+  {
+   "start": 52.2,
+   "duration": 3.86,
+   "text": "and says it is working toward building around six satellites per month."
+  },
+  {
+   "start": 56.06,
+   "duration": 4.06,
+   "text": "Production is already planned well ahead with satellites in various stages of assembly"
+  },
+  {
+   "start": 60.12,
+   "duration": 4.34,
+   "text": "and a manufacturing line planned through at least Bluebird 46."
+  },
+  {
+   "start": 64.46,
+   "duration": 1.7,
+   "text": "Now launches."
+  },
+  {
+   "start": 66.16,
+   "duration": 4.6,
+   "text": "The satellites are big, so how many fit on a rocket depends on the rocket."
+  },
+  {
+   "start": 70.76,
+   "duration": 4.5,
+   "text": "A SpaceX Falcon 9 can carry three to four of the next generation satellites."
+  },
+  {
+   "start": 75.26,
+   "duration": 3.1,
+   "text": "Blue Origin's New Glenn can carry six to eight."
+  },
+  {
+   "start": 78.36,
+   "duration": 3.3,
+   "text": "India's LVM-3 rocket has carried one."
+  },
+  {
+   "start": 81.66,
+   "duration": 3.06,
+   "text": "The company has multiple launch contracts with different providers"
+  },
+  {
+   "start": 84.72,
+   "duration": 3.84,
+   "text": "and aims for roughly one to two launches a month over time."
+  },
+  {
+   "start": 88.56,
+   "duration": 1.66,
+   "text": "Why use several providers?"
+  },
+  {
+   "start": 90.22,
+   "duration": 2.44,
+   "text": "To avoid depending on a single rocket."
+  },
+  {
+   "start": 92.66,
+   "duration": 2.1,
+   "text": "And this is already proven important."
+  },
+  {
+   "start": 94.76,
+   "duration": 4.16,
+   "text": "In April 2026, a New Glenn launch with an AST satellite on board"
+  },
+  {
+   "start": 98.92,
+   "duration": 5.78,
+   "text": "suffered a second stage problem and left the satellite in an orbit too low to operate, so it was lost."
+  },
+  {
+   "start": 104.7,
+   "duration": 3.32,
+   "text": "Other launches continued, showing why a mixed plan matters."
+  },
+  {
+   "start": 108.02,
+   "duration": 1.54,
+   "text": "What about the timeline?"
+  },
+  {
+   "start": 109.56,
+   "duration": 1.84,
+   "text": "Targets have moved before."
+  },
+  {
+   "start": 111.4,
+   "duration": 6.2,
+   "text": "The company has talked about 45 satellites in orbit by the end of 2026, then early 2027."
+  },
+  {
+   "start": 117.6,
+   "duration": 3.7,
+   "text": "And independent analysts have been skeptical of the fastest schedules."
+  },
+  {
+   "start": 121.3,
+   "duration": 4.8,
+   "text": "The company itself describes around 45 satellites as enough for serviceable coverage"
+  },
+  {
+   "start": 126.1,
+   "duration": 4.7,
+   "text": "and around 60 as a step toward continuous service in the United States."
+  },
+  {
+   "start": 130.8,
+   "duration": 1.6,
+   "text": "What happens after launch?"
+  },
+  {
+   "start": 132.4,
+   "duration": 5.2,
+   "text": "Satellites must unfold their arrays, pass in-orbit testing, and be connected to the network,"
+  },
+  {
+   "start": 137.6,
+   "duration": 1.86,
+   "text": "all before they carry customers."
+  },
+  {
+   "start": 139.46,
+   "duration": 4.6,
+   "text": "And in parallel, the ground gateways and carrier cores need to be ready."
+  },
+  {
+   "start": 144.06,
+   "duration": 2.1,
+   "text": "Why does cadence matter so much?"
+  },
+  {
+   "start": 146.16,
+   "duration": 3.1,
+   "text": "Because coverage depends on how many satellites are overhead."
+  },
+  {
+   "start": 149.26,
+   "duration": 2.2,
+   "text": "With too few, gaps stay long."
+  },
+  {
+   "start": 151.46,
+   "duration": 4.0,
+   "text": "With more, the gaps shrink until the service feels continuous."
+  },
+  {
+   "start": 155.46,
+   "duration": 3.2,
+   "text": "Every launch moves the network closer to that point."
+  },
+  {
+   "start": 158.66,
+   "duration": 2.0,
+   "text": "Financing is part of the plan too."
+  },
+  {
+   "start": 160.66,
+   "duration": 2.3,
+   "text": "The company has raised large amounts of capital,"
+  },
+  {
+   "start": 162.96,
+   "duration": 5.9,
+   "text": "including a $1.15 billion convertible note offering in July 2026 to fund the build."
+  },
+  {
+   "start": 168.86,
+   "duration": 4.1,
+   "text": "And it has mentioned a possible government contribution of up to about $1 billion"
+  },
+  {
+   "start": 172.96,
+   "duration": 2.4,
+   "text": "connected to the Japan venture."
+  },
+  {
+   "start": 175.36,
+   "duration": 1.1,
+   "text": "What to watch?"
+  },
+  {
+   "start": 176.46,
+   "duration": 3.3,
+   "text": "The monthly launch rate, the number of satellites that are operating,"
+  },
+  {
+   "start": 179.76,
+   "duration": 5.2,
+   "text": "when beta service begins, and when coverage moves from intermittent to continuous."
+  },
+  {
+   "start": 184.96,
+   "duration": 2.4,
+   "text": "Let's put a rough picture on the phases."
+  },
+  {
+   "start": 187.36,
+   "duration": 3.8,
+   "text": "Phase one is proof and early service, a small number of satellites,"
+  },
+  {
+   "start": 191.16,
+   "duration": 5.1,
+   "text": "intermittent coverage, and beta users, such as select customers and public safety users."
+  },
+  {
+   "start": 196.26,
+   "duration": 1.9,
+   "text": "Phase two is serviceable coverage,"
+  },
+  {
+   "start": 198.16,
+   "duration": 4.0,
+   "text": "a few dozen satellites, enough that most places see a satellite regularly,"
+  },
+  {
+   "start": 202.16,
+   "duration": 2.1,
+   "text": "with longer waits at the edges."
+  },
+  {
+   "start": 204.26,
+   "duration": 2.0,
+   "text": "Phase three is continuous coverage,"
+  },
+  {
+   "start": 206.26,
+   "duration": 2.9,
+   "text": "around 90 satellites for the markets the company targets,"
+  },
+  {
+   "start": 209.16,
+   "duration": 3.0,
+   "text": "where a satellite is almost always overhead."
+  },
+  {
+   "start": 212.16,
+   "duration": 3.5,
+   "text": "Phase four is capacity growth, more satellites, more spectrum,"
+  },
+  {
+   "start": 215.66,
+   "duration": 4.2,
+   "text": "and next generation chips, raising speed and the number of users."
+  },
+  {
+   "start": 219.86,
+   "duration": 1.1,
+   "text": "The plan is clear."
+  },
+  {
+   "start": 220.96,
+   "duration": 3.4,
+   "text": "The question is whether the factory and the rockets keep pace with it."
+  },
+  {
+   "start": 224.36,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 225.36,
+   "duration": 4.0,
+   "text": "This was Episode 17 in the series AST Space Mobile Explained."
+  }
+ ]
+}

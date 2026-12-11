@@ -1,0 +1,294 @@
+{
+ "video_id": "LDbspg3yKMs",
+ "title": "[AST SpaceMobile Podcast] What it means for developing countries | AST SpaceMobile Explained (Episode 21)",
+ "url": "https://youtu.be/LDbspg3yKMs",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.5,
+   "text": "This is episode 21 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.5,
+   "duration": 3.0,
+   "text": "What it means for developing countries."
+  },
+  {
+   "start": 7.5,
+   "duration": 3.0,
+   "text": "Connectivity is not evenly spread across the world,"
+  },
+  {
+   "start": 10.5,
+   "duration": 5.0,
+   "text": "and the places with the least coverage are often the places where it would change the most."
+  },
+  {
+   "start": 15.5,
+   "duration": 4.0,
+   "text": "So what could a space-based phone network mean for developing countries?"
+  },
+  {
+   "start": 19.5,
+   "duration": 3.5,
+   "text": "Let's look at the numbers, and then at the honest limits."
+  },
+  {
+   "start": 23.0,
+   "duration": 6.5,
+   "text": "The International Telecommunication Union estimates that about 2.2 billion people were still offline in 2025,"
+  },
+  {
+   "start": 29.5,
+   "duration": 4.0,
+   "text": "and 96% of them live in low- and middle-income countries."
+  },
+  {
+   "start": 33.5,
+   "duration": 6.5,
+   "text": "In Sub-Saharan Africa, the GSMA reports that only 27% of the population uses mobile internet."
+  },
+  {
+   "start": 40.0,
+   "duration": 2.0,
+   "text": "But here is the part that is often missed."
+  },
+  {
+   "start": 42.0,
+   "duration": 3.0,
+   "text": "Most of those people are not out of range."
+  },
+  {
+   "start": 45.0,
+   "duration": 6.0,
+   "text": "The GSMA finds that only about 4% of the world's population lives where there is no mobile broadband coverage at all."
+  },
+  {
+   "start": 51.0,
+   "duration": 4.0,
+   "text": "In Sub-Saharan Africa, the coverage gap is around 13%."
+  },
+  {
+   "start": 55.0,
+   "duration": 2.5,
+   "text": "The much larger problem is the usage gap."
+  },
+  {
+   "start": 57.5,
+   "duration": 2.5,
+   "text": "People who are covered but are not using the internet."
+  },
+  {
+   "start": 60.0,
+   "duration": 2.5,
+   "text": "About 60% in that region."
+  },
+  {
+   "start": 62.5,
+   "duration": 4.0,
+   "text": "The main reasons are the cost of data and devices. And skills."
+  },
+  {
+   "start": 66.5,
+   "duration": 2.5,
+   "text": "So where does a satellite help?"
+  },
+  {
+   "start": 69.0,
+   "duration": 4.5,
+   "text": "Mainly with the coverage gap. And it is a big one in absolute terms."
+  },
+  {
+   "start": 73.5,
+   "duration": 7.0,
+   "text": "These are the remote villages, islands, pastoral areas, and border regions where building a tower makes no commercial sense."
+  },
+  {
+   "start": 80.5,
+   "duration": 6.5,
+   "text": "A satellite can cover them without roads, grid power, or fiber, which are often the hardest parts of a rural build."
+  },
+  {
+   "start": 87.0,
+   "duration": 3.5,
+   "text": "How is AST approaching Africa and other emerging markets?"
+  },
+  {
+   "start": 90.5,
+   "duration": 2.0,
+   "text": "Through local operators."
+  },
+  {
+   "start": 92.5,
+   "duration": 3.5,
+   "text": "Vodafone's agreement covers Europe and Africa through 2034."
+  },
+  {
+   "start": 96.0,
+   "duration": 6.0,
+   "text": "Axion Telecom announced a partnership in March 2026 to bring direct-to-device service across its markets,"
+  },
+  {
+   "start": 102.0,
+   "duration": 4.0,
+   "text": "aimed at remote and rural areas, as well as maritime and aviation."
+  },
+  {
+   "start": 106.0,
+   "duration": 4.0,
+   "text": "Vodacom, MTN, and Orange are also on the partner list."
+  },
+  {
+   "start": 110.0,
+   "duration": 6.5,
+   "text": "And the company has integration work underway in Kenya, Nigeria, Senegal, Cote d'Ivoire, and the Philippines."
+  },
+  {
+   "start": 116.5,
+   "duration": 2.0,
+   "text": "As well as India and Brazil."
+  },
+  {
+   "start": 118.5,
+   "duration": 2.5,
+   "text": "Why the operator model matters here."
+  },
+  {
+   "start": 121.0,
+   "duration": 4.0,
+   "text": "People keep their local carrier, their local SIM, and their local payment methods."
+  },
+  {
+   "start": 125.0,
+   "duration": 4.0,
+   "text": "The satellite extends coverage, but the relationship stays local."
+  },
+  {
+   "start": 129.0,
+   "duration": 2.0,
+   "text": "Resilience is the second benefit."
+  },
+  {
+   "start": 131.0,
+   "duration": 4.5,
+   "text": "In many countries, storms and floods regularly take out towers and power."
+  },
+  {
+   "start": 135.5,
+   "duration": 4.0,
+   "text": "A satellite layer gives communities a way to stay connected when the ground network fails."
+  },
+  {
+   "start": 139.5,
+   "duration": 4.5,
+   "text": "Third, it could help carriers reach places that were out of reach for economic reasons."
+  },
+  {
+   "start": 144.0,
+   "duration": 5.0,
+   "text": "For an operator, a satellite can be cheaper than building a new tower in a thinly populated area,"
+  },
+  {
+   "start": 149.0,
+   "duration": 3.0,
+   "text": "and it opens a new group of potential customers."
+  },
+  {
+   "start": 152.0,
+   "duration": 2.0,
+   "text": "Now the limits, because they are real."
+  },
+  {
+   "start": 154.0,
+   "duration": 3.0,
+   "text": "Satellite will not fix the usage gap by itself."
+  },
+  {
+   "start": 157.0,
+   "duration": 5.0,
+   "text": "If data is too expensive or phones are too costly, coverage alone does not connect people."
+  },
+  {
+   "start": 162.0,
+   "duration": 4.0,
+   "text": "Satellite capacity is shared and will be priced above ground service."
+  },
+  {
+   "start": 166.0,
+   "duration": 5.0,
+   "text": "And the network needs enough satellites and gateways before it reaches continuous service, which takes time."
+  },
+  {
+   "start": 171.0,
+   "duration": 4.0,
+   "text": "So the best way to see it is as one tool in a bigger toolbox."
+  },
+  {
+   "start": 175.0,
+   "duration": 4.5,
+   "text": "Fiber, towers, cheaper phones, and affordable plans all matter."
+  },
+  {
+   "start": 179.5,
+   "duration": 2.0,
+   "text": "Space adds the one thing they cannot."
+  },
+  {
+   "start": 181.5,
+   "duration": 3.5,
+   "text": "Reaching everywhere, without building anything on the ground."
+  },
+  {
+   "start": 185.0,
+   "duration": 3.0,
+   "text": "A good example of where this could matter is disaster response."
+  },
+  {
+   "start": 188.0,
+   "duration": 4.0,
+   "text": "Many developing countries face cyclones, floods, and earthquakes."
+  },
+  {
+   "start": 192.0,
+   "duration": 5.0,
+   "text": "When a tower goes down in a remote area, relief teams and families can be cut off for days."
+  },
+  {
+   "start": 197.0,
+   "duration": 5.0,
+   "text": "A satellite layer that works with ordinary phones gives local operators a way to restore basic service quickly,"
+  },
+  {
+   "start": 202.0,
+   "duration": 2.0,
+   "text": "and gives people a way to call for help."
+  },
+  {
+   "start": 204.0,
+   "duration": 5.0,
+   "text": "In this sense, satellite coverage is as much about resilience as it is about reaching new customers."
+  },
+  {
+   "start": 209.0,
+   "duration": 3.0,
+   "text": "For the roughly 300 million people living with no signal at all,"
+  },
+  {
+   "start": 212.0,
+   "duration": 3.0,
+   "text": "that could be the difference between isolation and access."
+  },
+  {
+   "start": 215.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 216.0,
+   "duration": 4.0,
+   "text": "This was episode 21 in the series AST Space Mobile Explained."
+  }
+ ]
+}

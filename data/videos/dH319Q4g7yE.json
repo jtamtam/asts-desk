@@ -1,0 +1,259 @@
+{
+ "video_id": "dH319Q4g7yE",
+ "title": "[AST official] Nokia explains how AST SpaceMobile is designed to provide 4G/5G cellular broadband from orbit",
+ "url": "https://youtu.be/dH319Q4g7yE",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 9.44,
+   "text": "The solution that we are building together with AST SpaceMobile is a great way to cover"
+  },
+  {
+   "start": 9.44,
+   "duration": 1.0,
+   "text": "the planet."
+  },
+  {
+   "start": 10.44,
+   "duration": 5.88,
+   "text": "We're talking about 4G and 5G services without specialized and very expensive device."
+  },
+  {
+   "start": 16.32,
+   "duration": 9.04,
+   "text": "And this is a great way we have to really reduce the digital divide."
+  },
+  {
+   "start": 25.36,
+   "duration": 5.92,
+   "text": "My name is Giuseppe Targia, I'm a Vice President of Nokia and I'm heading a unit that's responsible"
+  },
+  {
+   "start": 31.28,
+   "duration": 5.0,
+   "text": "for micro technology, femto technology, and building customized solutions."
+  },
+  {
+   "start": 36.28,
+   "duration": 3.76,
+   "text": "Everybody knows Nokia as a mobile device provider."
+  },
+  {
+   "start": 40.04,
+   "duration": 2.2,
+   "text": "That's actually only part of the history of Nokia."
+  },
+  {
+   "start": 42.24,
+   "duration": 7.36,
+   "text": "In 2014, the Nokia sold mobile device division and decided focusing on building network for"
+  },
+  {
+   "start": 49.6,
+   "duration": 3.36,
+   "text": "fixed mobile operators and cloud networks."
+  },
+  {
+   "start": 52.96,
+   "duration": 5.88,
+   "text": "What we're doing today is building network for service provider, for enterprise, for"
+  },
+  {
+   "start": 58.84,
+   "duration": 1.0,
+   "text": "industry."
+  },
+  {
+   "start": 59.84,
+   "duration": 7.6,
+   "text": "And we are committed to build critical network with innovative technology."
+  },
+  {
+   "start": 67.44,
+   "duration": 4.0,
+   "text": "The future of the network is to provide more and more services to the user and provide"
+  },
+  {
+   "start": 71.44,
+   "duration": 2.28,
+   "text": "services to more and more users."
+  },
+  {
+   "start": 73.72,
+   "duration": 4.36,
+   "text": "And this is where AST SpaceMobile can make the difference because it's building a technology"
+  },
+  {
+   "start": 78.08,
+   "duration": 3.2,
+   "text": "that could provide services all over the world."
+  },
+  {
+   "start": 81.6,
+   "duration": 4.12,
+   "text": "It's still possible today to connect to a satellite but require specialized and very"
+  },
+  {
+   "start": 85.72,
+   "duration": 1.28,
+   "text": "expensive device."
+  },
+  {
+   "start": 87.0,
+   "duration": 3.8,
+   "text": "So this will not allow all the people to be able to be connected."
+  },
+  {
+   "start": 90.8,
+   "duration": 3.4,
+   "text": "And that's a major difference AST is introducing."
+  },
+  {
+   "start": 94.2,
+   "duration": 2.16,
+   "text": "You can use any mobile phone."
+  },
+  {
+   "start": 96.36,
+   "duration": 4.72,
+   "text": "So when we start working two years ago, the first question we ask ourselves is, does it"
+  },
+  {
+   "start": 101.08,
+   "duration": 1.36,
+   "text": "really work?"
+  },
+  {
+   "start": 102.44,
+   "duration": 5.68,
+   "text": "Because to make normal telephone working with a satellite is something unique that has never"
+  },
+  {
+   "start": 108.12,
+   "duration": 1.72,
+   "text": "been done so far."
+  },
+  {
+   "start": 109.92,
+   "duration": 4.56,
+   "text": "And from the theoretical analysis done by my team, by the Bell Labs team, it looks like"
+  },
+  {
+   "start": 114.48,
+   "duration": 1.76,
+   "text": "really, it can work."
+  },
+  {
+   "start": 116.24,
+   "duration": 5.64,
+   "text": "The great innovation is to make this exactly, from the user's perspective, identical to"
+  },
+  {
+   "start": 121.88,
+   "duration": 1.32,
+   "text": "a terrestrial network."
+  },
+  {
+   "start": 123.2,
+   "duration": 3.12,
+   "text": "The user will not realize that it's connected to a satellite."
+  },
+  {
+   "start": 126.32,
+   "duration": 5.12,
+   "text": "It just will get coverage where there is no coverage from a terrestrial network."
+  },
+  {
+   "start": 131.44,
+   "duration": 6.72,
+   "text": "The way the AST network will work is exactly the same that a normal terrestrial network"
+  },
+  {
+   "start": 138.16,
+   "duration": 1.0,
+   "text": "works."
+  },
+  {
+   "start": 139.48,
+   "duration": 4.16,
+   "text": "You have an antenna, you have a base station, and then you have the core of the network."
+  },
+  {
+   "start": 143.64,
+   "duration": 5.48,
+   "text": "AST is building an antenna and a radio head that is up to the sky in the satellite."
+  },
+  {
+   "start": 149.12,
+   "duration": 3.72,
+   "text": "And we are building a baseband that is connected to the radio head."
+  },
+  {
+   "start": 152.84,
+   "duration": 4.08,
+   "text": "We took the best class technology we have for building a baseband."
+  },
+  {
+   "start": 156.92,
+   "duration": 5.52,
+   "text": "We customized the software to cope with some of the challenges that you have in a non-terrestrial"
+  },
+  {
+   "start": 162.44,
+   "duration": 6.32,
+   "text": "network, like the round trip time or the size of the cell or the Doppler effect."
+  },
+  {
+   "start": 170.16,
+   "duration": 7.0,
+   "text": "The collaboration between AST and Nokia is a perfect combination between a company that"
+  },
+  {
+   "start": 177.16,
+   "duration": 5.32,
+   "text": "is building an innovative solution at the edge of the science and a company like Nokia"
+  },
+  {
+   "start": 182.48,
+   "duration": 7.32,
+   "text": "that has a very long history in developing innovation for telecommunication."
+  },
+  {
+   "start": 189.8,
+   "duration": 4.8,
+   "text": "To be connected is very important already today, but it will be even more important"
+  },
+  {
+   "start": 194.6,
+   "duration": 1.0,
+   "text": "in the future."
+  },
+  {
+   "start": 195.6,
+   "duration": 4.76,
+   "text": "If you think of the metaverse, it will not be important where you are, it will be important"
+  },
+  {
+   "start": 200.36,
+   "duration": 2.52,
+   "text": "if you are connected to the digital world or not."
+  },
+  {
+   "start": 202.88,
+   "duration": 3.48,
+   "text": "At Nokia, we are committed to connect the unconnected."
+  },
+  {
+   "start": 206.36,
+   "duration": 5.56,
+   "text": "An only solution like AST SpaceMobile can actually allow everybody in the world to be"
+  },
+  {
+   "start": 211.92,
+   "duration": 1.36,
+   "text": "connected to the digital world."
+  }
+ ]
+}

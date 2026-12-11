@@ -1,0 +1,224 @@
+{
+ "video_id": "1Gp9P4xDBFU",
+ "title": "[AST SpaceMobile Podcast] Who Launches AST SpaceMobile? Falcon 9, New Glenn and India | Space Connectivity Explained #17",
+ "url": "https://youtu.be/1Gp9P4xDBFU",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.0,
+   "text": "This is Episode 17 in the series Space Connectivity Explained."
+  },
+  {
+   "start": 4.0,
+   "duration": 3.5,
+   "text": "Launch Providers. Who actually gets AST to orbit?"
+  },
+  {
+   "start": 7.5,
+   "duration": 3.0,
+   "text": "A satellite is only as useful as the rocket that carries it."
+  },
+  {
+   "start": 10.5,
+   "duration": 4.5,
+   "text": "For AST SpaceMobile, launch is both the biggest opportunity and the biggest headache."
+  },
+  {
+   "start": 15.0,
+   "duration": 3.5,
+   "text": "Today, we look at who actually gets these giant satellites to orbit."
+  },
+  {
+   "start": 18.5,
+   "duration": 3.5,
+   "text": "Start with a simple fact. AST satellites are large."
+  },
+  {
+   "start": 22.0,
+   "duration": 5.0,
+   "text": "A rocket must have a big enough fairing, the nose cone, and enough power to lift several tons."
+  },
+  {
+   "start": 27.0,
+   "duration": 2.0,
+   "text": "Not many rockets qualify."
+  },
+  {
+   "start": 29.0,
+   "duration": 7.0,
+   "text": "The first Bluebird satellites, numbers 1 to 5, launched together on a SpaceX Falcon 9 on the 12th of September 2024."
+  },
+  {
+   "start": 36.0,
+   "duration": 4.0,
+   "text": "Yes, the company that builds Starlink also launches the competition."
+  },
+  {
+   "start": 40.0,
+   "duration": 6.0,
+   "text": "SpaceX sells launch services to nearly everyone because it flies more often and cheaper than almost anyone else."
+  },
+  {
+   "start": 46.0,
+   "duration": 4.5,
+   "text": "For the larger Block 2 satellites, reports say a Falcon 9 can carry 3 to 4 at a time."
+  },
+  {
+   "start": 50.5,
+   "duration": 4.0,
+   "text": "A bigger rocket, Blue Origin's New Glenn, can carry 6 to 8."
+  },
+  {
+   "start": 54.5,
+   "duration": 3.5,
+   "text": "New Glenn has a very large fairing, which is why it matters to AST."
+  },
+  {
+   "start": 58.0,
+   "duration": 4.5,
+   "text": "Bluebird 6 flew from India on a rocket from the Indian Space Research Organization,"
+  },
+  {
+   "start": 62.5,
+   "duration": 3.5,
+   "text": "showing that AST was willing to look for capacity wherever it exists."
+  },
+  {
+   "start": 66.0,
+   "duration": 2.0,
+   "text": "Why not use only one provider?"
+  },
+  {
+   "start": 68.0,
+   "duration": 4.0,
+   "text": "Because launch is a bottleneck, and putting all your eggs in one rocket is risky."
+  },
+  {
+   "start": 72.0,
+   "duration": 3.5,
+   "text": "Rockets sometimes fail, get grounded, or slip their schedules."
+  },
+  {
+   "start": 75.5,
+   "duration": 5.0,
+   "text": "In April 2026, Bluebird 7 was lost after a problem with the second stage of a New Glenn."
+  },
+  {
+   "start": 80.5,
+   "duration": 5.0,
+   "text": "That was a painful reminder that a lost satellite is months of work and tens of millions of dollars gone,"
+  },
+  {
+   "start": 85.5,
+   "duration": 2.0,
+   "text": "though insurance may cover part of it."
+  },
+  {
+   "start": 88.0,
+   "duration": 2.0,
+   "text": "There is also the competitor angle."
+  },
+  {
+   "start": 90.0,
+   "duration": 2.5,
+   "text": "Relying on SpaceX means paying a rival for launch."
+  },
+  {
+   "start": 92.5,
+   "duration": 4.5,
+   "text": "SpaceX has said it treats customers fairly, but the dependency makes executives uneasy."
+  },
+  {
+   "start": 97.0,
+   "duration": 1.5,
+   "text": "What about the cost?"
+  },
+  {
+   "start": 98.5,
+   "duration": 2.5,
+   "text": "Launch is part of the cost of every satellite."
+  },
+  {
+   "start": 101.0,
+   "duration": 3.0,
+   "text": "The more satellites a rocket carries, the cheaper each one is to launch."
+  },
+  {
+   "start": 104.0,
+   "duration": 3.5,
+   "text": "That is why a New Glenn's size helps, and why fairings matter."
+  },
+  {
+   "start": 107.5,
+   "duration": 1.5,
+   "text": "Think about the pace."
+  },
+  {
+   "start": 109.0,
+   "duration": 4.5,
+   "text": "The company has talked about one to two launches a month once production ramps up."
+  },
+  {
+   "start": 113.5,
+   "duration": 4.0,
+   "text": "To do that, it needs reliable partners and spare capacity."
+  },
+  {
+   "start": 117.5,
+   "duration": 1.0,
+   "text": "What to watch?"
+  },
+  {
+   "start": 118.5,
+   "duration": 2.0,
+   "text": "Launch schedules and delays."
+  },
+  {
+   "start": 120.5,
+   "duration": 3.0,
+   "text": "The return to flight of any rocket after an anomaly."
+  },
+  {
+   "start": 123.5,
+   "duration": 2.0,
+   "text": "New providers entering the list."
+  },
+  {
+   "start": 125.5,
+   "duration": 2.5,
+   "text": "And insurance coverage after losses."
+  },
+  {
+   "start": 128.0,
+   "duration": 1.0,
+   "text": "The key idea?"
+  },
+  {
+   "start": 129.0,
+   "duration": 2.5,
+   "text": "Building the satellite is half the work."
+  },
+  {
+   "start": 131.5,
+   "duration": 3.5,
+   "text": "Getting it up, repeatedly and on schedule, is the other half."
+  },
+  {
+   "start": 135.0,
+   "duration": 3.0,
+   "text": "And it is not something AST controls alone."
+  },
+  {
+   "start": 138.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 139.0,
+   "duration": 3.5,
+   "text": "This was episode 17 in the series Space Connectivity Explained."
+  }
+ ]
+}

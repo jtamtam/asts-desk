@@ -1,0 +1,539 @@
+{
+ "video_id": "4im7G_-U21E",
+ "title": "[AST SpaceMobile Podcast] AST vs SpaceX direct-to-cell | AST SpaceMobile Explained (Episode 12)",
+ "url": "https://youtu.be/4im7G_-U21E",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 3.76,
+   "text": "This is episode 12 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 3.76,
+   "duration": 2.6,
+   "text": "AST versus SpaceX direct-to-sell."
+  },
+  {
+   "start": 6.36,
+   "duration": 2.88,
+   "text": "Two companies are racing to put cell service in the sky."
+  },
+  {
+   "start": 9.24,
+   "duration": 2.24,
+   "text": "SpaceX, with its Starlink direct-to-sell,"
+  },
+  {
+   "start": 11.48,
+   "duration": 1.68,
+   "text": "and AST SpaceMobile."
+  },
+  {
+   "start": 13.16,
+   "duration": 0.96,
+   "text": "They share a goal."
+  },
+  {
+   "start": 14.12,
+   "duration": 2.24,
+   "text": "They differ in almost everything else."
+  },
+  {
+   "start": 16.36,
+   "duration": 1.68,
+   "text": "Let's compare them fairly."
+  },
+  {
+   "start": 18.04,
+   "duration": 1.4,
+   "text": "Strategy first."
+  },
+  {
+   "start": 19.44,
+   "duration": 1.64,
+   "text": "SpaceX is vertically integrated."
+  },
+  {
+   "start": 21.08,
+   "duration": 2.0,
+   "text": "It builds its satellites, owns its rockets,"
+  },
+  {
+   "start": 23.08,
+   "duration": 1.64,
+   "text": "and sells through carrier partners."
+  },
+  {
+   "start": 24.72,
+   "duration": 2.52,
+   "text": "In the United States, T-Mobile is the partner."
+  },
+  {
+   "start": 27.24,
+   "duration": 1.6,
+   "text": "AST is partnership-based."
+  },
+  {
+   "start": 28.88,
+   "duration": 1.12,
+   "text": "It builds satellites,"
+  },
+  {
+   "start": 30.0,
+   "duration": 2.4,
+   "text": "but depends on carriers for Spectrum and customers."
+  },
+  {
+   "start": 32.4,
+   "duration": 2.76,
+   "text": "AT&T and Verizon are its main partners."
+  },
+  {
+   "start": 35.16,
+   "duration": 1.36,
+   "text": "Satellite design."
+  },
+  {
+   "start": 36.52,
+   "duration": 1.92,
+   "text": "SpaceX uses many smaller satellites,"
+  },
+  {
+   "start": 38.44,
+   "duration": 2.52,
+   "text": "each with an antenna of roughly 25 square meters,"
+  },
+  {
+   "start": 40.96,
+   "duration": 1.8,
+   "text": "according to independent trackers."
+  },
+  {
+   "start": 42.76,
+   "duration": 1.8,
+   "text": "AST uses fewer larger ones,"
+  },
+  {
+   "start": 44.56,
+   "duration": 2.28,
+   "text": "with a raise of about 2,400 square feet,"
+  },
+  {
+   "start": 46.84,
+   "duration": 2.16,
+   "text": "which is around 220 square meters."
+  },
+  {
+   "start": 49.0,
+   "duration": 1.0,
+   "text": "Different bets."
+  },
+  {
+   "start": 50.0,
+   "duration": 1.88,
+   "text": "One wins on numbers and speed to launch."
+  },
+  {
+   "start": 51.88,
+   "duration": 2.8,
+   "text": "The other aims to win on capacity per satellite."
+  },
+  {
+   "start": 54.68,
+   "duration": 0.96,
+   "text": "Launch."
+  },
+  {
+   "start": 55.64,
+   "duration": 2.16,
+   "text": "This is where SpaceX has a huge advantage."
+  },
+  {
+   "start": 57.8,
+   "duration": 1.16,
+   "text": "It owns the rockets,"
+  },
+  {
+   "start": 58.96,
+   "duration": 2.84,
+   "text": "and it has launched hundreds of direct-to-sell satellites."
+  },
+  {
+   "start": 61.8,
+   "duration": 2.84,
+   "text": "AST buys launches from SpaceX, Blue Origin, and others,"
+  },
+  {
+   "start": 64.64,
+   "duration": 1.48,
+   "text": "which creates schedule risk."
+  },
+  {
+   "start": 66.12,
+   "duration": 3.2,
+   "text": "In April 2026, a New Glenn launch carrying an AST satellite"
+  },
+  {
+   "start": 69.32,
+   "duration": 2.68,
+   "text": "ended in the wrong orbit because of a second-stage problem,"
+  },
+  {
+   "start": 72.0,
+   "duration": 1.92,
+   "text": "and the satellite was lost."
+  },
+  {
+   "start": 73.92,
+   "duration": 0.92,
+   "text": "Service."
+  },
+  {
+   "start": 74.84,
+   "duration": 3.32,
+   "text": "SpaceX launched text messaging with T-Mobile in July 2025,"
+  },
+  {
+   "start": 78.16,
+   "duration": 1.76,
+   "text": "with data added later that year."
+  },
+  {
+   "start": 79.92,
+   "duration": 1.28,
+   "text": "AST has been in testing,"
+  },
+  {
+   "start": 81.2,
+   "duration": 2.28,
+   "text": "and plans beta service with AT&T and Verizon"
+  },
+  {
+   "start": 83.48,
+   "duration": 2.64,
+   "text": "with coverage that is not continuous at first."
+  },
+  {
+   "start": 86.12,
+   "duration": 1.48,
+   "text": "Speed and capacity."
+  },
+  {
+   "start": 87.6,
+   "duration": 1.84,
+   "text": "This is where the designs diverge."
+  },
+  {
+   "start": 89.44,
+   "duration": 1.44,
+   "text": "Current Starlink direct-to-sell data"
+  },
+  {
+   "start": 90.88,
+   "duration": 2.6,
+   "text": "is described by independent trackers as limited."
+  },
+  {
+   "start": 93.48,
+   "duration": 1.6,
+   "text": "AST's pitch is broadband."
+  },
+  {
+   "start": 95.08,
+   "duration": 1.92,
+   "text": "Nearly 100 megabits per second peak"
+  },
+  {
+   "start": 97.0,
+   "duration": 1.8,
+   "text": "shown on its first-generation satellites,"
+  },
+  {
+   "start": 98.8,
+   "duration": 2.16,
+   "text": "and about 200 targeted for the next."
+  },
+  {
+   "start": 100.96,
+   "duration": 1.08,
+   "text": "Those are peak figures,"
+  },
+  {
+   "start": 102.04,
+   "duration": 1.12,
+   "text": "and neither side has proven"
+  },
+  {
+   "start": 103.16,
+   "duration": 2.24,
+   "text": "what typical users get at scale."
+  },
+  {
+   "start": 105.4,
+   "duration": 1.08,
+   "text": "Spectrum."
+  },
+  {
+   "start": 106.48,
+   "duration": 2.28,
+   "text": "SpaceX started with T-Mobile's mid-band Spectrum."
+  },
+  {
+   "start": 108.76,
+   "duration": 3.32,
+   "text": "In 2025, it agreed to buy Spectrum from EchoStar"
+  },
+  {
+   "start": 112.08,
+   "duration": 2.24,
+   "text": "for around $17 billion,"
+  },
+  {
+   "start": 114.32,
+   "duration": 2.4,
+   "text": "aimed at much higher speeds in the future."
+  },
+  {
+   "start": 116.72,
+   "duration": 2.48,
+   "text": "AST uses carriers' low-band Spectrum"
+  },
+  {
+   "start": 119.2,
+   "duration": 2.6,
+   "text": "and has been assembling its own satellite Spectrum,"
+  },
+  {
+   "start": 121.8,
+   "duration": 3.68,
+   "text": "including S-band priority rights and L-band access."
+  },
+  {
+   "start": 125.48,
+   "duration": 1.16,
+   "text": "Customers."
+  },
+  {
+   "start": 126.64,
+   "duration": 2.8,
+   "text": "In the United States, the landscape is splitting."
+  },
+  {
+   "start": 129.44,
+   "duration": 2.88,
+   "text": "AT&T and Verizon are lined up with AST."
+  },
+  {
+   "start": 132.32,
+   "duration": 1.88,
+   "text": "T-Mobile is with SpaceX."
+  },
+  {
+   "start": 134.2,
+   "duration": 3.28,
+   "text": "In May 2026, the three carriers announced a joint venture"
+  },
+  {
+   "start": 137.48,
+   "duration": 3.0,
+   "text": "to pool Spectrum for satellite direct-to-device service,"
+  },
+  {
+   "start": 140.48,
+   "duration": 1.84,
+   "text": "while keeping their existing partners."
+  },
+  {
+   "start": 142.32,
+   "duration": 1.48,
+   "text": "So who has the edge?"
+  },
+  {
+   "start": 143.8,
+   "duration": 2.08,
+   "text": "SpaceX leads on launch capability,"
+  },
+  {
+   "start": 145.88,
+   "duration": 1.96,
+   "text": "scale, and speed of deployment."
+  },
+  {
+   "start": 147.84,
+   "duration": 4.0,
+   "text": "AST's edge is the claim of broadband capacity per satellite,"
+  },
+  {
+   "start": 151.84,
+   "duration": 1.16,
+   "text": "plus the support of two"
+  },
+  {
+   "start": 153.0,
+   "duration": 2.44,
+   "text": "of the three big United States carriers."
+  },
+  {
+   "start": 155.44,
+   "duration": 1.12,
+   "text": "What to watch."
+  },
+  {
+   "start": 156.56,
+   "duration": 1.44,
+   "text": "Real-world speeds."
+  },
+  {
+   "start": 158.0,
+   "duration": 1.8,
+   "text": "How fast AST can launch,"
+  },
+  {
+   "start": 159.8,
+   "duration": 2.48,
+   "text": "how SpaceX's next generation performs,"
+  },
+  {
+   "start": 162.28,
+   "duration": 2.6,
+   "text": "and what the carriers do with pooled Spectrum."
+  },
+  {
+   "start": 164.88,
+   "duration": 3.12,
+   "text": "Here's what the competition might mean for you as a user."
+  },
+  {
+   "start": 168.0,
+   "duration": 1.76,
+   "text": "First, coverage choice."
+  },
+  {
+   "start": 169.76,
+   "duration": 1.96,
+   "text": "In the United States, the carrier you choose"
+  },
+  {
+   "start": 171.72,
+   "duration": 2.52,
+   "text": "may decide which satellite network you get."
+  },
+  {
+   "start": 174.24,
+   "duration": 1.96,
+   "text": "Second, speed of improvement."
+  },
+  {
+   "start": 176.2,
+   "duration": 1.48,
+   "text": "Rivalry pushes both companies"
+  },
+  {
+   "start": 177.68,
+   "duration": 2.28,
+   "text": "to launch faster and raise speeds."
+  },
+  {
+   "start": 179.96,
+   "duration": 1.56,
+   "text": "Third, pricing."
+  },
+  {
+   "start": 181.52,
+   "duration": 2.72,
+   "text": "With several carriers and satellite providers competing,"
+  },
+  {
+   "start": 184.24,
+   "duration": 1.56,
+   "text": "satellite coverage is more likely"
+  },
+  {
+   "start": 185.8,
+   "duration": 2.92,
+   "text": "to become a standard feature than a premium extra."
+  },
+  {
+   "start": 188.72,
+   "duration": 1.84,
+   "text": "And fourth, convergence."
+  },
+  {
+   "start": 190.56,
+   "duration": 1.64,
+   "text": "The three big United States carriers"
+  },
+  {
+   "start": 192.2,
+   "duration": 2.44,
+   "text": "have announced a joint venture to pool Spectrum,"
+  },
+  {
+   "start": 194.64,
+   "duration": 1.8,
+   "text": "which suggests that in the longer term,"
+  },
+  {
+   "start": 196.44,
+   "duration": 1.36,
+   "text": "the networks may work together"
+  },
+  {
+   "start": 197.8,
+   "duration": 1.92,
+   "text": "more than the headlines suggest."
+  },
+  {
+   "start": 199.72,
+   "duration": 2.52,
+   "text": "Outside the United States, the picture differs."
+  },
+  {
+   "start": 202.28,
+   "duration": 2.76,
+   "text": "In Europe, Japan, Africa, and the Middle East,"
+  },
+  {
+   "start": 205.04,
+   "duration": 2.4,
+   "text": "AST has partnerships with local operators,"
+  },
+  {
+   "start": 207.44,
+   "duration": 2.32,
+   "text": "while SpaceX has its own relationships."
+  },
+  {
+   "start": 209.76,
+   "duration": 1.72,
+   "text": "This is not a one-winner market,"
+  },
+  {
+   "start": 211.48,
+   "duration": 1.24,
+   "text": "but their approaches will decide"
+  },
+  {
+   "start": 212.72,
+   "duration": 2.56,
+   "text": "how good satellite coverage on your phone can get."
+  },
+  {
+   "start": 215.28,
+   "duration": 0.96,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 216.24,
+   "duration": 1.68,
+   "text": "This was episode 12 in the series"
+  },
+  {
+   "start": 217.92,
+   "duration": 1.8,
+   "text": "AST Space Mobile Explained."
+  }
+ ]
+}

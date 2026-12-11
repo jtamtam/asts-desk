@@ -1,0 +1,319 @@
+{
+ "video_id": "jgMEJtFpadw",
+ "title": "[AST official] First-Ever 5G Connectivity from Space to Everyday Smartphones Achieved by AST SpaceMobile",
+ "url": "https://youtu.be/jgMEJtFpadw",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 10.0,
+   "text": "In a remote corner of Earth, AST SpaceMobile is achieving what was once thought impossible."
+  },
+  {
+   "start": 10.0,
+   "duration": 6.0,
+   "text": "High above this vast and remote landscape, the company's revolutionary BlueWalker 3"
+  },
+  {
+   "start": 16.0,
+   "duration": 3.0,
+   "text": "test satellite flies overhead."
+  },
+  {
+   "start": 19.0,
+   "duration": 6.0,
+   "text": "BlueWalker 3 was designed to connect everyday smartphones to cellular broadband from space,"
+  },
+  {
+   "start": 25.0,
+   "duration": 6.0,
+   "text": "a capability that requires incredible precision, innovation, and ingenuity."
+  },
+  {
+   "start": 31.0,
+   "duration": 3.0,
+   "text": "But the spacecraft is not just a technological marvel."
+  },
+  {
+   "start": 34.0,
+   "duration": 6.0,
+   "text": "Its mission represents a bold new frontier of connectivity and of human progress."
+  },
+  {
+   "start": 40.0,
+   "duration": 7.0,
+   "text": "A dedicated team of engineers from AST SpaceMobile has trekked out to a remote area of eastern Maui."
+  },
+  {
+   "start": 47.0,
+   "duration": 5.0,
+   "text": "It's here, amidst this lush tropical landscape, that they've prepared a series of ambitious tests"
+  },
+  {
+   "start": 52.0,
+   "duration": 6.0,
+   "text": "for 4G and 5G broadband connectivity directly from space to ordinary cell phones."
+  },
+  {
+   "start": 58.0,
+   "duration": 2.0,
+   "text": "They aren't alone, though."
+  },
+  {
+   "start": 60.0,
+   "duration": 6.0,
+   "text": "AST SpaceMobile is working together with some of the world's largest mobile network operators,"
+  },
+  {
+   "start": 66.0,
+   "duration": 4.0,
+   "text": "including AT&T, Vodafone, and Nokia."
+  },
+  {
+   "start": 70.0,
+   "duration": 3.0,
+   "text": "We are in the eastern part of Maui in our testing location."
+  },
+  {
+   "start": 73.0,
+   "duration": 6.0,
+   "text": "This is one of the many cellular dead zones or places where there is no cellular service from any carrier."
+  },
+  {
+   "start": 79.0,
+   "duration": 4.0,
+   "text": "Being here helps ensure that we get the cellular broadband service only from BlueWalker 3."
+  },
+  {
+   "start": 83.0,
+   "duration": 5.0,
+   "text": "BlueWalker 3 is a highly successful mission that continues to make space and telecom history."
+  },
+  {
+   "start": 88.0,
+   "duration": 7.0,
+   "text": "In April 2023, using BlueWalker 3 and cellular spectrum provided by AT&T,"
+  },
+  {
+   "start": 95.0,
+   "duration": 7.0,
+   "text": "AST SpaceMobile made the first satellite direct-to-device voice calls with Rakuten in Japan from Midland, Texas."
+  },
+  {
+   "start": 102.0,
+   "duration": 6.0,
+   "text": "Less than two months later in Maui, engineers completed the first ever data download"
+  },
+  {
+   "start": 108.0,
+   "duration": 7.0,
+   "text": "from space to unmodified cell phones over 4G signals, and at speeds over 10 megabits per second."
+  },
+  {
+   "start": 115.0,
+   "duration": 7.0,
+   "text": "There was also another unprecedented feat, a video call made using 4G cellular connectivity"
+  },
+  {
+   "start": 122.0,
+   "duration": 3.0,
+   "text": "provided from space directly to a mobile phone."
+  },
+  {
+   "start": 125.0,
+   "duration": 6.0,
+   "text": "They also broke their previous download speed record by logging more than 14 megabits per second."
+  },
+  {
+   "start": 132.0,
+   "duration": 1.0,
+   "text": "Hey, Bunny, how are you?"
+  },
+  {
+   "start": 135.0,
+   "duration": 5.0,
+   "text": "However, AST SpaceMobile has been pushing toward an ultimate capability,"
+  },
+  {
+   "start": 140.0,
+   "duration": 5.0,
+   "text": "the first direct-to-device 5G connectivity from space."
+  },
+  {
+   "start": 145.0,
+   "duration": 5.0,
+   "text": "The team recently demonstrated this achievement with calls to Vodafone in Madrid, Spain."
+  },
+  {
+   "start": 150.0,
+   "duration": 3.0,
+   "text": "Hello, this is Jose. I can hear you perfectly."
+  },
+  {
+   "start": 153.0,
+   "duration": 2.0,
+   "text": "Great. How are you, Jose?"
+  },
+  {
+   "start": 156.0,
+   "duration": 5.0,
+   "text": "I'm good, I'm good. So, 5G calls are working perfectly?"
+  },
+  {
+   "start": 161.0,
+   "duration": 3.0,
+   "text": "Yes, we are calling you from a remote location in Ghana."
+  },
+  {
+   "start": 165.0,
+   "duration": 4.0,
+   "text": "Okay, very good. You can hear me well, right?"
+  },
+  {
+   "start": 169.0,
+   "duration": 2.0,
+   "text": "Yeah, I can hear you perfectly."
+  },
+  {
+   "start": 172.0,
+   "duration": 3.0,
+   "text": "Oh, congratulations for the 5G call."
+  },
+  {
+   "start": 175.0,
+   "duration": 1.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 176.0,
+   "duration": 5.0,
+   "text": "Multiple parties participated in the tests with Vodafone, including AT&T,"
+  },
+  {
+   "start": 182.0,
+   "duration": 5.0,
+   "text": "which provided cellular spectrum, and Nokia, which facilitated the call over their network core."
+  },
+  {
+   "start": 187.0,
+   "duration": 4.0,
+   "text": "All of these successes have not only made history,"
+  },
+  {
+   "start": 191.0,
+   "duration": 6.0,
+   "text": "but also dramatically expanded the boundaries of what's possible with cellular broadband connectivity."
+  },
+  {
+   "start": 197.0,
+   "duration": 4.0,
+   "text": "This project is fantastic. We are combining two different worlds."
+  },
+  {
+   "start": 201.0,
+   "duration": 2.0,
+   "text": "We are connecting the phone directly to the satellite."
+  },
+  {
+   "start": 203.0,
+   "duration": 4.0,
+   "text": "One of the most important things that we want to prove is we can connect any kind of phone,"
+  },
+  {
+   "start": 207.0,
+   "duration": 4.0,
+   "text": "anything that you can buy in any store, we can connect it to the satellite."
+  },
+  {
+   "start": 211.0,
+   "duration": 4.0,
+   "text": "It's incredibly exciting to develop a technology that could change the world."
+  },
+  {
+   "start": 215.0,
+   "duration": 6.0,
+   "text": "It took a lot of ingenuity and teamwork to get to this point, but we are just getting started."
+  },
+  {
+   "start": 221.0,
+   "duration": 4.0,
+   "text": "We are building the first and only space-based cellular broadband network."
+  },
+  {
+   "start": 225.0,
+   "duration": 5.0,
+   "text": "The reality is it's impossible to cover every square inch of America with any single technology,"
+  },
+  {
+   "start": 230.0,
+   "duration": 5.0,
+   "text": "but we believe we can come really, really close with the combination of terrestrial networks"
+  },
+  {
+   "start": 235.0,
+   "duration": 3.0,
+   "text": "and direct-to-cell satellite networks."
+  },
+  {
+   "start": 238.0,
+   "duration": 4.0,
+   "text": "And we think that this relationship with AST is going to give us the ability to do that,"
+  },
+  {
+   "start": 242.0,
+   "duration": 5.0,
+   "text": "really extend our network to a lot of different areas that we won't necessarily connect to today."
+  },
+  {
+   "start": 247.0,
+   "duration": 5.0,
+   "text": "Boy, just imagine the peace of mind that we can give consumers, first responders after disasters,"
+  },
+  {
+   "start": 252.0,
+   "duration": 6.0,
+   "text": "remote agriculture, remote machinery, and then there's another whole host of possibilities out there that we can look at."
+  },
+  {
+   "start": 258.0,
+   "duration": 6.0,
+   "text": "AST SpaceMobile's innovation with this giant array that we see up here is one of the most exciting"
+  },
+  {
+   "start": 264.0,
+   "duration": 6.0,
+   "text": "and I would say ambitious developments in the cellular industry that I've seen in the past 30 years."
+  },
+  {
+   "start": 270.0,
+   "duration": 4.0,
+   "text": "Space is a cool thing, so you're seeing all sorts of services being launched now"
+  },
+  {
+   "start": 274.0,
+   "duration": 5.0,
+   "text": "that allow some aspects of your phone to be connected to a satellite service."
+  },
+  {
+   "start": 279.0,
+   "duration": 7.0,
+   "text": "In the main, those are looking at very, very low bit rate SMS, text messages for emergency use cases."
+  },
+  {
+   "start": 287.0,
+   "duration": 4.0,
+   "text": "This is completely different to what we will be able to provide with AST,"
+  },
+  {
+   "start": 291.0,
+   "duration": 4.0,
+   "text": "which is a proper broadband experience directly to your smartphone."
+  },
+  {
+   "start": 295.0,
+   "duration": 4.0,
+   "text": "It is absolutely unique in terms of its ability and we can't wait for it to be launched."
+  }
+ ]
+}

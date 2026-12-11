@@ -1,0 +1,524 @@
+{
+ "video_id": "WbfgfhEy22U",
+ "title": "[AST SpaceMobile Podcast] What it will feel like to use | AST SpaceMobile Explained (Episode 5)",
+ "url": "https://youtu.be/WbfgfhEy22U",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.76,
+   "text": "This is Episode 5 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.76,
+   "duration": 2.56,
+   "text": "What it will feel like to use."
+  },
+  {
+   "start": 7.32,
+   "duration": 2.0,
+   "text": "Forget the engineering for a moment."
+  },
+  {
+   "start": 9.32,
+   "duration": 2.52,
+   "text": "What will this actually feel like to use?"
+  },
+  {
+   "start": 11.84,
+   "duration": 3.78,
+   "text": "The honest answer, at first, it will feel like nothing."
+  },
+  {
+   "start": 15.62,
+   "duration": 1.7,
+   "text": "And that is the point."
+  },
+  {
+   "start": 17.32,
+   "duration": 1.36,
+   "text": "There is no app to download."
+  },
+  {
+   "start": 18.68,
+   "duration": 1.44,
+   "text": "There is no dish to point."
+  },
+  {
+   "start": 20.12,
+   "duration": 1.5,
+   "text": "No new phone to buy."
+  },
+  {
+   "start": 21.62,
+   "duration": 1.5,
+   "text": "No new number."
+  },
+  {
+   "start": 23.12,
+   "duration": 2.44,
+   "text": "You will use the same phone on the same plan"
+  },
+  {
+   "start": 25.56,
+   "duration": 1.96,
+   "text": "with the same contacts."
+  },
+  {
+   "start": 27.52,
+   "duration": 1.44,
+   "text": "When you leave tower coverage,"
+  },
+  {
+   "start": 28.96,
+   "duration": 1.72,
+   "text": "your phone shows a signal,"
+  },
+  {
+   "start": 30.68,
+   "duration": 1.24,
+   "text": "perhaps with a small indicator"
+  },
+  {
+   "start": 31.92,
+   "duration": 2.08,
+   "text": "that you are connected through a satellite."
+  },
+  {
+   "start": 34.0,
+   "duration": 2.96,
+   "text": "You can text, make a call, or load something,"
+  },
+  {
+   "start": 36.96,
+   "duration": 1.88,
+   "text": "as you would anywhere else."
+  },
+  {
+   "start": 38.84,
+   "duration": 3.32,
+   "text": "That is a big difference from satellite services today."
+  },
+  {
+   "start": 42.16,
+   "duration": 2.28,
+   "text": "Emergency satellite messaging on a smartphone"
+  },
+  {
+   "start": 44.44,
+   "duration": 2.16,
+   "text": "usually means pointing your phone at the sky"
+  },
+  {
+   "start": 46.6,
+   "duration": 2.32,
+   "text": "and waiting to send a short text."
+  },
+  {
+   "start": 48.92,
+   "duration": 2.56,
+   "text": "A satellite phone means a separate device."
+  },
+  {
+   "start": 51.48,
+   "duration": 2.44,
+   "text": "Direct-to-sell aims for a normal experience."
+  },
+  {
+   "start": 54.92,
+   "duration": 1.92,
+   "text": "Now the realistic part."
+  },
+  {
+   "start": 56.84,
+   "duration": 1.6,
+   "text": "Speeds."
+  },
+  {
+   "start": 58.48,
+   "duration": 1.56,
+   "text": "The company has reported peak speeds"
+  },
+  {
+   "start": 60.04,
+   "duration": 2.12,
+   "text": "of nearly 100 megabits per second"
+  },
+  {
+   "start": 62.16,
+   "duration": 1.84,
+   "text": "from its first-generation satellites"
+  },
+  {
+   "start": 64.0,
+   "duration": 1.8,
+   "text": "to an unmodified smartphone."
+  },
+  {
+   "start": 65.8,
+   "duration": 1.84,
+   "text": "And it is aiming for close to 200"
+  },
+  {
+   "start": 67.64,
+   "duration": 2.24,
+   "text": "with its next-generation design."
+  },
+  {
+   "start": 69.88,
+   "duration": 2.56,
+   "text": "Peak speeds are not typical speeds."
+  },
+  {
+   "start": 72.44,
+   "duration": 2.08,
+   "text": "A satellite beam covers a large area"
+  },
+  {
+   "start": 74.52,
+   "duration": 2.16,
+   "text": "and is shared by everyone in it."
+  },
+  {
+   "start": 76.68,
+   "duration": 1.24,
+   "text": "So what you get will depend"
+  },
+  {
+   "start": 77.92,
+   "duration": 2.08,
+   "text": "on how many people are using it."
+  },
+  {
+   "start": 80.0,
+   "duration": 1.8,
+   "text": "Expect it to be great for messaging,"
+  },
+  {
+   "start": 81.8,
+   "duration": 1.68,
+   "text": "calls, and light browsing,"
+  },
+  {
+   "start": 83.48,
+   "duration": 3.16,
+   "text": "unless suited to heavy streaming in a crowded area."
+  },
+  {
+   "start": 86.64,
+   "duration": 1.28,
+   "text": "Coverage."
+  },
+  {
+   "start": 87.92,
+   "duration": 2.52,
+   "text": "At the start, service will come and go."
+  },
+  {
+   "start": 90.44,
+   "duration": 2.2,
+   "text": "The first beta with AT&T and Verizon"
+  },
+  {
+   "start": 92.64,
+   "duration": 3.24,
+   "text": "is expected to give coverage that is not continuous."
+  },
+  {
+   "start": 95.88,
+   "duration": 2.52,
+   "text": "Connections will appear as satellites pass overhead,"
+  },
+  {
+   "start": 98.4,
+   "duration": 3.56,
+   "text": "and the gaps between passes will shrink as more are launched."
+  },
+  {
+   "start": 101.96,
+   "duration": 2.12,
+   "text": "The company talks about around 90 satellites"
+  },
+  {
+   "start": 104.08,
+   "duration": 1.96,
+   "text": "for continuous service."
+  },
+  {
+   "start": 106.04,
+   "duration": 1.36,
+   "text": "Conditions."
+  },
+  {
+   "start": 107.4,
+   "duration": 1.4,
+   "text": "Like most satellite signals,"
+  },
+  {
+   "start": 108.8,
+   "duration": 1.96,
+   "text": "performance is best outdoors,"
+  },
+  {
+   "start": 110.76,
+   "duration": 2.16,
+   "text": "with a clear view of the sky."
+  },
+  {
+   "start": 112.92,
+   "duration": 1.64,
+   "text": "How well it will work inside a car,"
+  },
+  {
+   "start": 114.56,
+   "duration": 1.72,
+   "text": "a building, or under trees"
+  },
+  {
+   "start": 116.28,
+   "duration": 2.84,
+   "text": "is something to watch as service rolls out."
+  },
+  {
+   "start": 119.12,
+   "duration": 1.72,
+   "text": "Who will get it first?"
+  },
+  {
+   "start": 120.84,
+   "duration": 1.92,
+   "text": "Not everyone at once."
+  },
+  {
+   "start": 122.76,
+   "duration": 3.16,
+   "text": "AT&T has said it plans a beta for select customers"
+  },
+  {
+   "start": 125.92,
+   "duration": 2.0,
+   "text": "and FirstNet public safety users,"
+  },
+  {
+   "start": 127.92,
+   "duration": 2.28,
+   "text": "and Verizon expects to follow."
+  },
+  {
+   "start": 130.2,
+   "duration": 2.72,
+   "text": "Each carrier decides how to price and package it."
+  },
+  {
+   "start": 132.92,
+   "duration": 1.2,
+   "text": "It may be an add-on,"
+  },
+  {
+   "start": 134.12,
+   "duration": 2.8,
+   "text": "bundled into premium plans, or included."
+  },
+  {
+   "start": 136.92,
+   "duration": 3.04,
+   "text": "So here is the experience in three levels."
+  },
+  {
+   "start": 139.96,
+   "duration": 1.84,
+   "text": "At the start, a bonus."
+  },
+  {
+   "start": 141.8,
+   "duration": 1.56,
+   "text": "A text or a call goes through"
+  },
+  {
+   "start": 143.36,
+   "duration": 1.76,
+   "text": "where it previously could not."
+  },
+  {
+   "start": 145.12,
+   "duration": 1.92,
+   "text": "Over time, a safety net."
+  },
+  {
+   "start": 147.04,
+   "duration": 1.92,
+   "text": "You stop worrying about being out of range"
+  },
+  {
+   "start": 148.96,
+   "duration": 1.88,
+   "text": "on a road trip or a hike."
+  },
+  {
+   "start": 150.84,
+   "duration": 2.0,
+   "text": "In the long run, an expectation."
+  },
+  {
+   "start": 152.84,
+   "duration": 3.24,
+   "text": "That coverage is simply there, like electricity."
+  },
+  {
+   "start": 156.08,
+   "duration": 2.0,
+   "text": "Let's walk through three examples."
+  },
+  {
+   "start": 158.08,
+   "duration": 0.96,
+   "text": "A road trip."
+  },
+  {
+   "start": 159.04,
+   "duration": 2.24,
+   "text": "You drive through a long stretch with no towers."
+  },
+  {
+   "start": 161.28,
+   "duration": 2.36,
+   "text": "Normally, the phone would say no service."
+  },
+  {
+   "start": 163.64,
+   "duration": 2.16,
+   "text": "With satellite service, a message goes through,"
+  },
+  {
+   "start": 165.8,
+   "duration": 1.24,
+   "text": "and a call connects,"
+  },
+  {
+   "start": 167.04,
+   "duration": 3.2,
+   "text": "even if it takes a moment to find a satellite overhead."
+  },
+  {
+   "start": 170.24,
+   "duration": 1.12,
+   "text": "A mountain hike."
+  },
+  {
+   "start": 171.36,
+   "duration": 1.08,
+   "text": "You stop at a viewpoint"
+  },
+  {
+   "start": 172.44,
+   "duration": 2.32,
+   "text": "and want to share a photo or check the weather."
+  },
+  {
+   "start": 174.76,
+   "duration": 1.28,
+   "text": "If you have a view of the sky,"
+  },
+  {
+   "start": 176.04,
+   "duration": 1.72,
+   "text": "the phone connects through the satellite,"
+  },
+  {
+   "start": 177.76,
+   "duration": 3.16,
+   "text": "and you may wait a little longer than usual for a download."
+  },
+  {
+   "start": 180.92,
+   "duration": 1.0,
+   "text": "A boat trip."
+  },
+  {
+   "start": 181.92,
+   "duration": 3.2,
+   "text": "A few kilometers offshore, coastal towers fade out."
+  },
+  {
+   "start": 185.12,
+   "duration": 1.88,
+   "text": "A satellite connection keeps you in touch,"
+  },
+  {
+   "start": 187.0,
+   "duration": 1.76,
+   "text": "at modest speeds."
+  },
+  {
+   "start": 188.76,
+   "duration": 3.72,
+   "text": "In each case, the experience is not the same as City 5G."
+  },
+  {
+   "start": 192.48,
+   "duration": 2.52,
+   "text": "It is the difference between nothing and something,"
+  },
+  {
+   "start": 195.0,
+   "duration": 2.56,
+   "text": "and for many people, that is what matters."
+  },
+  {
+   "start": 197.56,
+   "duration": 1.6,
+   "text": "You may also see limits."
+  },
+  {
+   "start": 199.16,
+   "duration": 2.12,
+   "text": "If you are in a crowded area under the same beam"
+  },
+  {
+   "start": 201.28,
+   "duration": 2.36,
+   "text": "as many other users, speeds will drop,"
+  },
+  {
+   "start": 203.64,
+   "duration": 2.8,
+   "text": "and the first services may focus on messages and calls,"
+  },
+  {
+   "start": 206.44,
+   "duration": 3.16,
+   "text": "with more data capacity coming as the network grows."
+  },
+  {
+   "start": 209.6,
+   "duration": 1.92,
+   "text": "The best technology disappears."
+  },
+  {
+   "start": 211.52,
+   "duration": 2.68,
+   "text": "If it works, you will not think about satellites at all."
+  },
+  {
+   "start": 214.2,
+   "duration": 3.24,
+   "text": "You will just notice that your phone stops saying no service."
+  },
+  {
+   "start": 217.44,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 218.44,
+   "duration": 1.8,
+   "text": "This was episode five in the series"
+  },
+  {
+   "start": 220.24,
+   "duration": 1.92,
+   "text": "AST Space Mobile Explained."
+  }
+ ]
+}

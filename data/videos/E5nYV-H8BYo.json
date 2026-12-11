@@ -1,0 +1,244 @@
+{
+ "video_id": "E5nYV-H8BYo",
+ "title": "[AST SpaceMobile Podcast] Ligado L-Band Spectrum Explained: AST SpaceMobile and the FCC | Space Connectivity Explained #14",
+ "url": "https://youtu.be/E5nYV-H8BYo",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 7.0,
+   "text": "This is episode 14 in the series Space Connectivity Explained, Ligado and the L-band spectrum."
+  },
+  {
+   "start": 7.0,
+   "duration": 3.0,
+   "text": "Imagine buying the right to use an invisible highway."
+  },
+  {
+   "start": 10.0,
+   "duration": 2.0,
+   "text": "You cannot see it. You cannot touch it."
+  },
+  {
+   "start": 12.0,
+   "duration": 2.0,
+   "text": "But without it, your cars cannot drive."
+  },
+  {
+   "start": 14.0,
+   "duration": 1.0,
+   "text": "That is spectrum."
+  },
+  {
+   "start": 15.0,
+   "duration": 6.0,
+   "text": "And in this episode, we look at one particular piece, the L-band spectrum from a company called Ligado."
+  },
+  {
+   "start": 21.0,
+   "duration": 2.0,
+   "text": "First, what is Ligado?"
+  },
+  {
+   "start": 23.0,
+   "duration": 6.0,
+   "text": "It is a United States company that held rights to a slice of radio spectrum in the L-band used for satellite communication."
+  },
+  {
+   "start": 29.0,
+   "duration": 5.0,
+   "text": "For years, it fought legal and regulatory battles and eventually went through bankruptcy."
+  },
+  {
+   "start": 34.0,
+   "duration": 3.0,
+   "text": "Its spectrum was one of the most valuable things it owned."
+  },
+  {
+   "start": 37.0,
+   "duration": 3.0,
+   "text": "Why is the L-band so interesting for phones?"
+  },
+  {
+   "start": 40.0,
+   "duration": 4.0,
+   "text": "Remember from earlier episodes that lower frequencies travel farther and go through walls better."
+  },
+  {
+   "start": 44.0,
+   "duration": 3.0,
+   "text": "The L-band sits in a sweet spot for satellites."
+  },
+  {
+   "start": 47.0,
+   "duration": 4.0,
+   "text": "It carries enough data to be useful and is low enough that phones can reach."
+  },
+  {
+   "start": 51.0,
+   "duration": 3.0,
+   "text": "AST agreed to use that spectrum."
+  },
+  {
+   "start": 54.0,
+   "duration": 6.0,
+   "text": "According to reports and company statements, AST would gain access to about 45 MHz of L-band spectrum in North America."
+  },
+  {
+   "start": 60.0,
+   "duration": 2.0,
+   "text": "Some earlier sources said 40."
+  },
+  {
+   "start": 62.0,
+   "duration": 5.0,
+   "text": "A Delaware bankruptcy court approved AST's deal in June 2025."
+  },
+  {
+   "start": 67.0,
+   "duration": 5.0,
+   "text": "Payments were tied to claims from Inmarsat, which belongs to Viasat, as part of a wider settlement."
+  },
+  {
+   "start": 72.0,
+   "duration": 3.0,
+   "text": "But approval from a court is not approval from the regulator."
+  },
+  {
+   "start": 75.0,
+   "duration": 6.0,
+   "text": "The Federal Communications Commission still has to decide on the application covering AST satellites that would use the band."
+  },
+  {
+   "start": 81.0,
+   "duration": 4.0,
+   "text": "As of August 2026, it was reported as pending review."
+  },
+  {
+   "start": 85.0,
+   "duration": 6.0,
+   "text": "Filings say the application covered 96 satellites and was accepted for filing on the 30th of January 2026."
+  },
+  {
+   "start": 91.0,
+   "duration": 2.0,
+   "text": "Not everyone is happy."
+  },
+  {
+   "start": 93.0,
+   "duration": 6.0,
+   "text": "Iridium has argued that the applicants did not coordinate properly with existing users to avoid interference."
+  },
+  {
+   "start": 99.0,
+   "duration": 5.0,
+   "text": "A coalition of aviation, aerospace, and weather groups asked the FCC to reverse earlier approvals,"
+  },
+  {
+   "start": 104.0,
+   "duration": 4.0,
+   "text": "citing a lack of data on interference with navigation and aviation systems."
+  },
+  {
+   "start": 108.0,
+   "duration": 3.0,
+   "text": "Those are serious concerns, and the regulator must weigh them."
+  },
+  {
+   "start": 111.0,
+   "duration": 3.0,
+   "text": "Why does AST want this so badly?"
+  },
+  {
+   "start": 114.0,
+   "duration": 2.0,
+   "text": "Because spectrum is capacity."
+  },
+  {
+   "start": 116.0,
+   "duration": 5.0,
+   "text": "AST says it is targeting about 100 MHz of spectrum access in the United States,"
+  },
+  {
+   "start": 121.0,
+   "duration": 4.0,
+   "text": "combining partner spectrum with satellite spectrum such as this."
+  },
+  {
+   "start": 125.0,
+   "duration": 5.0,
+   "text": "More spectrum means more data per satellite, which helps the business case."
+  },
+  {
+   "start": 130.0,
+   "duration": 5.0,
+   "text": "Also, outside North America, the L-band rights are disputed."
+  },
+  {
+   "start": 135.0,
+   "duration": 5.0,
+   "text": "Viasat and Inmarsat have argued about their own use of the band elsewhere,"
+  },
+  {
+   "start": 140.0,
+   "duration": 3.0,
+   "text": "so this is a regional asset, not a global one."
+  },
+  {
+   "start": 143.0,
+   "duration": 2.0,
+   "text": "What to watch next?"
+  },
+  {
+   "start": 145.0,
+   "duration": 2.0,
+   "text": "The FCC decision."
+  },
+  {
+   "start": 147.0,
+   "duration": 3.0,
+   "text": "Any conditions attached, such as power limits?"
+  },
+  {
+   "start": 150.0,
+   "duration": 2.0,
+   "text": "Whether opposition groups go to court?"
+  },
+  {
+   "start": 152.0,
+   "duration": 4.0,
+   "text": "And how quickly AST can use the band once approved?"
+  },
+  {
+   "start": 156.0,
+   "duration": 1.0,
+   "text": "The key idea."
+  },
+  {
+   "start": 157.0,
+   "duration": 3.0,
+   "text": "Spectrum is the quiet kingmaker of this industry."
+  },
+  {
+   "start": 160.0,
+   "duration": 2.0,
+   "text": "Satellites get the headlines,"
+  },
+  {
+   "start": 162.0,
+   "duration": 4.0,
+   "text": "but the right to use the airwaves decides who can actually offer service."
+  },
+  {
+   "start": 166.0,
+   "duration": 2.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 168.0,
+   "duration": 4.0,
+   "text": "This was Episode 14 in the series Space Connectivity Explained."
+  }
+ ]
+}

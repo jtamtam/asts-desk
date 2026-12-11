@@ -1,0 +1,259 @@
+{
+ "video_id": "R5JFH7KyBcA",
+ "title": "[AST official] Telefonica Explains How AST SpaceMobile's Planned Network Could Advance Human Connectivity",
+ "url": "https://youtu.be/R5JFH7KyBcA",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 12.8,
+   "text": "With Telefonica we are always trying to work with new technologies, looking for innovation"
+  },
+  {
+   "start": 12.8,
+   "duration": 4.72,
+   "text": "and finding new partners in order to provide our customers with a better experience, with"
+  },
+  {
+   "start": 17.52,
+   "duration": 3.6,
+   "text": "a better quality and with more affordability."
+  },
+  {
+   "start": 21.12,
+   "duration": 6.6,
+   "text": "What is innovative about the solution that AST SpaceMobile is planning is that the communication"
+  },
+  {
+   "start": 27.72,
+   "duration": 2.8,
+   "text": "goes directly from the satellite to the mobile."
+  },
+  {
+   "start": 30.52,
+   "duration": 4.84,
+   "text": "This is the first time that we have seen something like this."
+  },
+  {
+   "start": 35.36,
+   "duration": 4.52,
+   "text": "My name is Andrea Folgueras, I'm the Chief Technology and Information Officer in Telefonica"
+  },
+  {
+   "start": 39.88,
+   "duration": 1.4,
+   "text": "in Eastern America."
+  },
+  {
+   "start": 41.28,
+   "duration": 5.48,
+   "text": "I'm responsible for everything that has to do with the networks and the IT in the region."
+  },
+  {
+   "start": 46.76,
+   "duration": 2.84,
+   "text": "Telefonica is one of the biggest telecommunication companies in the world."
+  },
+  {
+   "start": 49.6,
+   "duration": 5.86,
+   "text": "We operate in Europe and Latin America, serving more than 300 million accesses."
+  },
+  {
+   "start": 55.46,
+   "duration": 7.0,
+   "text": "Of those accesses, 110 million accesses are in our region, in Eastern America, in eight"
+  },
+  {
+   "start": 62.46,
+   "duration": 1.0,
+   "text": "different countries."
+  },
+  {
+   "start": 63.46,
+   "duration": 5.58,
+   "text": "Mexico, Venezuela, Colombia, Ecuador, Peru, Chile, Argentina and Uruguay."
+  },
+  {
+   "start": 69.04,
+   "duration": 6.82,
+   "text": "We offer mobile services, 4G and 5G, fixed services, voice and broadband and television"
+  },
+  {
+   "start": 75.86,
+   "duration": 5.84,
+   "text": "for consumers and then for businesses, on top of connectivity in mobile and fixed, we"
+  },
+  {
+   "start": 81.98,
+   "duration": 7.0,
+   "text": "offer IoT, cybersecurity, cloud services and digital workplace."
+  },
+  {
+   "start": 90.34,
+   "duration": 3.68,
+   "text": "We cover most of the population in our region, but of course not most of the geography."
+  },
+  {
+   "start": 94.02,
+   "duration": 4.92,
+   "text": "We would love to do that, but we think that in order to do that, we need to cooperate"
+  },
+  {
+   "start": 98.94,
+   "duration": 5.92,
+   "text": "with other companies because it's not a goal that can be achieved by companies in a standalone"
+  },
+  {
+   "start": 104.86,
+   "duration": 1.0,
+   "text": "way."
+  },
+  {
+   "start": 105.86,
+   "duration": 2.88,
+   "text": "In the rural areas, I think we have operational challenges."
+  },
+  {
+   "start": 108.74,
+   "duration": 5.76,
+   "text": "We have the challenge of getting a proper site, building a tower, having energy and"
+  },
+  {
+   "start": 114.5,
+   "duration": 4.92,
+   "text": "having the availability of fiber to connect the site to the rest of the network, of maintaining"
+  },
+  {
+   "start": 119.42,
+   "duration": 4.28,
+   "text": "the site, of physically accessing the site and of course of the cost."
+  },
+  {
+   "start": 123.7,
+   "duration": 4.64,
+   "text": "In order to tackle that, in Telefonica we have the Rural Manifest, which is based on"
+  },
+  {
+   "start": 128.34,
+   "duration": 4.68,
+   "text": "three pillars, which are cooperation, innovation and sustainability."
+  },
+  {
+   "start": 133.02,
+   "duration": 4.36,
+   "text": "We need to work with other companies that provide innovative solutions."
+  },
+  {
+   "start": 139.74,
+   "duration": 4.36,
+   "text": "We've been talking with AST for a couple of years now."
+  },
+  {
+   "start": 144.1,
+   "duration": 2.68,
+   "text": "We started collaborating closely with them last year."
+  },
+  {
+   "start": 146.78,
+   "duration": 6.72,
+   "text": "We have decided to test the technology using the Blue Walker 3 satellite in two regions"
+  },
+  {
+   "start": 153.5,
+   "duration": 1.04,
+   "text": "in Colombia."
+  },
+  {
+   "start": 154.54,
+   "duration": 6.48,
+   "text": "In these two regions, we do not have mobile coverage yet, so what we are going to test"
+  },
+  {
+   "start": 161.02,
+   "duration": 5.64,
+   "text": "is how this technology works, the availability, the throughput, the latency and all the normal"
+  },
+  {
+   "start": 166.7,
+   "duration": 3.6,
+   "text": "features that you normally test when you run a trial like this one."
+  },
+  {
+   "start": 170.3,
+   "duration": 5.76,
+   "text": "I think that if we could have a broadband service all over Latin America, that would"
+  },
+  {
+   "start": 176.06,
+   "duration": 5.68,
+   "text": "change dramatically the lives of lots of people, because they could have access to lots of"
+  },
+  {
+   "start": 181.74,
+   "duration": 2.96,
+   "text": "services that they have never had."
+  },
+  {
+   "start": 184.7,
+   "duration": 4.84,
+   "text": "I'm thinking about businesses that are run in rural areas like mining or agriculture,"
+  },
+  {
+   "start": 189.54,
+   "duration": 5.44,
+   "text": "where these companies could profit from automation and digitalization and all the services that"
+  },
+  {
+   "start": 195.02,
+   "duration": 1.8,
+   "text": "they can build on top of this connectivity."
+  },
+  {
+   "start": 196.82,
+   "duration": 6.0,
+   "text": "I'm thinking of better health care or access to health care, access to content in education"
+  },
+  {
+   "start": 202.82,
+   "duration": 4.52,
+   "text": "and then maybe these individual people have their own small businesses where they can"
+  },
+  {
+   "start": 207.34,
+   "duration": 5.52,
+   "text": "trade their products with the rest of the world from their own rural village."
+  },
+  {
+   "start": 212.86,
+   "duration": 3.6,
+   "text": "They can profit from their business in a way that they haven't done before."
+  },
+  {
+   "start": 216.46,
+   "duration": 5.48,
+   "text": "We want to connect people, because in Telefónica, we think that what defines technology is people"
+  },
+  {
+   "start": 221.94,
+   "duration": 1.36,
+   "text": "and not the other way around."
+  },
+  {
+   "start": 223.3,
+   "duration": 5.4,
+   "text": "We want to make our world more human by connecting people's lives."
+  },
+  {
+   "start": 228.7,
+   "duration": 5.84,
+   "text": "In the society that we live today, the quality of people's lives is heavily dependent on"
+  },
+  {
+   "start": 234.54,
+   "duration": 1.08,
+   "text": "this human connectivity."
+  }
+ ]
+}

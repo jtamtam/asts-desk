@@ -1,0 +1,203 @@
+{
+ "video_id": "GbystcFPqbE",
+ "title": "[AST official] Seamless Handoff AST SpaceMobile + AT&T:  From terrestrial to satellite",
+ "url": "https://youtu.be/GbystcFPqbE",
+ "auto_generated": true,
+ "segments": [
+  {
+   "start": 3.24,
+   "duration": 3.68,
+   "text": "What we're trying to do today is we're"
+  },
+  {
+   "start": 4.68,
+   "duration": 4.32,
+   "text": "trying to be establishing a connection"
+  },
+  {
+   "start": 6.92,
+   "duration": 3.0,
+   "text": "on the terrestrial network on our phone"
+  },
+  {
+   "start": 9.0,
+   "duration": 3.12,
+   "text": "and then and we're going to have a"
+  },
+  {
+   "start": 9.92,
+   "duration": 3.92,
+   "text": "satellite pick up that connection and"
+  },
+  {
+   "start": 12.12,
+   "duration": 3.72,
+   "text": "it's going to be seamless. Our customers"
+  },
+  {
+   "start": 13.84,
+   "duration": 4.4,
+   "text": "can drive into no coverage areas, right?"
+  },
+  {
+   "start": 15.84,
+   "duration": 4.72,
+   "text": "We are in that location cuz that sits"
+  },
+  {
+   "start": 18.24,
+   "duration": 4.24,
+   "text": "that area sits on the edge of coverage"
+  },
+  {
+   "start": 20.56,
+   "duration": 3.84,
+   "text": "for where we are up here in Washington."
+  },
+  {
+   "start": 22.48,
+   "duration": 3.92,
+   "text": ">> So, we switched over to satellite and"
+  },
+  {
+   "start": 24.4,
+   "duration": 4.28,
+   "text": "now the call went from terrestrial over"
+  },
+  {
+   "start": 26.4,
+   "duration": 2.28,
+   "text": "to satellite."
+  },
+  {
+   "start": 31.8,
+   "duration": 4.28,
+   "text": ">> What made uh today's test successful are"
+  },
+  {
+   "start": 34.4,
+   "duration": 3.56,
+   "text": "two things. One is it actually worked."
+  },
+  {
+   "start": 36.08,
+   "duration": 3.8,
+   "text": "The connection worked perfectly."
+  },
+  {
+   "start": 37.96,
+   "duration": 4.6,
+   "text": "And also is that we could see on our"
+  },
+  {
+   "start": 39.88,
+   "duration": 4.36,
+   "text": "logs, engineering logs, we can see the"
+  },
+  {
+   "start": 42.56,
+   "duration": 4.24,
+   "text": "fingerprints that it actually worked"
+  },
+  {
+   "start": 44.24,
+   "duration": 4.0,
+   "text": "successfully."
+  },
+  {
+   "start": 46.8,
+   "duration": 3.04,
+   "text": "Now, when I'm driving down the highway"
+  },
+  {
+   "start": 48.24,
+   "duration": 4.68,
+   "text": "and I'm switching lanes, that's like"
+  },
+  {
+   "start": 49.84,
+   "duration": 4.92,
+   "text": "doing a handoff on cell towers."
+  },
+  {
+   "start": 52.92,
+   "duration": 3.0,
+   "text": "Whereas, if I'm trying to handoff to"
+  },
+  {
+   "start": 54.76,
+   "duration": 2.96,
+   "text": "satellite, it's like going from the"
+  },
+  {
+   "start": 55.92,
+   "duration": 3.44,
+   "text": "highway up to a moving plane. So, I have"
+  },
+  {
+   "start": 57.72,
+   "duration": 3.4,
+   "text": "to connect to this moving plane in the"
+  },
+  {
+   "start": 59.36,
+   "duration": 4.0,
+   "text": "sky. That's what's so challenging about"
+  },
+  {
+   "start": 61.12,
+   "duration": 2.24,
+   "text": "it."
+  },
+  {
+   "start": 66.84,
+   "duration": 2.56,
+   "text": "They like to have coverage, right? We"
+  },
+  {
+   "start": 68.08,
+   "duration": 2.88,
+   "text": "like to be able to provide coverage for"
+  },
+  {
+   "start": 69.4,
+   "duration": 3.2,
+   "text": "our customers wherever our customers are"
+  },
+  {
+   "start": 70.96,
+   "duration": 2.92,
+   "text": "and satellite enables us to do that. And"
+  },
+  {
+   "start": 72.6,
+   "duration": 2.72,
+   "text": "the vision is is that we have"
+  },
+  {
+   "start": 73.88,
+   "duration": 3.2,
+   "text": "connectivity everywhere, right? You"
+  },
+  {
+   "start": 75.32,
+   "duration": 4.32,
+   "text": "start with fiber, we have wireless"
+  },
+  {
+   "start": 77.08,
+   "duration": 4.36,
+   "text": "connectivity, and satellite now provides"
+  },
+  {
+   "start": 79.64,
+   "duration": 4.96,
+   "text": "and extends that coverage so we're not"
+  },
+  {
+   "start": 81.44,
+   "duration": 3.16,
+   "text": "limited by geography."
+  }
+ ]
+}

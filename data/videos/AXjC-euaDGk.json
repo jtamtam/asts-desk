@@ -1,0 +1,424 @@
+{
+ "video_id": "AXjC-euaDGk",
+ "title": "[AST SpaceMobile Podcast] The business model | AST SpaceMobile Explained (Episode 14)",
+ "url": "https://youtu.be/AXjC-euaDGk",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.5,
+   "text": "This is Episode 14 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.5,
+   "duration": 1.5,
+   "text": "The Business Model"
+  },
+  {
+   "start": 6.0,
+   "duration": 3.0,
+   "text": "How does AST SpaceMobile plan to make money?"
+  },
+  {
+   "start": 9.0,
+   "duration": 1.0,
+   "text": "The short answer?"
+  },
+  {
+   "start": 10.0,
+   "duration": 4.0,
+   "text": "It sells connectivity wholesale to the companies that already have the customers."
+  },
+  {
+   "start": 14.0,
+   "duration": 2.0,
+   "text": "Start with what AST does not do."
+  },
+  {
+   "start": 16.0,
+   "duration": 2.0,
+   "text": "It does not run a consumer brand."
+  },
+  {
+   "start": 18.0,
+   "duration": 4.0,
+   "text": "It does not sell SIM cards, phone plans, or a monthly subscription to you."
+  },
+  {
+   "start": 22.0,
+   "duration": 3.0,
+   "text": "If you use the service, you will use it through your own mobile carrier,"
+  },
+  {
+   "start": 25.0,
+   "duration": 2.0,
+   "text": "and that carrier will decide how to price it."
+  },
+  {
+   "start": 27.0,
+   "duration": 2.0,
+   "text": "So who pays AST?"
+  },
+  {
+   "start": 29.0,
+   "duration": 3.0,
+   "text": "The mobile network operators, also called MNOs."
+  },
+  {
+   "start": 32.0,
+   "duration": 6.0,
+   "text": "These are companies like AT&T, Verizon, Vodafone, Rakuten, and STC."
+  },
+  {
+   "start": 38.0,
+   "duration": 4.0,
+   "text": "They pay AST for satellite coverage that extends their own network."
+  },
+  {
+   "start": 42.0,
+   "duration": 2.0,
+   "text": "Why would a carrier want this?"
+  },
+  {
+   "start": 44.0,
+   "duration": 1.0,
+   "text": "Two reasons."
+  },
+  {
+   "start": 45.0,
+   "duration": 2.0,
+   "text": "The first is revenue."
+  },
+  {
+   "start": 47.0,
+   "duration": 2.0,
+   "text": "Customers who stay connected where the network used to stop,"
+  },
+  {
+   "start": 49.0,
+   "duration": 3.0,
+   "text": "and a reason to keep or upgrade their plans."
+  },
+  {
+   "start": 52.0,
+   "duration": 3.0,
+   "text": "The second is cost, and it is often overlooked."
+  },
+  {
+   "start": 55.0,
+   "duration": 3.0,
+   "text": "Remote areas are expensive for a carrier to serve."
+  },
+  {
+   "start": 58.0,
+   "duration": 4.0,
+   "text": "A rural site needs power, a backhaul link, maintenance, and site visits,"
+  },
+  {
+   "start": 62.0,
+   "duration": 2.0,
+   "text": "and often earns very little."
+  },
+  {
+   "start": 64.0,
+   "duration": 2.0,
+   "text": "Satellite coverage could let a carrier cover thin areas"
+  },
+  {
+   "start": 66.0,
+   "duration": 2.0,
+   "text": "without building and running more sites,"
+  },
+  {
+   "start": 68.0,
+   "duration": 3.0,
+   "text": "and in some places, lower the cost of keeping remote sites going."
+  },
+  {
+   "start": 71.0,
+   "duration": 4.0,
+   "text": "That gives carriers a real incentive to promote the service to their customers."
+  },
+  {
+   "start": 75.0,
+   "duration": 2.0,
+   "text": "There is one condition."
+  },
+  {
+   "start": 77.0,
+   "duration": 1.0,
+   "text": "Quality."
+  },
+  {
+   "start": 78.0,
+   "duration": 4.0,
+   "text": "A carrier will only push it if customers do not notice a drop in service."
+  },
+  {
+   "start": 82.0,
+   "duration": 3.0,
+   "text": "A poor satellite experience would damage the carrier's own brand,"
+  },
+  {
+   "start": 85.0,
+   "duration": 2.0,
+   "text": "which is why they test so carefully before launch."
+  },
+  {
+   "start": 87.0,
+   "duration": 3.0,
+   "text": "And why partner instead of build their own?"
+  },
+  {
+   "start": 90.0,
+   "duration": 2.0,
+   "text": "Because building a satellite network costs billions of dollars"
+  },
+  {
+   "start": 92.0,
+   "duration": 2.0,
+   "text": "and years of effort."
+  },
+  {
+   "start": 94.0,
+   "duration": 3.0,
+   "text": "Buying access to a shared constellation is far cheaper,"
+  },
+  {
+   "start": 97.0,
+   "duration": 2.0,
+   "text": "and since the satellite uses the carrier's own spectrum"
+  },
+  {
+   "start": 99.0,
+   "duration": 2.0,
+   "text": "and plugs into its core network,"
+  },
+  {
+   "start": 101.0,
+   "duration": 2.0,
+   "text": "the carrier keeps the customer relationship."
+  },
+  {
+   "start": 103.0,
+   "duration": 2.0,
+   "text": "How are the deals structured?"
+  },
+  {
+   "start": 105.0,
+   "duration": 1.0,
+   "text": "They vary."
+  },
+  {
+   "start": 106.0,
+   "duration": 2.0,
+   "text": "Some are long-term commercial agreements,"
+  },
+  {
+   "start": 108.0,
+   "duration": 4.0,
+   "text": "like AT&T through 2030 and Vodafone through 2034."
+  },
+  {
+   "start": 112.0,
+   "duration": 2.0,
+   "text": "Some include upfront money."
+  },
+  {
+   "start": 114.0,
+   "duration": 4.0,
+   "text": "HTC in Saudi Arabia committed to a prepayment of $175 million."
+  },
+  {
+   "start": 118.0,
+   "duration": 2.0,
+   "text": "Some are joint ventures."
+  },
+  {
+   "start": 120.0,
+   "duration": 3.0,
+   "text": "In Europe, AST and Vodafone created Satco,"
+  },
+  {
+   "start": 123.0,
+   "duration": 3.0,
+   "text": "which has the exclusive right to distribute the service to European operators."
+  },
+  {
+   "start": 126.0,
+   "duration": 4.0,
+   "text": "In Japan, Rakuten and AST formed a 50-50 venture,"
+  },
+  {
+   "start": 130.0,
+   "duration": 3.0,
+   "text": "and Rakuten buys satellites to build the network."
+  },
+  {
+   "start": 133.0,
+   "duration": 2.0,
+   "text": "The second revenue stream is government."
+  },
+  {
+   "start": 135.0,
+   "duration": 3.0,
+   "text": "The company has won awards from the United States Space Development Agency"
+  },
+  {
+   "start": 138.0,
+   "duration": 2.0,
+   "text": "and the Missile Defense Agency,"
+  },
+  {
+   "start": 140.0,
+   "duration": 4.0,
+   "text": "and says its government awards total more than $125 million."
+  },
+  {
+   "start": 144.0,
+   "duration": 2.0,
+   "text": "Management has said government work could become"
+  },
+  {
+   "start": 146.0,
+   "duration": 3.0,
+   "text": "a large and recurring part of revenue in the years ahead."
+  },
+  {
+   "start": 149.0,
+   "duration": 3.0,
+   "text": "A third stream is spectrum and special services,"
+  },
+  {
+   "start": 152.0,
+   "duration": 2.0,
+   "text": "such as IoT and emergency response,"
+  },
+  {
+   "start": 154.0,
+   "duration": 3.0,
+   "text": "which the company has mentioned as additional applications."
+  },
+  {
+   "start": 157.0,
+   "duration": 2.0,
+   "text": "How big is the signed business so far?"
+  },
+  {
+   "start": 159.0,
+   "duration": 3.0,
+   "text": "The company reported a contracted revenue backlog"
+  },
+  {
+   "start": 162.0,
+   "duration": 3.0,
+   "text": "of about $1.3 billion in mid-2026"
+  },
+  {
+   "start": 165.0,
+   "duration": 2.0,
+   "text": "from commercial contracts and government awards."
+  },
+  {
+   "start": 167.0,
+   "duration": 2.0,
+   "text": "Backlog is not cash, though."
+  },
+  {
+   "start": 169.0,
+   "duration": 3.0,
+   "text": "It is revenue the company expects to recognize as it delivers."
+  },
+  {
+   "start": 172.0,
+   "duration": 2.0,
+   "text": "What are the costs?"
+  },
+  {
+   "start": 174.0,
+   "duration": 4.0,
+   "text": "Satellites, launches, ground stations, and a large engineering team."
+  },
+  {
+   "start": 178.0,
+   "duration": 2.0,
+   "text": "Spending is heavy while the network is built,"
+  },
+  {
+   "start": 180.0,
+   "duration": 4.0,
+   "text": "so raising capital and when carriers start paying is central to the story."
+  },
+  {
+   "start": 184.0,
+   "duration": 2.0,
+   "text": "There is one more factor that shapes the model."
+  },
+  {
+   "start": 186.0,
+   "duration": 2.0,
+   "text": "Timing."
+  },
+  {
+   "start": 188.0,
+   "duration": 2.0,
+   "text": "Carriers pay for service as it becomes real,"
+  },
+  {
+   "start": 190.0,
+   "duration": 3.0,
+   "text": "so revenue is closely linked to how many satellites are operating"
+  },
+  {
+   "start": 193.0,
+   "duration": 2.0,
+   "text": "and which markets have launched."
+  },
+  {
+   "start": 195.0,
+   "duration": 2.0,
+   "text": "According to the company's mid-2026 results,"
+  },
+  {
+   "start": 197.0,
+   "duration": 2.0,
+   "text": "early revenue has come mainly from gateway deliveries"
+  },
+  {
+   "start": 199.0,
+   "duration": 2.0,
+   "text": "and government milestones,"
+  },
+  {
+   "start": 201.0,
+   "duration": 2.0,
+   "text": "while recurring service revenue from carriers"
+  },
+  {
+   "start": 203.0,
+   "duration": 2.0,
+   "text": "is expected to follow as service begins."
+  },
+  {
+   "start": 205.0,
+   "duration": 2.0,
+   "text": "The key question is speed,"
+  },
+  {
+   "start": 207.0,
+   "duration": 3.0,
+   "text": "how quickly the constellation can be built and service launched."
+  },
+  {
+   "start": 210.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 211.0,
+   "duration": 4.0,
+   "text": "This was Episode 14 in the series AST Space Mobile Explained."
+  }
+ ]
+}

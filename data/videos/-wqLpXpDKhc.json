@@ -1,0 +1,104 @@
+{
+ "video_id": "-wqLpXpDKhc",
+ "title": "[AST official] AST SpaceMobile interviews Vodafone's Head of R&D live at the BlueWalker 3 satellite launch",
+ "url": "https://youtu.be/-wqLpXpDKhc",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 26.0,
+   "text": "Luke Ibbotson, the head of group R&D at Vodafone. Luke, really appreciate you coming here."
+  },
+  {
+   "start": 26.0,
+   "duration": 2.0,
+   "text": "It's a pleasure to be here. It's very exciting."
+  },
+  {
+   "start": 28.0,
+   "duration": 9.0,
+   "text": "Yeah, thank you. For our U.S. audience, you might not be as familiar with Vodafone, but Luke, would you mind just telling us a little bit about the size and scale of Vodafone? It's incredible."
+  },
+  {
+   "start": 37.0,
+   "duration": 9.0,
+   "text": "Vodafone is the largest pan-European and African mobile communication company. We operate in 21 markets. We operate in 43 partner markets."
+  },
+  {
+   "start": 46.0,
+   "duration": 12.0,
+   "text": "We have, at last count, around 300 million mobile subscribers. We also have a very large and ever-growing network of IoT devices. We connect about 160 million of those."
+  },
+  {
+   "start": 58.0,
+   "duration": 9.0,
+   "text": "We're one of the fastest-growing fixed-line operators in Europe as well, and we've got several million TV customers, so we're a large outfit."
+  },
+  {
+   "start": 68.0,
+   "duration": 10.0,
+   "text": "That's incredible. We couldn't hope for a better partner. Maybe I'll keep things moving just with one simple question. Tell us about the challenges of connecting the unconnected across your network."
+  },
+  {
+   "start": 78.0,
+   "duration": 7.0,
+   "text": "I'm sure it's varied across countries, but at the end of the day, why don't we have universal cellular connectivity today?"
+  },
+  {
+   "start": 85.0,
+   "duration": 11.0,
+   "text": "As I mentioned a moment ago, we operate in a variety of markets. Some of those markets have terrain where it's impractical or logistically impossible to provide conventional terrestrial networks."
+  },
+  {
+   "start": 96.0,
+   "duration": 8.0,
+   "text": "In those areas, it would be incredible to be able to have something that would complement the terrestrial network and allow us to connect our customers wherever they happen to be."
+  },
+  {
+   "start": 105.0,
+   "duration": 13.0,
+   "text": "It's a particular concern in the African markets, but even in well-developed markets, you will always come across places where it's not been possible to provide the right density of cell towers, and we need to use alternative methods to complement the coverage."
+  },
+  {
+   "start": 118.0,
+   "duration": 10.0,
+   "text": "Great. Maybe one more question before I let you get back to the party. Could you tell the audience a little bit about how we came together to work as a company, what we do together today, how involved you are?"
+  },
+  {
+   "start": 128.0,
+   "duration": 4.0,
+   "text": "Obviously, you're on our board, but it would be great to hear a little bit more meat on the bone."
+  },
+  {
+   "start": 132.0,
+   "duration": 10.0,
+   "text": "Of course. I run the R&D department for Vodafone Globally, so part of my role is to talk to new companies and new people that have got some fantastic ideas."
+  },
+  {
+   "start": 142.0,
+   "duration": 12.0,
+   "text": "Abel came in to see us. He said, I've got a way that we're going to be able to transform the way that satellite communication works in space by allowing normal mobile phones to be connected directly from a satellite."
+  },
+  {
+   "start": 154.0,
+   "duration": 13.0,
+   "text": "Of course, we've heard a few of these things before. They don't often hold water. On this occasion, we went and sat with Abel. We went through the plans, through the vision, through the engineering, everything passed the test, and we were astonished."
+  },
+  {
+   "start": 167.0,
+   "duration": 12.0,
+   "text": "We started to get really excited. This was about four years ago. We went straight back to our CTO, to our CEO. We made a case for investments, and we've been working together as really close partners ever since."
+  },
+  {
+   "start": 179.0,
+   "duration": 5.0,
+   "text": "I think at the moment, this is the most exciting thing that's happening in our industry, and I'm delighted to be here."
+  },
+  {
+   "start": 184.0,
+   "duration": 1.0,
+   "text": "That's great."
+  }
+ ]
+}

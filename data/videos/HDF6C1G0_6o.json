@@ -1,0 +1,429 @@
+{
+ "video_id": "HDF6C1G0_6o",
+ "title": "[AST SpaceMobile Podcast] Why direct-to-cell is not Starlink broadband | AST SpaceMobile Explained (Episode 11)",
+ "url": "https://youtu.be/HDF6C1G0_6o",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.5,
+   "text": "This is episode 11 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.5,
+   "duration": 3.5,
+   "text": "Why direct-to-sell is not Starlink broadband."
+  },
+  {
+   "start": 8.0,
+   "duration": 3.0,
+   "text": "When people hear satellite internet, they think of Starlink."
+  },
+  {
+   "start": 11.0,
+   "duration": 3.0,
+   "text": "So when they hear that satellites will connect to ordinary phones,"
+  },
+  {
+   "start": 14.0,
+   "duration": 2.0,
+   "text": "they assume it is the same thing."
+  },
+  {
+   "start": 16.0,
+   "duration": 1.5,
+   "text": "It is not."
+  },
+  {
+   "start": 17.5,
+   "duration": 3.5,
+   "text": "The difference is one of the most important ideas in this whole series."
+  },
+  {
+   "start": 21.0,
+   "duration": 3.0,
+   "text": "Let's start with what Starlink broadband is."
+  },
+  {
+   "start": 24.0,
+   "duration": 3.5,
+   "text": "You buy a dish about the size of a laptop or a pizza box."
+  },
+  {
+   "start": 27.5,
+   "duration": 3.0,
+   "text": "It has a high-gain antenna, a powerful radio,"
+  },
+  {
+   "start": 30.5,
+   "duration": 3.0,
+   "text": "and it is pointed at the sky with a clear view."
+  },
+  {
+   "start": 33.5,
+   "duration": 3.0,
+   "text": "It talks to a satellite about 550 kilometers up."
+  },
+  {
+   "start": 36.5,
+   "duration": 4.0,
+   "text": "In 2025, the average download speed reported for the service"
+  },
+  {
+   "start": 40.5,
+   "duration": 3.0,
+   "text": "was around 117 megabits per second."
+  },
+  {
+   "start": 43.5,
+   "duration": 5.0,
+   "text": "It is a fast data link between a big antenna you own and a satellite."
+  },
+  {
+   "start": 48.5,
+   "duration": 2.0,
+   "text": "Now, direct-to-sell."
+  },
+  {
+   "start": 50.5,
+   "duration": 2.0,
+   "text": "Here, your phone is the terminal."
+  },
+  {
+   "start": 52.5,
+   "duration": 2.0,
+   "text": "A phone has a tiny antenna,"
+  },
+  {
+   "start": 54.5,
+   "duration": 2.0,
+   "text": "transmits with less than a quarter of a watt,"
+  },
+  {
+   "start": 56.5,
+   "duration": 5.0,
+   "text": "and might be in your pocket or hand, pointed nowhere in particular."
+  },
+  {
+   "start": 61.5,
+   "duration": 2.0,
+   "text": "The satellite has to hear it anyway."
+  },
+  {
+   "start": 63.5,
+   "duration": 3.0,
+   "text": "This is what engineers call the link budget."
+  },
+  {
+   "start": 66.5,
+   "duration": 2.0,
+   "text": "Distance is fixed by physics,"
+  },
+  {
+   "start": 68.5,
+   "duration": 2.0,
+   "text": "since the satellite is hundreds of kilometers away."
+  },
+  {
+   "start": 70.5,
+   "duration": 4.0,
+   "text": "The phone's power is fixed by battery life and regulation,"
+  },
+  {
+   "start": 74.5,
+   "duration": 3.0,
+   "text": "and the phone's antenna is fixed by the size of the phone."
+  },
+  {
+   "start": 77.5,
+   "duration": 3.0,
+   "text": "The only thing left to change is the satellite."
+  },
+  {
+   "start": 80.5,
+   "duration": 3.0,
+   "text": "So direct-to-sell means a different design problem."
+  },
+  {
+   "start": 83.5,
+   "duration": 3.0,
+   "text": "The satellite needs a very large antenna, many beams,"
+  },
+  {
+   "start": 86.5,
+   "duration": 2.0,
+   "text": "and strong signal processing,"
+  },
+  {
+   "start": 88.5,
+   "duration": 3.0,
+   "text": "because it is doing the work the dish would normally do."
+  },
+  {
+   "start": 91.5,
+   "duration": 2.0,
+   "text": "And the spectrum is different, too."
+  },
+  {
+   "start": 93.5,
+   "duration": 2.0,
+   "text": "Instead of dedicated satellite bands,"
+  },
+  {
+   "start": 95.5,
+   "duration": 2.0,
+   "text": "direct-to-sell uses cellular spectrum,"
+  },
+  {
+   "start": 97.5,
+   "duration": 2.0,
+   "text": "the same radio bands your phone already uses,"
+  },
+  {
+   "start": 99.5,
+   "duration": 3.0,
+   "text": "because that is what the phone's radio understands."
+  },
+  {
+   "start": 102.5,
+   "duration": 2.0,
+   "text": "What does that mean for speeds?"
+  },
+  {
+   "start": 104.5,
+   "duration": 4.0,
+   "text": "A dish connects at broadband speeds to one customer."
+  },
+  {
+   "start": 108.5,
+   "duration": 4.0,
+   "text": "A satellite beam to phones is shared by everyone in a large area."
+  },
+  {
+   "start": 112.5,
+   "duration": 3.0,
+   "text": "Independent trackers describe early direct-to-sell data speeds"
+  },
+  {
+   "start": 115.5,
+   "duration": 2.0,
+   "text": "from Starlink as modest,"
+  },
+  {
+   "start": 117.5,
+   "duration": 2.0,
+   "text": "in the range of hundreds of kilobits per second."
+  },
+  {
+   "start": 119.5,
+   "duration": 2.0,
+   "text": "AST aims much higher,"
+  },
+  {
+   "start": 121.5,
+   "duration": 2.0,
+   "text": "with peak speeds that its first-generation satellites"
+  },
+  {
+   "start": 123.5,
+   "duration": 3.0,
+   "text": "have shown at nearly 100 megabits per second,"
+  },
+  {
+   "start": 126.5,
+   "duration": 3.0,
+   "text": "and a goal of close to 200 with the next design."
+  },
+  {
+   "start": 129.5,
+   "duration": 1.0,
+   "text": "Peak is not typical,"
+  },
+  {
+   "start": 130.5,
+   "duration": 3.0,
+   "text": "and the company still has to show this at scale."
+  },
+  {
+   "start": 133.5,
+   "duration": 1.0,
+   "text": "What does the user see?"
+  },
+  {
+   "start": 134.5,
+   "duration": 2.0,
+   "text": "With broadband, you install hardware"
+  },
+  {
+   "start": 136.5,
+   "duration": 2.0,
+   "text": "and get a home Internet connection."
+  },
+  {
+   "start": 138.5,
+   "duration": 2.0,
+   "text": "With direct-to-sell, you install nothing"
+  },
+  {
+   "start": 140.5,
+   "duration": 1.0,
+   "text": "and get coverage on your phone,"
+  },
+  {
+   "start": 141.5,
+   "duration": 2.0,
+   "text": "as part of your carrier plan."
+  },
+  {
+   "start": 143.5,
+   "duration": 2.0,
+   "text": "So think of two different products."
+  },
+  {
+   "start": 145.5,
+   "duration": 2.0,
+   "text": "Broadband is a home or vehicle Internet service"
+  },
+  {
+   "start": 147.5,
+   "duration": 2.0,
+   "text": "that happens to use satellites."
+  },
+  {
+   "start": 149.5,
+   "duration": 3.0,
+   "text": "Direct-to-sell is mobile coverage that happens to use satellites."
+  },
+  {
+   "start": 152.5,
+   "duration": 2.0,
+   "text": "One is a replacement for your router."
+  },
+  {
+   "start": 154.5,
+   "duration": 2.0,
+   "text": "The other is a replacement for the missing tower."
+  },
+  {
+   "start": 156.5,
+   "duration": 3.0,
+   "text": "A useful way to think about it is an analogy."
+  },
+  {
+   "start": 159.5,
+   "duration": 2.0,
+   "text": "Broadband is like a garden hose with a big nozzle,"
+  },
+  {
+   "start": 161.5,
+   "duration": 2.0,
+   "text": "pointed at one place."
+  },
+  {
+   "start": 163.5,
+   "duration": 1.0,
+   "text": "Direct-to-sell is like a sprinkler,"
+  },
+  {
+   "start": 164.5,
+   "duration": 2.0,
+   "text": "covering a whole lawn at once,"
+  },
+  {
+   "start": 166.5,
+   "duration": 2.0,
+   "text": "with a smaller flow reaching each spot."
+  },
+  {
+   "start": 168.5,
+   "duration": 2.0,
+   "text": "Both use water, but they are built for different jobs."
+  },
+  {
+   "start": 170.5,
+   "duration": 3.0,
+   "text": "In practice, many people will end up with both."
+  },
+  {
+   "start": 173.5,
+   "duration": 2.0,
+   "text": "A home or business in a remote area,"
+  },
+  {
+   "start": 175.5,
+   "duration": 1.0,
+   "text": "or a boat or an RV,"
+  },
+  {
+   "start": 176.5,
+   "duration": 3.0,
+   "text": "may prefer a DISH for steady, fast Internet."
+  },
+  {
+   "start": 179.5,
+   "duration": 2.0,
+   "text": "A hiker, a driver, or a rural worker"
+  },
+  {
+   "start": 181.5,
+   "duration": 2.0,
+   "text": "with only a phone will prefer direct-to-sell."
+  },
+  {
+   "start": 183.5,
+   "duration": 2.0,
+   "text": "There is also a cost difference."
+  },
+  {
+   "start": 185.5,
+   "duration": 2.0,
+   "text": "A DISH needs hardware and a subscription."
+  },
+  {
+   "start": 187.5,
+   "duration": 3.0,
+   "text": "Direct-to-sell is expected to be added to a mobile plan,"
+  },
+  {
+   "start": 190.5,
+   "duration": 2.0,
+   "text": "either as a small extra fee or included,"
+  },
+  {
+   "start": 192.5,
+   "duration": 2.0,
+   "text": "although each carrier will decide."
+  },
+  {
+   "start": 194.5,
+   "duration": 2.0,
+   "text": "The key point is that these services are not direct rivals."
+  },
+  {
+   "start": 196.5,
+   "duration": 3.0,
+   "text": "They solve different problems, and both can grow."
+  },
+  {
+   "start": 199.5,
+   "duration": 3.0,
+   "text": "Next, how AST compares with SpaceX and direct-to-sell."
+  },
+  {
+   "start": 202.5,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 203.5,
+   "duration": 1.0,
+   "text": "This was episode 11 in the series,"
+  },
+  {
+   "start": 204.5,
+   "duration": 2.0,
+   "text": "AST Space Mobile Explained."
+  }
+ ]
+}

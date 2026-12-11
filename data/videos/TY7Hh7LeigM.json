@@ -1,0 +1,349 @@
+{
+ "video_id": "TY7Hh7LeigM",
+ "title": "[AST official] American Tower CTO Speaks About AST SpaceMobile Ahead of the BlueBird 1-5 Satellite Mission Launch",
+ "url": "https://youtu.be/TY7Hh7LeigM",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 6.0,
+   "text": "Hello, my name is Ed Knapp and I'm the CTO at American Tower."
+  },
+  {
+   "start": 6.0,
+   "duration": 3.0,
+   "text": "American Tower is a leading independent digital infrastructure company"
+  },
+  {
+   "start": 9.0,
+   "duration": 4.0,
+   "text": "operating both wireless towers and data centers around the world."
+  },
+  {
+   "start": 13.0,
+   "duration": 4.0,
+   "text": "Several years ago, American Tower had the opportunity to make an investment in AST SpaceMobile."
+  },
+  {
+   "start": 17.0,
+   "duration": 3.0,
+   "text": "As part of that investment, I became a director of the business."
+  },
+  {
+   "start": 20.0,
+   "duration": 5.0,
+   "text": "Abel and the team's vision was about connecting everyone, everywhere on this planet."
+  },
+  {
+   "start": 25.0,
+   "duration": 4.0,
+   "text": "And our vision of building a more connected world is something we shared."
+  },
+  {
+   "start": 29.0,
+   "duration": 4.0,
+   "text": "Also, because of our business, we have distributed assets globally,"
+  },
+  {
+   "start": 33.0,
+   "duration": 3.0,
+   "text": "both in terms of towers and data centers in many countries around the world."
+  },
+  {
+   "start": 36.0,
+   "duration": 3.0,
+   "text": "And in order to make the satellite come to life,"
+  },
+  {
+   "start": 39.0,
+   "duration": 5.0,
+   "text": "we have to deploy gateways that connect the satellite to the rest of the internet terrestrially."
+  },
+  {
+   "start": 44.0,
+   "duration": 4.0,
+   "text": "We can help them accelerate the opportunity for that infrastructure to be put in place."
+  },
+  {
+   "start": 48.0,
+   "duration": 3.0,
+   "text": "So it's fundamentally part of our core DNA at American Tower."
+  },
+  {
+   "start": 52.0,
+   "duration": 5.0,
+   "text": "And ultimately, the vision that most people have is that the terrestrial network and the satellite networks,"
+  },
+  {
+   "start": 57.0,
+   "duration": 4.0,
+   "text": "especially one that could deliver direct-to-device broadband,"
+  },
+  {
+   "start": 61.0,
+   "duration": 3.0,
+   "text": "which is fundamentally a shift that Abel and the team in that vision had,"
+  },
+  {
+   "start": 64.0,
+   "duration": 4.0,
+   "text": "we can make that happen in a way that is more seamless."
+  },
+  {
+   "start": 68.0,
+   "duration": 3.0,
+   "text": "And we can leverage the data between the satellite and the terrestrial"
+  },
+  {
+   "start": 71.0,
+   "duration": 3.0,
+   "text": "to have better performing networks for our customers."
+  },
+  {
+   "start": 74.0,
+   "duration": 5.0,
+   "text": "As a CTO, you're always looking for the latest technology."
+  },
+  {
+   "start": 79.0,
+   "duration": 3.0,
+   "text": "You're trying to find ways to help your business grow."
+  },
+  {
+   "start": 82.0,
+   "duration": 4.0,
+   "text": "You're trying to find ways to transform the way you do business"
+  },
+  {
+   "start": 86.0,
+   "duration": 3.0,
+   "text": "so that ultimately shareholders are going to benefit."
+  },
+  {
+   "start": 89.0,
+   "duration": 3.0,
+   "text": "From a technical perspective, there are always challenges, right?"
+  },
+  {
+   "start": 92.0,
+   "duration": 4.0,
+   "text": "Timeline of when things have, the risk of whether a technology is going to make it or not."
+  },
+  {
+   "start": 96.0,
+   "duration": 5.0,
+   "text": "And ultimately, when I looked at ASD SpaceMobile and we looked at the opportunity,"
+  },
+  {
+   "start": 101.0,
+   "duration": 2.0,
+   "text": "the opportunity is huge, right?"
+  },
+  {
+   "start": 103.0,
+   "duration": 3.0,
+   "text": "So it's something that finally gets your attention."
+  },
+  {
+   "start": 106.0,
+   "duration": 3.0,
+   "text": "It's pretty exciting to see that whole journey."
+  },
+  {
+   "start": 109.0,
+   "duration": 4.0,
+   "text": "And I'm looking forward to the launch, the upcoming launch,"
+  },
+  {
+   "start": 113.0,
+   "duration": 2.0,
+   "text": "and the ability for those satellites to deliver services"
+  },
+  {
+   "start": 115.0,
+   "duration": 4.0,
+   "text": "and the beginning of commercial capabilities and scale."
+  },
+  {
+   "start": 119.0,
+   "duration": 3.0,
+   "text": "The upcoming Bluebird mission is a very exciting point in that milestone"
+  },
+  {
+   "start": 122.0,
+   "duration": 3.0,
+   "text": "and journey for ASD SpaceMobile."
+  },
+  {
+   "start": 125.0,
+   "duration": 5.0,
+   "text": "First, the most important milestone, which has been the history of getting to this point,"
+  },
+  {
+   "start": 130.0,
+   "duration": 7.0,
+   "text": "is the manufacturability and the scale at which now ASD SpaceMobile is able to deliver these satellites."
+  },
+  {
+   "start": 137.0,
+   "duration": 6.0,
+   "text": "When these satellites unfold and when they can make connectivity to, again,"
+  },
+  {
+   "start": 143.0,
+   "duration": 4.0,
+   "text": "your average smartphone in a broadband connectivity directed device,"
+  },
+  {
+   "start": 147.0,
+   "duration": 6.0,
+   "text": "that was proven in Blue Walker 3, but now it's going to be proven at a commercial grade and at scale."
+  },
+  {
+   "start": 153.0,
+   "duration": 4.0,
+   "text": "And I'm really excited about the effort that the team had put in over the last few years"
+  },
+  {
+   "start": 157.0,
+   "duration": 6.0,
+   "text": "to learn from all of the previous work and to have that culminate now"
+  },
+  {
+   "start": 163.0,
+   "duration": 5.0,
+   "text": "in what would be an exciting next few months post-launch on, again, the arrival"
+  },
+  {
+   "start": 168.0,
+   "duration": 5.0,
+   "text": "and, again, the positioning of the satellites in the sky for various customers"
+  },
+  {
+   "start": 173.0,
+   "duration": 6.0,
+   "text": "and the ability for those customers to now realize value and connectivity on a commercial basis."
+  },
+  {
+   "start": 179.0,
+   "duration": 2.0,
+   "text": "And that's really exciting for me."
+  },
+  {
+   "start": 181.0,
+   "duration": 4.0,
+   "text": "What we're seeing is the ability to enhance public safety, close the digital divide,"
+  },
+  {
+   "start": 185.0,
+   "duration": 6.0,
+   "text": "to be in a position where fundamentally the operators who we serve can further expand their network and capability"
+  },
+  {
+   "start": 191.0,
+   "duration": 3.0,
+   "text": "in a more reliable and high-performing way."
+  },
+  {
+   "start": 194.0,
+   "duration": 3.0,
+   "text": "That's ultimately the initial transformation."
+  },
+  {
+   "start": 197.0,
+   "duration": 8.0,
+   "text": "But what's enabled that is recently the FCC, through its order on supplemental coverage from space, or SCS,"
+  },
+  {
+   "start": 205.0,
+   "duration": 6.0,
+   "text": "it really set the groundwork in a leading way globally for how terrestrial spectrum can be used"
+  },
+  {
+   "start": 212.0,
+   "duration": 2.0,
+   "text": "in a non-terrestrial way in a satellite."
+  },
+  {
+   "start": 214.0,
+   "duration": 3.0,
+   "text": "And we saw that where operatives in the U.S. have come together"
+  },
+  {
+   "start": 217.0,
+   "duration": 4.0,
+   "text": "to be able to put that spectrum to work to serve those purposes."
+  },
+  {
+   "start": 221.0,
+   "duration": 5.0,
+   "text": "And in the past, when I spoke about this opportunity, and these are very complementary networks,"
+  },
+  {
+   "start": 226.0,
+   "duration": 5.0,
+   "text": "I talked about today users don't expect to have coverage everywhere all the time."
+  },
+  {
+   "start": 231.0,
+   "duration": 2.0,
+   "text": "And I said in the future they will demand it."
+  },
+  {
+   "start": 233.0,
+   "duration": 2.0,
+   "text": "Well, that future is now."
+  },
+  {
+   "start": 235.0,
+   "duration": 3.0,
+   "text": "This is the final frontier, if you will, in wireless."
+  },
+  {
+   "start": 238.0,
+   "duration": 4.0,
+   "text": "I've spent a long time in my career transforming from 1G to 6G,"
+  },
+  {
+   "start": 242.0,
+   "duration": 7.0,
+   "text": "all the different wireless technologies that people have done research on, had to build and execute on,"
+  },
+  {
+   "start": 249.0,
+   "duration": 4.0,
+   "text": "many challenging, let's call it, capabilities that were overcome."
+  },
+  {
+   "start": 253.0,
+   "duration": 3.0,
+   "text": "This is one of those huge challenges."
+  },
+  {
+   "start": 256.0,
+   "duration": 5.0,
+   "text": "And it's such, you know, Albel and the team should have a lot of pride in what they've accomplished to date."
+  },
+  {
+   "start": 261.0,
+   "duration": 2.0,
+   "text": "And there's obviously a lot more to come."
+  },
+  {
+   "start": 263.0,
+   "duration": 8.0,
+   "text": "But with that, I see that the future of connectivity everywhere at any time is now."
+  },
+  {
+   "start": 271.0,
+   "duration": 6.0,
+   "text": "And Bluebird 1 and the five satellites will be another major step in that journey."
+  },
+  {
+   "start": 277.0,
+   "duration": 2.0,
+   "text": "And it's super exciting to be part of it."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "video_id": "wMz0JBHr_dk",
+ "title": "[AST official] AST SpaceMobile interviews Nokia Senior Vice President live at the BlueWalker 3 satellite launch",
+ "url": "https://youtu.be/wMz0JBHr_dk",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 26.0,
+   "text": "So maybe we'll get started. Would you mind telling our audience a little bit about Nokia?"
+  },
+  {
+   "start": 27.0,
+   "duration": 12.0,
+   "text": "Maybe most of the people know or remember Nokia for the mobile phone. Actually, we changed many times business in more than 150 years of life. Now we are building critical network infrastructure."
+  },
+  {
+   "start": 39.0,
+   "duration": 12.0,
+   "text": "At the edge of technology, our mission is to create technology that helps to work, to act together, and this definitely took over the entire planet."
+  },
+  {
+   "start": 51.0,
+   "duration": 6.0,
+   "text": "The initiative with AST is probably one of the best we can have to connect the entire planet."
+  },
+  {
+   "start": 57.0,
+   "duration": 9.0,
+   "text": "Yeah, absolutely. Thank you for that. Maybe if you wouldn't mind, tell the audience a little bit about how we came to work together, how long we've been working together, what that initiative looks like."
+  },
+  {
+   "start": 66.0,
+   "duration": 13.0,
+   "text": "The venture started two years ago with engagement between AST and our Bell Labs branch, our high technology branch. We started thinking, how can we build something really different?"
+  },
+  {
+   "start": 80.0,
+   "duration": 16.0,
+   "text": "The idea was definitely of AST, but we contributed to make it possible. So we inherited all the knowledge that Nokia has developed in more than 150 years of life and take this knowledge to the edge of what is possible today."
+  },
+  {
+   "start": 96.0,
+   "duration": 3.0,
+   "text": "What we are building is probably at the edge of what is possible."
+  },
+  {
+   "start": 99.0,
+   "duration": 11.0,
+   "text": "I think the challenge of connecting satellite to cell phones, I think we all intuitively understand, is a very big challenge. Would you mind telling us a little bit about how that's possible and why it hasn't been possible to date, really?"
+  },
+  {
+   "start": 110.0,
+   "duration": 10.0,
+   "text": "Well, to connect a mobile phone to the satellite has been possible for a few years, but to connect a standard 3GPP phone to the satellite, that's a real challenge."
+  },
+  {
+   "start": 120.0,
+   "duration": 12.0,
+   "text": "To make it simple from the customer point of view, the customer will not even realize that it's connected to the satellite. I mean, it will be roaming from terrestrial network to non-terrestrial network in a completely seamless way."
+  },
+  {
+   "start": 132.0,
+   "duration": 7.0,
+   "text": "And this complexity that is hidden to the customer is what makes it difficult to build in the network."
+  },
+  {
+   "start": 139.0,
+   "duration": 10.0,
+   "text": "There are challenges like the distance of the satellite to the user that increase, obviously, the round-trip delay, the Doppler effect created by the speed of the satellite."
+  },
+  {
+   "start": 149.0,
+   "duration": 18.0,
+   "text": "So there are quite a few challenges that the technology needs to cope with, and that's what we are working together with AST, developing specific software that allows the base station of Nokia that's based on the Rift Shark SoC to cope with this complexity."
+  },
+  {
+   "start": 167.0,
+   "duration": 7.0,
+   "text": "Can you talk a little bit about how the initiative with AST kind of fits into your overall corporate goals at Nokia?"
+  },
+  {
+   "start": 174.0,
+   "duration": 6.0,
+   "text": "Yeah. One of our missions, as you said, is to connect as many people as possible."
+  },
+  {
+   "start": 180.0,
+   "duration": 9.0,
+   "text": "Network is a critical asset, and it's important for the development of the country and the people that actually are in the country."
+  },
+  {
+   "start": 189.0,
+   "duration": 4.0,
+   "text": "So one of our missions is to connect everybody, everywhere."
+  },
+  {
+   "start": 193.0,
+   "duration": 10.0,
+   "text": "And this is today really the only solution that allows to connect everybody, everywhere, because it's based on satellite."
+  },
+  {
+   "start": 203.0,
+   "duration": 9.0,
+   "text": "The terrestrial network has an intrinsic limitation on the fact that it cannot cover desert area or ocean, while a satellite solution is the only one."
+  },
+  {
+   "start": 212.0,
+   "duration": 5.0,
+   "text": "The challenge in the past has been, OK, but I need a special terminal. I need something special."
+  },
+  {
+   "start": 217.0,
+   "duration": 8.0,
+   "text": "What is really super great of this solution is you don't need anything special. You just need a mobile 4 or 5G phone, and that works."
+  },
+  {
+   "start": 225.0,
+   "duration": 9.0,
+   "text": "And this is really very much in line with our target to give everybody in the world the possibility to connect to the network and to develop."
+  },
+  {
+   "start": 234.0,
+   "duration": 3.0,
+   "text": "Great. Thank you very much, Giuseppe, for joining us tonight."
+  },
+  {
+   "start": 237.0,
+   "duration": 3.0,
+   "text": "Yeah, welcome. And thank you for inviting us. It's a really great day today."
+  },
+  {
+   "start": 240.0,
+   "duration": 1.0,
+   "text": "Absolutely."
+  },
+  {
+   "start": 247.0,
+   "duration": 1.0,
+   "text": "Thank you."
+  }
+ ]
+}

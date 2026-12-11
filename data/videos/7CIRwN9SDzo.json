@@ -1,0 +1,374 @@
+{
+ "video_id": "7CIRwN9SDzo",
+ "title": "[AST official] AST SpaceMobile's BlueWalker 3 direct-to-cell test satellite launches to orbit from Cape Canaveral",
+ "url": "https://youtu.be/7CIRwN9SDzo",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 22.0,
+   "text": "Music"
+  },
+  {
+   "start": 22.0,
+   "duration": 3.0,
+   "text": "Falcon 9 is in startup."
+  },
+  {
+   "start": 25.0,
+   "duration": 11.0,
+   "text": "And with that, the flight computers have now taken over the launch countdown."
+  },
+  {
+   "start": 36.0,
+   "duration": 3.0,
+   "text": "SpaceX launch director, go for launch."
+  },
+  {
+   "start": 39.0,
+   "duration": 14.0,
+   "text": "Awesome news. We are go for launch, so let's watch as Falcon 9 lifts off."
+  },
+  {
+   "start": 53.0,
+   "duration": 14.0,
+   "text": "T-minus 30 seconds."
+  },
+  {
+   "start": 67.0,
+   "duration": 5.0,
+   "text": "15 seconds."
+  },
+  {
+   "start": 72.0,
+   "duration": 12.0,
+   "text": "T-minus 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, ignition."
+  },
+  {
+   "start": 84.0,
+   "duration": 9.0,
+   "text": "And lift off of Falcon 9. Go BlueWalker 3. Go Starlink."
+  },
+  {
+   "start": 93.0,
+   "duration": 3.0,
+   "text": "Vehicle is pitching downrange."
+  },
+  {
+   "start": 96.0,
+   "duration": 28.0,
+   "text": "V-1 propulsion is nominal."
+  },
+  {
+   "start": 124.0,
+   "duration": 11.0,
+   "text": "What you are seeing on your screen is Falcon 9 accelerating AST SpaceMobile's BlueWalker 3 and our Starlink satellites into space."
+  },
+  {
+   "start": 135.0,
+   "duration": 9.0,
+   "text": "This is a record 14th flight for this first stage booster."
+  },
+  {
+   "start": 144.0,
+   "duration": 2.0,
+   "text": "And we are coming up on..."
+  },
+  {
+   "start": 146.0,
+   "duration": 3.0,
+   "text": "Falcon 9 is supersonic."
+  },
+  {
+   "start": 149.0,
+   "duration": 29.0,
+   "text": "We are coming up on max Q."
+  },
+  {
+   "start": 179.0,
+   "duration": 3.0,
+   "text": "And we are just about a minute..."
+  },
+  {
+   "start": 182.0,
+   "duration": 7.0,
+   "text": "We are just about a minute away from a few events happening rapidly back-to-back."
+  },
+  {
+   "start": 189.0,
+   "duration": 13.0,
+   "text": "That will be MECO, our main engine cutoff, followed by stage separation, SES-1, and fairing deploy."
+  },
+  {
+   "start": 203.0,
+   "duration": 9.0,
+   "text": "And you are seeing a cool view from the first stage looking aft to the M1D engines on the vehicle."
+  },
+  {
+   "start": 212.0,
+   "duration": 5.0,
+   "text": "And MECO will be where all nine of those M1D engines shut down."
+  },
+  {
+   "start": 217.0,
+   "duration": 5.0,
+   "text": "That helps slow the vehicle down as it separates from the second stage."
+  },
+  {
+   "start": 222.0,
+   "duration": 5.0,
+   "text": "And then SES-1 is second stage engine start one, and that is where the MVAC engine will ignite,"
+  },
+  {
+   "start": 227.0,
+   "duration": 10.0,
+   "text": "and then shortly followed by the fairing deploy."
+  },
+  {
+   "start": 237.0,
+   "duration": 10.0,
+   "text": "Main engine cutoff."
+  },
+  {
+   "start": 247.0,
+   "duration": 9.0,
+   "text": "MVAC ignition."
+  },
+  {
+   "start": 256.0,
+   "duration": 2.0,
+   "text": "There we had MECO stage separation."
+  },
+  {
+   "start": 258.0,
+   "duration": 7.0,
+   "text": "On your right-hand screen, you can see the MVAC engine igniting."
+  },
+  {
+   "start": 265.0,
+   "duration": 3.0,
+   "text": "And we heard..."
+  },
+  {
+   "start": 268.0,
+   "duration": 5.0,
+   "text": "We heard a confirmation of fairing deploy."
+  },
+  {
+   "start": 274.0,
+   "duration": 5.0,
+   "text": "That marks the fifth flight for one of the fairing halves and the fourth flight for the other fairing half,"
+  },
+  {
+   "start": 279.0,
+   "duration": 13.0,
+   "text": "and we will attempt to recover both fairing halves again to use on a future launch."
+  },
+  {
+   "start": 292.0,
+   "duration": 3.0,
+   "text": "And there you can see on your right-hand screen the fairing halves deploying."
+  },
+  {
+   "start": 322.0,
+   "duration": 20.0,
+   "text": "What you are seeing on your screen is a view from the second stage looking at our MVAC engine."
+  },
+  {
+   "start": 342.0,
+   "duration": 2.0,
+   "text": "Stage one is making its..."
+  },
+  {
+   "start": 344.0,
+   "duration": 3.0,
+   "text": "Acquisition of signal."
+  },
+  {
+   "start": 347.0,
+   "duration": 8.0,
+   "text": "Stage one is making its way back down to Earth, and today's mission marks SpaceX's 179th overall launch."
+  },
+  {
+   "start": 355.0,
+   "duration": 5.0,
+   "text": "The first stage booster supporting this mission previously launched Crew Demo-2,"
+  },
+  {
+   "start": 360.0,
+   "duration": 10.0,
+   "text": "Anasys-2, CRS-21, Transporter-1, Transporter-3, and eight Starlink missions."
+  },
+  {
+   "start": 390.0,
+   "duration": 10.0,
+   "text": "While stage one is making its way back down to Earth,"
+  },
+  {
+   "start": 400.0,
+   "duration": 5.0,
+   "text": "in just under a minute from now will be the next burn for the vehicle."
+  },
+  {
+   "start": 405.0,
+   "duration": 5.0,
+   "text": "That is the entry burn, and that's where three of the nine M1D engines will reignite."
+  },
+  {
+   "start": 410.0,
+   "duration": 8.0,
+   "text": "That helps slow the vehicle down as it reenters back into the Earth's atmosphere."
+  },
+  {
+   "start": 418.0,
+   "duration": 6.0,
+   "text": "And just about a minute and a half after the entry burn will be the landing burn for the first stage."
+  },
+  {
+   "start": 424.0,
+   "duration": 7.0,
+   "text": "The landing burn only needs a single engine to help slow the vehicle down as it attempts to touch down."
+  },
+  {
+   "start": 431.0,
+   "duration": 5.0,
+   "text": "Today will be on our drone ship a shortfall of Gravitas."
+  },
+  {
+   "start": 462.0,
+   "duration": 5.0,
+   "text": "Stage one entry burn startup."
+  },
+  {
+   "start": 467.0,
+   "duration": 5.0,
+   "text": "And there you heard that call out, but you can see on your left-hand screen a view from the first stage"
+  },
+  {
+   "start": 472.0,
+   "duration": 8.0,
+   "text": "with those three engines reigniting and lighting up that screen."
+  },
+  {
+   "start": 480.0,
+   "duration": 3.0,
+   "text": "Stage one entry burn shutdown."
+  },
+  {
+   "start": 483.0,
+   "duration": 3.0,
+   "text": "Stage one FDS is safe."
+  },
+  {
+   "start": 486.0,
+   "duration": 4.0,
+   "text": "And that concludes the entry burn for the first stage."
+  },
+  {
+   "start": 490.0,
+   "duration": 4.0,
+   "text": "Both vehicles continue to follow nominal trajectories."
+  },
+  {
+   "start": 494.0,
+   "duration": 2.0,
+   "text": "And good call outs there."
+  },
+  {
+   "start": 496.0,
+   "duration": 16.0,
+   "text": "Both first stage one and stage two are on nominal trajectories."
+  },
+  {
+   "start": 512.0,
+   "duration": 7.0,
+   "text": "Again, we are on just about a minute away from the landing burn beginning on the first stage."
+  },
+  {
+   "start": 519.0,
+   "duration": 5.0,
+   "text": "And while the first stage booster is attempting to land, we will also have SECO,"
+  },
+  {
+   "start": 524.0,
+   "duration": 4.0,
+   "text": "or second stage engine cutoff one, around the same time."
+  },
+  {
+   "start": 528.0,
+   "duration": 12.0,
+   "text": "So listen in for those call outs."
+  },
+  {
+   "start": 541.0,
+   "duration": 10.0,
+   "text": "Stage one transonic."
+  },
+  {
+   "start": 551.0,
+   "duration": 5.0,
+   "text": "Expected loss of signal, CAPE."
+  },
+  {
+   "start": 556.0,
+   "duration": 6.0,
+   "text": "Stage two terminal guts."
+  },
+  {
+   "start": 562.0,
+   "duration": 1.0,
+   "text": "Good call outs."
+  },
+  {
+   "start": 563.0,
+   "duration": 10.0,
+   "text": "We should be having the landing burn beginning on stage one here in just a few seconds."
+  },
+  {
+   "start": 573.0,
+   "duration": 2.0,
+   "text": "Stage one landing burn."
+  },
+  {
+   "start": 575.0,
+   "duration": 6.0,
+   "text": "And there you can see that single engine lighting up your left-hand screen as Falcon 9 attempts to land"
+  },
+  {
+   "start": 581.0,
+   "duration": 6.0,
+   "text": "on our drone ship, a shortfall of Gravitas."
+  },
+  {
+   "start": 587.0,
+   "duration": 7.0,
+   "text": "Landing light deployed."
+  },
+  {
+   "start": 594.0,
+   "duration": 2.0,
+   "text": "Stage one landing confirmed."
+  },
+  {
+   "start": 596.0,
+   "duration": 4.0,
+   "text": "And great news, Falcon 9 has landed."
+  },
+  {
+   "start": 600.0,
+   "duration": 5.0,
+   "text": "This is a record-breaking 14th landing for this booster."
+  },
+  {
+   "start": 605.0,
+   "duration": 3.0,
+   "text": "And awesome view there on your screen."
+  },
+  {
+   "start": 617.0,
+   "duration": 7.0,
+   "text": "NASA Jet Propulsion Laboratory, California Institute of Technology"
+  }
+ ]
+}

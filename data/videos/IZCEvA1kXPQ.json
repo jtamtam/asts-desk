@@ -1,0 +1,364 @@
+{
+ "video_id": "IZCEvA1kXPQ",
+ "title": "[AST SpaceMobile Podcast] What makes AST different | AST SpaceMobile Explained (Episode 10)",
+ "url": "https://youtu.be/IZCEvA1kXPQ",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.36,
+   "text": "This is Episode 10 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.36,
+   "duration": 1.84,
+   "text": "What makes AST different?"
+  },
+  {
+   "start": 6.2,
+   "duration": 3.3,
+   "text": "There are now several companies trying to connect satellites to phones."
+  },
+  {
+   "start": 9.5,
+   "duration": 2.94,
+   "text": "So what makes AST different?"
+  },
+  {
+   "start": 12.44,
+   "duration": 2.96,
+   "text": "Let's go through the main design choices one by one."
+  },
+  {
+   "start": 15.4,
+   "duration": 2.04,
+   "text": "First, the antenna."
+  },
+  {
+   "start": 17.44,
+   "duration": 2.66,
+   "text": "AST bets on very large satellites."
+  },
+  {
+   "start": 20.1,
+   "duration": 4.36,
+   "text": "The next generation design has a phased array of about 2,400 square feet,"
+  },
+  {
+   "start": 24.46,
+   "duration": 4.88,
+   "text": "which the company describes as the largest commercial communications array in low Earth orbit."
+  },
+  {
+   "start": 29.34,
+   "duration": 1.26,
+   "text": "The thinking is simple."
+  },
+  {
+   "start": 30.6,
+   "duration": 2.9,
+   "text": "The bigger the antenna, the better the link to a small phone,"
+  },
+  {
+   "start": 33.5,
+   "duration": 2.34,
+   "text": "and the more data each satellite can carry."
+  },
+  {
+   "start": 35.84,
+   "duration": 4.44,
+   "text": "The company claims about 10 times the capacity of its first generation design."
+  },
+  {
+   "start": 40.28,
+   "duration": 1.86,
+   "text": "Second, the phone."
+  },
+  {
+   "start": 42.14,
+   "duration": 3.36,
+   "text": "The company's design is built around unmodified smartphones."
+  },
+  {
+   "start": 45.5,
+   "duration": 2.28,
+   "text": "The satellite is the one that adapts."
+  },
+  {
+   "start": 47.78,
+   "duration": 3.66,
+   "text": "No new chipset, no special app, no firmware update."
+  },
+  {
+   "start": 51.44,
+   "duration": 4.46,
+   "text": "If your phone works on a normal network, it is meant to work with the satellite."
+  },
+  {
+   "start": 55.9,
+   "duration": 1.84,
+   "text": "Third, the network."
+  },
+  {
+   "start": 57.78,
+   "duration": 2.7,
+   "text": "AST uses native cellular technology,"
+  },
+  {
+   "start": 60.48,
+   "duration": 3.0,
+   "text": "the same standards the carrier already runs on the ground."
+  },
+  {
+   "start": 63.48,
+   "duration": 4.06,
+   "text": "That means the carrier's core network treats the satellite as another cell."
+  },
+  {
+   "start": 67.54,
+   "duration": 2.66,
+   "text": "A call can be a regular voiceover LTE call,"
+  },
+  {
+   "start": 70.2,
+   "duration": 5.0,
+   "text": "and the first native calls of that type were completed on AT&T and Verizon networks."
+  },
+  {
+   "start": 75.2,
+   "duration": 2.38,
+   "text": "Fourth, the business model."
+  },
+  {
+   "start": 77.58,
+   "duration": 1.86,
+   "text": "AST does not sell to consumers."
+  },
+  {
+   "start": 79.44,
+   "duration": 2.96,
+   "text": "It sells to mobile operators, which use their own spectrum,"
+  },
+  {
+   "start": 82.4,
+   "duration": 2.18,
+   "text": "their own customers, and their own billing."
+  },
+  {
+   "start": 84.58,
+   "duration": 4.06,
+   "text": "The satellite company brings the sky, the carrier brings everything else."
+  },
+  {
+   "start": 88.64,
+   "duration": 1.88,
+   "text": "Fifth, the hardware."
+  },
+  {
+   "start": 90.52,
+   "duration": 3.6,
+   "text": "The company designs its own satellites and its own signal processing chip,"
+  },
+  {
+   "start": 94.12,
+   "duration": 5.9,
+   "text": "the AST5000, and says it holds about 3,900 patent and patent-pending claims."
+  },
+  {
+   "start": 100.02,
+   "duration": 2.36,
+   "text": "Building in-house gives control over the design,"
+  },
+  {
+   "start": 102.38,
+   "duration": 4.6,
+   "text": "and the company has built a manufacturing base of over 500,000 square feet."
+  },
+  {
+   "start": 106.98,
+   "duration": 2.24,
+   "text": "Sixth, the spectrum plan."
+  },
+  {
+   "start": 109.22,
+   "duration": 1.86,
+   "text": "Besides the carrier's own spectrum,"
+  },
+  {
+   "start": 111.08,
+   "duration": 3.16,
+   "text": "the company is building a global position in satellite spectrum,"
+  },
+  {
+   "start": 114.24,
+   "duration": 4.06,
+   "text": "including rights in the S-band and agreed rights to L-band spectrum in North America."
+  },
+  {
+   "start": 118.3,
+   "duration": 2.04,
+   "text": "We cover that in its own video."
+  },
+  {
+   "start": 120.34,
+   "duration": 2.0,
+   "text": "Seventh, the target."
+  },
+  {
+   "start": 122.34,
+   "duration": 3.16,
+   "text": "Many direct-to-cell systems today start with texting."
+  },
+  {
+   "start": 125.5,
+   "duration": 4.24,
+   "text": "AST is designing for broadband, meaning real voice and data speeds,"
+  },
+  {
+   "start": 129.74,
+   "duration": 3.2,
+   "text": "which is a harder problem and a bigger price."
+  },
+  {
+   "start": 132.94,
+   "duration": 1.8,
+   "text": "What is the cost of these choices?"
+  },
+  {
+   "start": 134.74,
+   "duration": 2.6,
+   "text": "Big satellites are expensive and harder to launch."
+  },
+  {
+   "start": 137.34,
+   "duration": 4.64,
+   "text": "A broadband design needs a lot of spectrum and a lot of satellites before it works everywhere."
+  },
+  {
+   "start": 141.98,
+   "duration": 3.4,
+   "text": "And depending on carriers means depending on their timelines."
+  },
+  {
+   "start": 145.38,
+   "duration": 1.86,
+   "text": "So here is the way to think about it."
+  },
+  {
+   "start": 147.24,
+   "duration": 2.44,
+   "text": "Other systems are optimizing for quantity."
+  },
+  {
+   "start": 149.68,
+   "duration": 2.26,
+   "text": "Many small satellites launched quickly."
+  },
+  {
+   "start": 151.94,
+   "duration": 3.2,
+   "text": "AST is optimizing for capacity per satellite."
+  },
+  {
+   "start": 155.14,
+   "duration": 3.8,
+   "text": "Fewer, larger ones built to carry real broadband to normal phones."
+  },
+  {
+   "start": 158.94,
+   "duration": 3.14,
+   "text": "There's also the question of what each approach is optimized for."
+  },
+  {
+   "start": 162.08,
+   "duration": 3.2,
+   "text": "A design built from many small satellites has a speed advantage."
+  },
+  {
+   "start": 165.28,
+   "duration": 3.8,
+   "text": "They can be mass-produced, launched in large batches, and replaced often."
+  },
+  {
+   "start": 169.08,
+   "duration": 4.4,
+   "text": "A design built from fewer, larger satellites has a capacity advantage per satellite"
+  },
+  {
+   "start": 173.48,
+   "duration": 2.66,
+   "text": "and potentially lower operating costs per user."
+  },
+  {
+   "start": 176.14,
+   "duration": 3.54,
+   "text": "But each satellite is a bigger investment and each launch is a bigger bet."
+  },
+  {
+   "start": 179.68,
+   "duration": 3.4,
+   "text": "AST has chosen the second path with a clear promise,"
+  },
+  {
+   "start": 183.08,
+   "duration": 4.3,
+   "text": "that a satellite with a very large array can deliver real broadband to a normal phone."
+  },
+  {
+   "start": 187.38,
+   "duration": 2.4,
+   "text": "The company's chip and software are part of that."
+  },
+  {
+   "start": 189.78,
+   "duration": 3.3,
+   "text": "The AST5000 chip processes signals on the satellite,"
+  },
+  {
+   "start": 193.08,
+   "duration": 2.46,
+   "text": "supporting up to 10 gigahertz of processing bandwidth,"
+  },
+  {
+   "start": 195.54,
+   "duration": 2.14,
+   "text": "and the company says it is in production."
+  },
+  {
+   "start": 197.68,
+   "duration": 3.4,
+   "text": "Building more of the stack itself, from antenna to chip to network software,"
+  },
+  {
+   "start": 201.08,
+   "duration": 2.2,
+   "text": "is a way to control quality and timeline."
+  },
+  {
+   "start": 203.28,
+   "duration": 2.9,
+   "text": "It also means the company carries more of the engineering risk."
+  },
+  {
+   "start": 206.18,
+   "duration": 1.9,
+   "text": "Neither approach is guaranteed to win."
+  },
+  {
+   "start": 208.08,
+   "duration": 2.5,
+   "text": "The rest of the series looks at how each one performs."
+  },
+  {
+   "start": 210.58,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 211.58,
+   "duration": 3.0,
+   "text": "This was episode 10 in the series AST Space Mobile Explained."
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "video_id": "-7H62WgCU2s",
+ "title": "[AST SpaceMobile Podcast] Why the satellites are so big | AST SpaceMobile Explained (Episode 6)",
+ "url": "https://youtu.be/-7H62WgCU2s",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.04,
+   "text": "This is Episode 6 in the series, AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.04,
+   "duration": 2.26,
+   "text": "Why the satellites are so big."
+  },
+  {
+   "start": 6.3,
+   "duration": 3.22,
+   "text": "If you could see the next generation satellites from AST SpaceMobile,"
+  },
+  {
+   "start": 9.52,
+   "duration": 2.84,
+   "text": "the first thing you would notice is the size."
+  },
+  {
+   "start": 12.36,
+   "duration": 1.88,
+   "text": "Why build something so big?"
+  },
+  {
+   "start": 14.24,
+   "duration": 1.52,
+   "text": "Because of one problem."
+  },
+  {
+   "start": 15.76,
+   "duration": 2.36,
+   "text": "A phone is a very weak radio."
+  },
+  {
+   "start": 18.12,
+   "duration": 1.16,
+   "text": "Here's the problem."
+  },
+  {
+   "start": 19.28,
+   "duration": 3.04,
+   "text": "Your phone transmits with less than a quarter of a watt."
+  },
+  {
+   "start": 22.32,
+   "duration": 3.2,
+   "text": "A satellite in low Earth orbit is hundreds of kilometers away."
+  },
+  {
+   "start": 25.52,
+   "duration": 3.72,
+   "text": "By the time that signal reaches orbit, it is extremely faint."
+  },
+  {
+   "start": 29.28,
+   "duration": 2.88,
+   "text": "To catch it, the satellite needs a very large antenna,"
+  },
+  {
+   "start": 32.16,
+   "duration": 3.52,
+   "text": "like needing a big ear to hear a whisper from far away."
+  },
+  {
+   "start": 35.68,
+   "duration": 1.92,
+   "text": "The same is true in the other direction."
+  },
+  {
+   "start": 37.6,
+   "duration": 2.24,
+   "text": "The more antenna area a satellite has,"
+  },
+  {
+   "start": 39.84,
+   "duration": 2.48,
+   "text": "the more concentrated the beam it can send down,"
+  },
+  {
+   "start": 42.32,
+   "duration": 2.4,
+   "text": "and the stronger the signal your phone receives."
+  },
+  {
+   "start": 44.72,
+   "duration": 2.52,
+   "text": "AST's answer is the phased array,"
+  },
+  {
+   "start": 47.24,
+   "duration": 3.32,
+   "text": "a flat panel made of many small antenna elements."
+  },
+  {
+   "start": 50.56,
+   "duration": 1.56,
+   "text": "Because the elements work together,"
+  },
+  {
+   "start": 52.12,
+   "duration": 1.88,
+   "text": "the satellite can form many narrow beams"
+  },
+  {
+   "start": 54.0,
+   "duration": 2.96,
+   "text": "and steer them electronically with no moving parts."
+  },
+  {
+   "start": 56.96,
+   "duration": 2.04,
+   "text": "More elements means narrower beams,"
+  },
+  {
+   "start": 59.04,
+   "duration": 3.08,
+   "text": "more cells on the ground, and more data capacity."
+  },
+  {
+   "start": 62.12,
+   "duration": 2.12,
+   "text": "This is where the generations differ."
+  },
+  {
+   "start": 64.24,
+   "duration": 1.88,
+   "text": "The first satellites, the test satellite"
+  },
+  {
+   "start": 66.12,
+   "duration": 4.84,
+   "text": "and Bluebirds 1 to 5, have arrays of about 693 square feet."
+  },
+  {
+   "start": 70.96,
+   "duration": 1.8,
+   "text": "The next generation design has an array"
+  },
+  {
+   "start": 72.76,
+   "duration": 2.24,
+   "text": "of about 2,400 square feet."
+  },
+  {
+   "start": 75.0,
+   "duration": 2.32,
+   "text": "That is roughly 3.5 times the area,"
+  },
+  {
+   "start": 77.32,
+   "duration": 3.12,
+   "text": "and the company says about 10 times the data capacity."
+  },
+  {
+   "start": 80.44,
+   "duration": 2.4,
+   "text": "It describes it as the largest commercial communications"
+  },
+  {
+   "start": 82.84,
+   "duration": 2.48,
+   "text": "array ever deployed in low Earth orbit."
+  },
+  {
+   "start": 85.32,
+   "duration": 1.76,
+   "text": "The array is not the only piece."
+  },
+  {
+   "start": 87.08,
+   "duration": 1.64,
+   "text": "The company designed its own ship"
+  },
+  {
+   "start": 88.72,
+   "duration": 3.48,
+   "text": "called the AST 5000 to process the signals on board"
+  },
+  {
+   "start": 92.2,
+   "duration": 2.0,
+   "text": "with up to 10 gigahertz of processing bandwidth"
+  },
+  {
+   "start": 94.2,
+   "duration": 1.36,
+   "text": "per satellite."
+  },
+  {
+   "start": 95.56,
+   "duration": 2.2,
+   "text": "It is designed to nearly double the peak data rates"
+  },
+  {
+   "start": 97.76,
+   "duration": 3.96,
+   "text": "of the first generation to roughly 200 megabits per second."
+  },
+  {
+   "start": 101.72,
+   "duration": 2.8,
+   "text": "These satellites launch folded and unfold in orbit."
+  },
+  {
+   "start": 104.52,
+   "duration": 1.72,
+   "text": "That is a big engineering challenge"
+  },
+  {
+   "start": 106.24,
+   "duration": 2.32,
+   "text": "and a good reason for the large manufacturing footprint"
+  },
+  {
+   "start": 108.56,
+   "duration": 1.72,
+   "text": "the company has built in Texas"
+  },
+  {
+   "start": 110.28,
+   "duration": 2.52,
+   "text": "with more than 500,000 square feet of space."
+  },
+  {
+   "start": 112.8,
+   "duration": 2.76,
+   "text": "Their trade-offs, large satellites cost more each"
+  },
+  {
+   "start": 115.56,
+   "duration": 1.56,
+   "text": "and take up more room on a rocket."
+  },
+  {
+   "start": 117.16,
+   "duration": 2.12,
+   "text": "A Falcon 9 can carry three or four of them,"
+  },
+  {
+   "start": 119.28,
+   "duration": 1.76,
+   "text": "while a bigger rocket, such as New Glenn,"
+  },
+  {
+   "start": 121.04,
+   "duration": 1.56,
+   "text": "can carry six to eight."
+  },
+  {
+   "start": 122.6,
+   "duration": 2.8,
+   "text": "The argument is that you need fewer satellites overall."
+  },
+  {
+   "start": 125.4,
+   "duration": 2.76,
+   "text": "The company talks about around 90 for continuous service,"
+  },
+  {
+   "start": 128.16,
+   "duration": 2.72,
+   "text": "and the FCC has authorized up to 248,"
+  },
+  {
+   "start": 130.88,
+   "duration": 2.44,
+   "text": "compared with the many hundreds of smaller satellites"
+  },
+  {
+   "start": 133.32,
+   "duration": 2.56,
+   "text": "that other direct-to-sale approaches have planned."
+  },
+  {
+   "start": 135.88,
+   "duration": 1.24,
+   "text": "So it is a bet."
+  },
+  {
+   "start": 137.12,
+   "duration": 2.0,
+   "text": "Big satellites mean more per satellite,"
+  },
+  {
+   "start": 139.12,
+   "duration": 1.28,
+   "text": "but fewer satellites,"
+  },
+  {
+   "start": 140.4,
+   "duration": 2.92,
+   "text": "and a higher cost for each launch and each failure."
+  },
+  {
+   "start": 143.32,
+   "duration": 2.44,
+   "text": "Whether it pays off depends on building them fast enough"
+  },
+  {
+   "start": 145.8,
+   "duration": 1.96,
+   "text": "and launching them often enough."
+  },
+  {
+   "start": 147.76,
+   "duration": 1.8,
+   "text": "Why not just make the phone stronger?"
+  },
+  {
+   "start": 149.56,
+   "duration": 1.72,
+   "text": "Because the limits there are fixed."
+  },
+  {
+   "start": 151.28,
+   "duration": 2.68,
+   "text": "Regulators cap how much power a phone can transmit,"
+  },
+  {
+   "start": 153.96,
+   "duration": 1.6,
+   "text": "batteries can only deliver so much,"
+  },
+  {
+   "start": 155.56,
+   "duration": 2.4,
+   "text": "and nobody wants a phone the size of a brick."
+  },
+  {
+   "start": 157.96,
+   "duration": 2.4,
+   "text": "So the only variable left is the satellite."
+  },
+  {
+   "start": 160.36,
+   "duration": 3.2,
+   "text": "A larger array also does something clever with frequencies."
+  },
+  {
+   "start": 163.56,
+   "duration": 2.2,
+   "text": "Narrow beams mean the same radio frequency"
+  },
+  {
+   "start": 165.76,
+   "duration": 2.32,
+   "text": "can be reused in many different cells at once,"
+  },
+  {
+   "start": 168.08,
+   "duration": 3.36,
+   "text": "which multiplies the number of users one satellite can serve."
+  },
+  {
+   "start": 171.44,
+   "duration": 2.64,
+   "text": "That is why capacity grows faster than size."
+  },
+  {
+   "start": 174.08,
+   "duration": 1.24,
+   "text": "And there is a price."
+  },
+  {
+   "start": 175.32,
+   "duration": 3.4,
+   "text": "A bigger antenna also means a heavier, more complex satellite,"
+  },
+  {
+   "start": 178.72,
+   "duration": 1.68,
+   "text": "which has to be folded into a rocket"
+  },
+  {
+   "start": 180.4,
+   "duration": 1.88,
+   "text": "and unfolded perfectly in orbit."
+  },
+  {
+   "start": 182.28,
+   "duration": 3.16,
+   "text": "Every panel has to deploy and every element has to work."
+  },
+  {
+   "start": 185.44,
+   "duration": 1.68,
+   "text": "That is a hard engineering problem,"
+  },
+  {
+   "start": 187.12,
+   "duration": 1.08,
+   "text": "and it is one of the reasons"
+  },
+  {
+   "start": 188.2,
+   "duration": 2.64,
+   "text": "the first demonstration satellite was so important."
+  },
+  {
+   "start": 190.84,
+   "duration": 1.0,
+   "text": "The takeaway?"
+  },
+  {
+   "start": 191.84,
+   "duration": 1.6,
+   "text": "The size is not for show."
+  },
+  {
+   "start": 193.44,
+   "duration": 1.28,
+   "text": "It is the physics."
+  },
+  {
+   "start": 194.72,
+   "duration": 1.28,
+   "text": "To talk to a normal phone,"
+  },
+  {
+   "start": 196.0,
+   "duration": 2.48,
+   "text": "you need a very big antenna in the sky."
+  },
+  {
+   "start": 198.48,
+   "duration": 1.08,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 199.56,
+   "duration": 1.64,
+   "text": "This was episode six in the series"
+  },
+  {
+   "start": 201.2,
+   "duration": 1.64,
+   "text": "AST Space Mobile Explained."
+  }
+ ]
+}

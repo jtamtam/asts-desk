@@ -1,0 +1,329 @@
+{
+ "video_id": "fm_-ytZr7Kc",
+ "title": "[AST SpaceMobile Podcast] Why sovereignty matters | AST SpaceMobile Explained (Episode 25)",
+ "url": "https://youtu.be/fm_-ytZr7Kc",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 6.0,
+   "text": "This is episode 25 in the series AST SpaceMobile Explained, Why Sovereignty Matters."
+  },
+  {
+   "start": 6.0,
+   "duration": 4.0,
+   "text": "For most of history, a country's communications ran on its own soil."
+  },
+  {
+   "start": 10.0,
+   "duration": 5.0,
+   "text": "Towers, cables, and exchanges were national assets under national law."
+  },
+  {
+   "start": 15.0,
+   "duration": 2.0,
+   "text": "Satellites changed that."
+  },
+  {
+   "start": 17.0,
+   "duration": 2.0,
+   "text": "A satellite does not stop at a border,"
+  },
+  {
+   "start": 19.0,
+   "duration": 5.0,
+   "text": "and the network that serves a country may be owned, operated, and controlled by someone else."
+  },
+  {
+   "start": 24.0,
+   "duration": 5.0,
+   "text": "That is why sovereignty is becoming one of the most important ideas in space-based connectivity."
+  },
+  {
+   "start": 29.0,
+   "duration": 2.0,
+   "text": "What do we mean by sovereignty here?"
+  },
+  {
+   "start": 31.0,
+   "duration": 1.0,
+   "text": "Three things."
+  },
+  {
+   "start": 32.0,
+   "duration": 1.0,
+   "text": "Control."
+  },
+  {
+   "start": 33.0,
+   "duration": 3.0,
+   "text": "Who operates the network and who can switch it off."
+  },
+  {
+   "start": 36.0,
+   "duration": 1.0,
+   "text": "Data."
+  },
+  {
+   "start": 37.0,
+   "duration": 3.0,
+   "text": "Where traffic is handled and under whose laws."
+  },
+  {
+   "start": 40.0,
+   "duration": 1.0,
+   "text": "And resilience."
+  },
+  {
+   "start": 41.0,
+   "duration": 7.0,
+   "text": "Whether a country can keep its communications running if a foreign provider is unavailable or a political dispute gets in the way."
+  },
+  {
+   "start": 48.0,
+   "duration": 1.0,
+   "text": "Why now?"
+  },
+  {
+   "start": 49.0,
+   "duration": 4.0,
+   "text": "Because direct-to-sell is moving from emergency messages to real connectivity."
+  },
+  {
+   "start": 53.0,
+   "duration": 5.0,
+   "text": "Once a country's phones depend on a satellite network, it becomes critical infrastructure."
+  },
+  {
+   "start": 58.0,
+   "duration": 3.0,
+   "text": "Governments are starting to treat it that way."
+  },
+  {
+   "start": 61.0,
+   "duration": 2.0,
+   "text": "Here is where AST's model stands out."
+  },
+  {
+   "start": 63.0,
+   "duration": 3.0,
+   "text": "The company does not sell directly to consumers."
+  },
+  {
+   "start": 66.0,
+   "duration": 7.0,
+   "text": "It sells through national operators, which already hold the licenses, the spectrum, and the customer relationships in each country."
+  },
+  {
+   "start": 73.0,
+   "duration": 5.0,
+   "text": "Ground stations sit on national soil, connected to the national carrier's core network."
+  },
+  {
+   "start": 78.0,
+   "duration": 3.0,
+   "text": "That structure gives governments a natural place to apply their rules."
+  },
+  {
+   "start": 81.0,
+   "duration": 4.0,
+   "text": "And the company has started building explicitly sovereign structures."
+  },
+  {
+   "start": 85.0,
+   "duration": 1.0,
+   "text": "Europe."
+  },
+  {
+   "start": 86.0,
+   "duration": 7.0,
+   "text": "Vodafone and AST created Satco, a joint venture headquartered in Luxembourg to distribute the service to European operators."
+  },
+  {
+   "start": 93.0,
+   "duration": 6.0,
+   "text": "The companies describe it as a sovereign, integrated satellite service with an operations center planned in Germany"
+  },
+  {
+   "start": 99.0,
+   "duration": 5.0,
+   "text": "and a satellite filing made through Germany at the International Telecommunication Union."
+  },
+  {
+   "start": 104.0,
+   "duration": 3.0,
+   "text": "Operators in 21 EU countries have expressed interest."
+  },
+  {
+   "start": 107.0,
+   "duration": 1.0,
+   "text": "Japan."
+  },
+  {
+   "start": 109.0,
+   "duration": 6.0,
+   "text": "The government selected a joint venture between Rakuten and AST for a national satellite direct-to-sell program"
+  },
+  {
+   "start": 115.0,
+   "duration": 6.0,
+   "text": "committing around 150 billion yen, about $922 million over three years."
+  },
+  {
+   "start": 121.0,
+   "duration": 5.0,
+   "text": "The program is described as being designed to secure Japan's technological and data sovereignty"
+  },
+  {
+   "start": 126.0,
+   "duration": 3.0,
+   "text": "and to reduce reliance on Starlink."
+  },
+  {
+   "start": 129.0,
+   "duration": 1.0,
+   "text": "Saudi Arabia."
+  },
+  {
+   "start": 130.0,
+   "duration": 5.0,
+   "text": "STC Group signed a 10-year agreement and a prepayment of $175 million,"
+  },
+  {
+   "start": 135.0,
+   "duration": 3.0,
+   "text": "covering Saudi Arabia and selected regional markets."
+  },
+  {
+   "start": 138.0,
+   "duration": 2.0,
+   "text": "The United States."
+  },
+  {
+   "start": 140.0,
+   "duration": 4.0,
+   "text": "Government customers, including the Space Development Agency and the Missile Defense Agency,"
+  },
+  {
+   "start": 144.0,
+   "duration": 6.0,
+   "text": "are buying services from a United States company, and the FCC authorized the commercial service."
+  },
+  {
+   "start": 150.0,
+   "duration": 6.0,
+   "text": "How does this compare with a vertically integrated operator, one that owns satellites, rockets, and the service?"
+  },
+  {
+   "start": 156.0,
+   "duration": 4.0,
+   "text": "That model is efficient, but it concentrates control in one company,"
+  },
+  {
+   "start": 160.0,
+   "duration": 4.0,
+   "text": "and governments may be uncomfortable depending on it for national communications."
+  },
+  {
+   "start": 164.0,
+   "duration": 6.0,
+   "text": "The AST model spreads control across local partners, though it still depends on AST for the satellites."
+  },
+  {
+   "start": 170.0,
+   "duration": 1.0,
+   "text": "There are limits."
+  },
+  {
+   "start": 171.0,
+   "duration": 3.0,
+   "text": "A sovereign label is only as strong as the details."
+  },
+  {
+   "start": 174.0,
+   "duration": 1.0,
+   "text": "Who controls the satellites?"
+  },
+  {
+   "start": 175.0,
+   "duration": 2.0,
+   "text": "Where are they operated from?"
+  },
+  {
+   "start": 177.0,
+   "duration": 2.0,
+   "text": "What happens in a crisis?"
+  },
+  {
+   "start": 179.0,
+   "duration": 3.0,
+   "text": "Governments will want answers, and some of those are still being worked out."
+  },
+  {
+   "start": 182.0,
+   "duration": 2.0,
+   "text": "And rivals are in the game."
+  },
+  {
+   "start": 184.0,
+   "duration": 5.0,
+   "text": "SpaceX has its own government and carrier relationships, and its approach may suit other buyers."
+  },
+  {
+   "start": 189.0,
+   "duration": 2.0,
+   "text": "But the trend is clear."
+  },
+  {
+   "start": 191.0,
+   "duration": 3.0,
+   "text": "In a world where connectivity is power, countries want a say."
+  },
+  {
+   "start": 194.0,
+   "duration": 5.0,
+   "text": "A network that works with local operators, local spectrum, and local ground stations gives them one."
+  },
+  {
+   "start": 199.0,
+   "duration": 3.0,
+   "text": "And there is a quieter benefit for governments."
+  },
+  {
+   "start": 202.0,
+   "duration": 1.0,
+   "text": "Leverage."
+  },
+  {
+   "start": 203.0,
+   "duration": 3.0,
+   "text": "When a country has a local partner with a stake in the network,"
+  },
+  {
+   "start": 206.0,
+   "duration": 7.0,
+   "text": "it can negotiate access, pricing, and rules more easily than it could with a foreign provider that serves the whole planet from one control room."
+  },
+  {
+   "start": 213.0,
+   "duration": 2.0,
+   "text": "Sovereignty is not a side issue."
+  },
+  {
+   "start": 215.0,
+   "duration": 3.0,
+   "text": "For governments, it may be the deciding one."
+  },
+  {
+   "start": 218.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 219.0,
+   "duration": 5.0,
+   "text": "This was Episode 25 in the series AST Space Mobile Explained."
+  }
+ ]
+}

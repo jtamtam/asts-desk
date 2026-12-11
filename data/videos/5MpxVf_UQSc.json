@@ -1,0 +1,319 @@
+{
+ "video_id": "5MpxVf_UQSc",
+ "title": "[AST official] Targeting 100% cellular broadband coverage in Japan and beyond",
+ "url": "https://youtu.be/5MpxVf_UQSc",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 6.46,
+   "text": "Today, if you look across the world, most operators keep talking about the coverage"
+  },
+  {
+   "start": 6.46,
+   "duration": 4.24,
+   "text": "they provide in terms of population density coverage."
+  },
+  {
+   "start": 10.7,
+   "duration": 3.42,
+   "text": "We want to talk about area square kilometer coverage."
+  },
+  {
+   "start": 14.12,
+   "duration": 2.84,
+   "text": "We want to have 100% coverage."
+  },
+  {
+   "start": 16.96,
+   "duration": 3.28,
+   "text": "Now that's unique."
+  },
+  {
+   "start": 20.24,
+   "duration": 1.32,
+   "text": "I am Terry Kamin."
+  },
+  {
+   "start": 21.56,
+   "duration": 3.44,
+   "text": "I'm the Chief Technology Officer for Rakuten Group."
+  },
+  {
+   "start": 25.0,
+   "duration": 4.96,
+   "text": "I'm responsible for the entire technology architecture strategy for Rakuten Mobile and"
+  },
+  {
+   "start": 29.96,
+   "duration": 1.0,
+   "text": "Rakuten Group."
+  },
+  {
+   "start": 30.96,
+   "duration": 6.28,
+   "text": "Today, if you look at our scale, I always say, do not think of Rakuten as a mobile company."
+  },
+  {
+   "start": 37.24,
+   "duration": 2.44,
+   "text": "Think of us as an internet-facing company."
+  },
+  {
+   "start": 39.68,
+   "duration": 6.04,
+   "text": "We are the largest e-commerce vendor in Japan, the largest credit card provider, and we cover"
+  },
+  {
+   "start": 45.72,
+   "duration": 6.36,
+   "text": "facets from mobile to banking, internet services, as well as energy."
+  },
+  {
+   "start": 52.08,
+   "duration": 3.08,
+   "text": "We would like to be the number one mobile operator in Japan."
+  },
+  {
+   "start": 55.16,
+   "duration": 3.28,
+   "text": "That's something that we believe in, and we believe that we have all the right momentums"
+  },
+  {
+   "start": 58.44,
+   "duration": 5.92,
+   "text": "to enable us to capture this market position in Japan."
+  },
+  {
+   "start": 64.36,
+   "duration": 5.04,
+   "text": "What do you do to bring high-speed connectivity not only to suburban and dense urban area,"
+  },
+  {
+   "start": 69.4,
+   "duration": 6.24,
+   "text": "but take it to rural areas and provide also another blanket of security for disaster recovery"
+  },
+  {
+   "start": 75.64,
+   "duration": 3.48,
+   "text": "and many things that government would really like to have?"
+  },
+  {
+   "start": 79.12,
+   "duration": 5.28,
+   "text": "The burdens that existed with traditional satellite was the need for specialized equipment"
+  },
+  {
+   "start": 84.4,
+   "duration": 1.0,
+   "text": "and so on."
+  },
+  {
+   "start": 85.4,
+   "duration": 4.92,
+   "text": "Now, what would happen if the whole world is connected 100% with direct-to-satellite"
+  },
+  {
+   "start": 90.32,
+   "duration": 2.68,
+   "text": "communication to devices without the need to change your device?"
+  },
+  {
+   "start": 93.0,
+   "duration": 4.36,
+   "text": "We think that is really intriguing, and we think that's a game-changer for our customers"
+  },
+  {
+   "start": 97.36,
+   "duration": 2.28,
+   "text": "in Japan, but also to the globe."
+  },
+  {
+   "start": 99.64,
+   "duration": 6.2,
+   "text": "What the AST brings us is a very affordable way that we could reach the far edges of Japan"
+  },
+  {
+   "start": 105.84,
+   "duration": 6.12,
+   "text": "anywhere and everywhere you go that enriches not only the connectivity business of Rakuten,"
+  },
+  {
+   "start": 111.96,
+   "duration": 3.96,
+   "text": "but also helps the larger ecosystem."
+  },
+  {
+   "start": 115.92,
+   "duration": 4.16,
+   "text": "What Rakuten does first and most importantly is to believe in the fabric of the management"
+  },
+  {
+   "start": 120.08,
+   "duration": 5.16,
+   "text": "team, their belief system, and the organization as a whole."
+  },
+  {
+   "start": 125.24,
+   "duration": 8.76,
+   "text": "We had amazing commonalities on culture of the companies, on understanding of technology,"
+  },
+  {
+   "start": 134.16,
+   "duration": 4.64,
+   "text": "on understanding of simplification, but yet we had one also unifying factor between both"
+  },
+  {
+   "start": 138.8,
+   "duration": 1.28,
+   "text": "organizations."
+  },
+  {
+   "start": 140.08,
+   "duration": 6.08,
+   "text": "We really wanted to address this digital divide, and I think that's what excited Rakuten to"
+  },
+  {
+   "start": 146.16,
+   "duration": 5.2,
+   "text": "invest, collaborate, and continue to partner with AST."
+  },
+  {
+   "start": 151.36,
+   "duration": 7.0,
+   "text": "When I talked to the CEO of AST, I was in my home in California, and we started talking,"
+  },
+  {
+   "start": 158.36,
+   "duration": 6.12,
+   "text": "debating about our unique approach, but yet our similarities on how we are attacking"
+  },
+  {
+   "start": 164.48,
+   "duration": 1.68,
+   "text": "this marketplace."
+  },
+  {
+   "start": 166.16,
+   "duration": 4.92,
+   "text": "Both of us are really approaching from the idea of making commoditization towards our"
+  },
+  {
+   "start": 171.08,
+   "duration": 6.64,
+   "text": "architecture, so AST has really tackled the space by building amazing technology, affordable"
+  },
+  {
+   "start": 177.72,
+   "duration": 6.64,
+   "text": "cost infrastructure for satellite deployment, but what captured my attention, it's a direct-to-device"
+  },
+  {
+   "start": 184.36,
+   "duration": 4.52,
+   "text": "communication architecture that I think is very, very unique and fit very well within"
+  },
+  {
+   "start": 188.88,
+   "duration": 1.0,
+   "text": "our strategy."
+  },
+  {
+   "start": 189.88,
+   "duration": 8.64,
+   "text": "AST and its technical leadership, one idea I posed to AST, why don't you use our virtual"
+  },
+  {
+   "start": 198.52,
+   "duration": 5.68,
+   "text": "radio access software to enable disruption also for terrestrial communication?"
+  },
+  {
+   "start": 204.2,
+   "duration": 4.68,
+   "text": "Now Open RAN plays probably one of the most important pillars on our platform architecture"
+  },
+  {
+   "start": 208.88,
+   "duration": 5.04,
+   "text": "because it enables us to develop affordable radio access solution."
+  },
+  {
+   "start": 213.92,
+   "duration": 5.32,
+   "text": "If we're able to commoditize this and we'll move away from proprietary hardware to a pure"
+  },
+  {
+   "start": 219.24,
+   "duration": 5.16,
+   "text": "software implementation to deploy radio, we think we could reduce costs in deployment"
+  },
+  {
+   "start": 224.4,
+   "duration": 4.56,
+   "text": "of radio access infrastructure in our network and globally."
+  },
+  {
+   "start": 228.96,
+   "duration": 4.96,
+   "text": "When we look at the world, and I'm just amazed, amazed till today, the number of billions"
+  },
+  {
+   "start": 233.92,
+   "duration": 4.56,
+   "text": "of people today that exist across the world that don't have basic connectivity, I believe"
+  },
+  {
+   "start": 238.48,
+   "duration": 4.96,
+   "text": "every human being has the right to have internet access the same way we have right to drink"
+  },
+  {
+   "start": 243.44,
+   "duration": 1.44,
+   "text": "water."
+  },
+  {
+   "start": 244.88,
+   "duration": 6.56,
+   "text": "What that could mean to everyday life of individuals and human beings that never really had the"
+  },
+  {
+   "start": 251.44,
+   "duration": 6.32,
+   "text": "ability to enjoy surfing the internet, going to social media, interacting, communicating,"
+  },
+  {
+   "start": 257.76,
+   "duration": 3.16,
+   "text": "connecting people, I think it's really, really an amazing thing."
+  },
+  {
+   "start": 260.92,
+   "duration": 4.3,
+   "text": "If we're able to bridge that across the world, we're just scratching the surface of what's"
+  },
+  {
+   "start": 265.22,
+   "duration": 3.1,
+   "text": "possible with such technology architecture."
+  },
+  {
+   "start": 268.32,
+   "duration": 4.16,
+   "text": "So this is something that we think is not just only about a business model for Rakuten,"
+  },
+  {
+   "start": 272.48,
+   "duration": 5.12,
+   "text": "but it's really an aspiration goal to provide a larger global internet connectivity that's"
+  },
+  {
+   "start": 277.6,
+   "duration": 4.2,
+   "text": "affordable, high quality, and high capacity infrastructure."
+  }
+ ]
+}

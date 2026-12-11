@@ -1,0 +1,419 @@
+{
+ "video_id": "erDOlUoEmnc",
+ "title": "[AST official] Why AST SpaceMobile teamed up with American Tower",
+ "url": "https://youtu.be/erDOlUoEmnc",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 3.0,
+   "text": "American Tower and SpaceMobile have a common vision."
+  },
+  {
+   "start": 3.0,
+   "duration": 4.0,
+   "text": "That vision is to connect everyone, everywhere, wirelessly."
+  },
+  {
+   "start": 9.0,
+   "duration": 3.0,
+   "text": "My name is Ed Knapp. I'm the CTO at American Tower."
+  },
+  {
+   "start": 12.0,
+   "duration": 3.0,
+   "text": "I've been with the company about three and a half years."
+  },
+  {
+   "start": 15.0,
+   "duration": 7.0,
+   "text": "I've had a long career and history in the engineering and wireless space, almost four decades."
+  },
+  {
+   "start": 22.0,
+   "duration": 5.0,
+   "text": "American Tower is the leading independent tower company globally."
+  },
+  {
+   "start": 27.0,
+   "duration": 6.0,
+   "text": "We operate in 22 markets around the world with all the leading operators in the mobile business."
+  },
+  {
+   "start": 33.0,
+   "duration": 3.0,
+   "text": "We operate 186,000 towers."
+  },
+  {
+   "start": 36.0,
+   "duration": 4.0,
+   "text": "That drives revenue of close to $8 billion annually."
+  },
+  {
+   "start": 40.0,
+   "duration": 4.0,
+   "text": "My specific role is to look after our innovation program"
+  },
+  {
+   "start": 44.0,
+   "duration": 6.0,
+   "text": "and focus working collectively with our regional teams on identifying new business opportunities,"
+  },
+  {
+   "start": 50.0,
+   "duration": 2.0,
+   "text": "particularly in rural areas."
+  },
+  {
+   "start": 52.0,
+   "duration": 4.0,
+   "text": "And in rural areas, there's a real need for economic coverage."
+  },
+  {
+   "start": 56.0,
+   "duration": 3.0,
+   "text": "And this is where SpaceMobile plays a key role"
+  },
+  {
+   "start": 59.0,
+   "duration": 4.0,
+   "text": "because we're trying to find ways to extend our terrestrial network."
+  },
+  {
+   "start": 63.0,
+   "duration": 4.0,
+   "text": "And the team at SpaceMobile, they have solved this problem"
+  },
+  {
+   "start": 67.0,
+   "duration": 5.0,
+   "text": "with the solution that they're proposing for satellite communications direct to the mobile phone."
+  },
+  {
+   "start": 74.0,
+   "duration": 5.0,
+   "text": "I met Abel in the spring of 2019, and immediately we connected."
+  },
+  {
+   "start": 79.0,
+   "duration": 6.0,
+   "text": "Abel and I felt that there was a common vision that he had about connecting the unconnected,"
+  },
+  {
+   "start": 85.0,
+   "duration": 5.0,
+   "text": "about providing service in areas that's been very difficult to do terrestrially."
+  },
+  {
+   "start": 90.0,
+   "duration": 4.0,
+   "text": "And from that, it became a series of questions, a series of dialogues around,"
+  },
+  {
+   "start": 94.0,
+   "duration": 1.0,
+   "text": "how are you going to do this?"
+  },
+  {
+   "start": 95.0,
+   "duration": 1.0,
+   "text": "Did you think about this?"
+  },
+  {
+   "start": 96.0,
+   "duration": 2.0,
+   "text": "Did you think about that?"
+  },
+  {
+   "start": 98.0,
+   "duration": 3.0,
+   "text": "And almost in every case, Abel had the answers."
+  },
+  {
+   "start": 101.0,
+   "duration": 2.0,
+   "text": "And I was really impressed with his vision."
+  },
+  {
+   "start": 103.0,
+   "duration": 4.0,
+   "text": "It was very similar to the vision that we have at American Tower."
+  },
+  {
+   "start": 107.0,
+   "duration": 3.0,
+   "text": "We're trying to find ways to build out a terrestrial network"
+  },
+  {
+   "start": 110.0,
+   "duration": 4.0,
+   "text": "that extends connectivity to many parts of the world terrestrially."
+  },
+  {
+   "start": 114.0,
+   "duration": 4.0,
+   "text": "And he had a vision of being able to do that efficiently from a satellite system."
+  },
+  {
+   "start": 118.0,
+   "duration": 3.0,
+   "text": "We spent a lot of time looking at the technology,"
+  },
+  {
+   "start": 121.0,
+   "duration": 3.0,
+   "text": "talking to their experts, their engineering staff."
+  },
+  {
+   "start": 124.0,
+   "duration": 7.0,
+   "text": "I visited Midland, Texas in the fall of 2019, just prior to our first investment."
+  },
+  {
+   "start": 131.0,
+   "duration": 5.0,
+   "text": "And we were very impressed with the level of depth and knowledge and understanding the team had"
+  },
+  {
+   "start": 137.0,
+   "duration": 3.0,
+   "text": "on the space components of the solution."
+  },
+  {
+   "start": 140.0,
+   "duration": 6.0,
+   "text": "I trust a lot in the team and their experience, which I've witnessed from my questions to them,"
+  },
+  {
+   "start": 146.0,
+   "duration": 4.0,
+   "text": "but also on the wireless side, where I have a lot of expertise in my career,"
+  },
+  {
+   "start": 150.0,
+   "duration": 4.0,
+   "text": "that some of the key challenges and problems that were way ahead of most people,"
+  },
+  {
+   "start": 154.0,
+   "duration": 4.0,
+   "text": "both in terms of intellectual property and in being able to solve those problems,"
+  },
+  {
+   "start": 158.0,
+   "duration": 5.0,
+   "text": "to make a true ability for a satellite to connect directly to a broadband mobile phone."
+  },
+  {
+   "start": 163.0,
+   "duration": 3.0,
+   "text": "After many discussions with Abel and the team,"
+  },
+  {
+   "start": 166.0,
+   "duration": 6.0,
+   "text": "it became clear that American Tower and Space Mobile have really a lot in common"
+  },
+  {
+   "start": 172.0,
+   "duration": 4.0,
+   "text": "in what we're trying to solve, and that as an infrastructure partner,"
+  },
+  {
+   "start": 176.0,
+   "duration": 4.0,
+   "text": "we can help them reach that mission and that vision together."
+  },
+  {
+   "start": 183.0,
+   "duration": 3.0,
+   "text": "Today, we're trying to build towers all around the world,"
+  },
+  {
+   "start": 186.0,
+   "duration": 4.0,
+   "text": "in markets and in areas that, frankly, are challenging."
+  },
+  {
+   "start": 190.0,
+   "duration": 5.0,
+   "text": "If we're able to extend those towers, along with a satellite solution,"
+  },
+  {
+   "start": 195.0,
+   "duration": 5.0,
+   "text": "to provide contiguous connectivity, that really helps our joint operator partners."
+  },
+  {
+   "start": 200.0,
+   "duration": 3.0,
+   "text": "Space Mobile and American Tower have a common customer base."
+  },
+  {
+   "start": 203.0,
+   "duration": 7.0,
+   "text": "Our customers are the mobile operators around the world, the top operators in many markets,"
+  },
+  {
+   "start": 210.0,
+   "duration": 5.0,
+   "text": "and the ability to support those markets is consistent with what Space Mobile is trying to solve."
+  },
+  {
+   "start": 215.0,
+   "duration": 5.0,
+   "text": "Those operators form a common bond between our companies because we share those customers,"
+  },
+  {
+   "start": 220.0,
+   "duration": 5.0,
+   "text": "and also the desire to build that infrastructure, which we do terrestrially,"
+  },
+  {
+   "start": 225.0,
+   "duration": 7.0,
+   "text": "is also connected to the types of infrastructure that Space Mobile needs to build for terrestrial gateways."
+  },
+  {
+   "start": 232.0,
+   "duration": 6.0,
+   "text": "Demand isn't being satisfied, and by extending Space Mobile's coverage,"
+  },
+  {
+   "start": 238.0,
+   "duration": 4.0,
+   "text": "combined with the terrestrial coverage for our common customer base"
+  },
+  {
+   "start": 242.0,
+   "duration": 3.0,
+   "text": "and the establishment of these gateways and data centers,"
+  },
+  {
+   "start": 245.0,
+   "duration": 4.0,
+   "text": "we think we can have a high-performance wireless solution for the world."
+  },
+  {
+   "start": 249.0,
+   "duration": 7.0,
+   "text": "In the U.S., there are many places of the country where, frankly, cellular connectivity still doesn't exist,"
+  },
+  {
+   "start": 256.0,
+   "duration": 4.0,
+   "text": "and part of that is the terrestrial networks may not be cost-effective."
+  },
+  {
+   "start": 260.0,
+   "duration": 4.0,
+   "text": "So a satellite network can provide instant level of efficient connectivity,"
+  },
+  {
+   "start": 264.0,
+   "duration": 4.0,
+   "text": "and then from that, we can then look at demand and business cases,"
+  },
+  {
+   "start": 268.0,
+   "duration": 4.0,
+   "text": "in collaboration with our operator partners, to support those communities."
+  },
+  {
+   "start": 272.0,
+   "duration": 4.0,
+   "text": "The satellite itself is like an early warning system."
+  },
+  {
+   "start": 276.0,
+   "duration": 4.0,
+   "text": "It's providing signals everywhere, and it's telling us where demand is."
+  },
+  {
+   "start": 280.0,
+   "duration": 3.0,
+   "text": "We can then fill in to provide additional capacity,"
+  },
+  {
+   "start": 283.0,
+   "duration": 5.0,
+   "text": "but you'll be able to have a mobile device say, oh, I see stronger power on the satellite,"
+  },
+  {
+   "start": 288.0,
+   "duration": 4.0,
+   "text": "therefore I want to stay on this, or I see stronger power terrestrially,"
+  },
+  {
+   "start": 292.0,
+   "duration": 3.0,
+   "text": "as I get closer to a terrestrial tower, and I want to move to that."
+  },
+  {
+   "start": 295.0,
+   "duration": 3.0,
+   "text": "And that will begin the handoff process."
+  },
+  {
+   "start": 298.0,
+   "duration": 5.0,
+   "text": "The American tower faces challenges in different parts of the world on a regular basis,"
+  },
+  {
+   "start": 303.0,
+   "duration": 7.0,
+   "text": "from weather-related events, from other natural disasters, or even from some, let's call it cyber security risks."
+  },
+  {
+   "start": 310.0,
+   "duration": 6.0,
+   "text": "If sites go out and off the air, we do our best to get them back on as quickly as possible."
+  },
+  {
+   "start": 316.0,
+   "duration": 5.0,
+   "text": "A system like SpaceMobile could provide a temporary relief to those areas,"
+  },
+  {
+   "start": 321.0,
+   "duration": 5.0,
+   "text": "where connectivity is fundamentally required in order to be able to restore service,"
+  },
+  {
+   "start": 326.0,
+   "duration": 6.0,
+   "text": "or to provide the customers that we both serve a better overall solution for their end customers,"
+  },
+  {
+   "start": 332.0,
+   "duration": 3.0,
+   "text": "the consumer and businesses, and potentially government."
+  },
+  {
+   "start": 335.0,
+   "duration": 4.0,
+   "text": "Today the terrestrial network is built out in many areas."
+  },
+  {
+   "start": 339.0,
+   "duration": 3.0,
+   "text": "We provide coverage for large parts of the population,"
+  },
+  {
+   "start": 342.0,
+   "duration": 4.0,
+   "text": "but there are large parts of the geography which remain uncovered."
+  },
+  {
+   "start": 346.0,
+   "duration": 5.0,
+   "text": "Having a satellite system to complement that will be a critical part of the future."
+  },
+  {
+   "start": 351.0,
+   "duration": 4.0,
+   "text": "Today we don't expect it. In the future we will demand it."
+  }
+ ]
+}

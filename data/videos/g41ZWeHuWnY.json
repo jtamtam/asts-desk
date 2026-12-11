@@ -1,0 +1,224 @@
+{
+ "video_id": "g41ZWeHuWnY",
+ "title": "[AST official] AT&T and AST SpaceMobile Explore Pioneering Satellite Connectivity for FirstNet",
+ "url": "https://youtu.be/g41ZWeHuWnY",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 9.0,
+   "text": "One of the most eye-opening parts of the visit at the AST facility was visiting the manufacturing."
+  },
+  {
+   "start": 9.0,
+   "duration": 10.0,
+   "text": "It became a reality to us that we would hopefully be able to deliver the FirstNet mission through satellite services to the eventual benefit of citizens."
+  },
+  {
+   "start": 19.0,
+   "duration": 7.0,
+   "text": "My name is Mohammed Baig. I am the product manager for the AST initiative, specifically for FirstNet AT&T."
+  },
+  {
+   "start": 26.0,
+   "duration": 7.0,
+   "text": "The FirstNet Authority was created to offer a dedicated network to first responders for the public safety mission."
+  },
+  {
+   "start": 33.0,
+   "duration": 3.0,
+   "text": "AT&T is their partner to deliver on that mission."
+  },
+  {
+   "start": 36.0,
+   "duration": 8.0,
+   "text": "They are here today to witness what AST has been able to do over the last couple of years in the innovative technology that they're offering."
+  },
+  {
+   "start": 46.0,
+   "duration": 8.0,
+   "text": "In our collaboration with AST, one of the things that we're trying to do is to close the connectivity gap that has historically existed in austere environments."
+  },
+  {
+   "start": 54.0,
+   "duration": 7.0,
+   "text": "When public safety is operated in terms of wildfire environments or in terms of urban search and rescue, hotshot crews, and so on."
+  },
+  {
+   "start": 61.0,
+   "duration": 6.0,
+   "text": "These operators traditionally have relied on dedicated satellite devices, and these satellite devices are expensive."
+  },
+  {
+   "start": 68.0,
+   "duration": 11.0,
+   "text": "The vision here is to be able to bring connectivity to those public safety operators in these environments directly to their cell phones, directly to a device that they already carry."
+  },
+  {
+   "start": 79.0,
+   "duration": 8.0,
+   "text": "As an example, one of the things that wildfire responders traditionally have wanted is the ability to get video directly from the fire line back to the incident command post."
+  },
+  {
+   "start": 87.0,
+   "duration": 5.0,
+   "text": "It's the vision and the hope of this program through our collaboration with AST to be able to deliver on that."
+  },
+  {
+   "start": 92.0,
+   "duration": 5.0,
+   "text": "My name is Federico Fauci. I'm the VP of RF Engineering and Networks."
+  },
+  {
+   "start": 97.0,
+   "duration": 8.0,
+   "text": "We are the first one to be able to connect to a device directly to a satellite in broadband speeds and getting to even up to 5G."
+  },
+  {
+   "start": 105.0,
+   "duration": 7.0,
+   "text": "So any standard type of service that you use today with your network, in your terrestrial network, we test it with Blue Ocar 3."
+  },
+  {
+   "start": 113.0,
+   "duration": 10.0,
+   "text": "One of the biggest challenges that we face connecting the satellite directly to devices like standard phones that we can buy in any store is the fact that the power on these devices is very limited."
+  },
+  {
+   "start": 123.0,
+   "duration": 8.0,
+   "text": "So the solution that we found for that is to put a big, big satellite, a big array to be able to connect to the phones on the ground."
+  },
+  {
+   "start": 131.0,
+   "duration": 8.0,
+   "text": "We have a very long standing relationship with AT&T. They provide us a spectrum access here in Texas, where we are right now, but also in Hawaii."
+  },
+  {
+   "start": 139.0,
+   "duration": 5.0,
+   "text": "So we can run all our tests with Blue Ocar 3, as well as core connectivities."
+  },
+  {
+   "start": 144.0,
+   "duration": 6.0,
+   "text": "AT&T and FirstNet, they were here to test our solution in the lab with all the capabilities that FirstNet can provide."
+  },
+  {
+   "start": 153.0,
+   "duration": 4.0,
+   "text": "Hi, I'm Ruby Escobedo. I'm an RF Engineer in AST Space Mode."
+  },
+  {
+   "start": 158.0,
+   "duration": 12.0,
+   "text": "What we do in this environment is we connect to the cellular network providers like AT&T to simulate and when it will happen, we connect with the network through Blue Ocar 3."
+  },
+  {
+   "start": 172.0,
+   "duration": 6.0,
+   "text": "Pretty much everything, like every single test that goes through Blue Ocar 3 goes first to the lab that is end-to-end chain."
+  },
+  {
+   "start": 178.0,
+   "duration": 9.0,
+   "text": "The objective of this visit really was to demonstrate and validate the various services on the satellite infrastructure as opposed to the regular terrestrial network."
+  },
+  {
+   "start": 187.0,
+   "duration": 6.0,
+   "text": "The eventual hope is that once we get to a point where the network is deployed, that that same functionality will carry over."
+  },
+  {
+   "start": 197.0,
+   "duration": 4.0,
+   "text": "One of the tests that we did as part of this visit was a preemption test."
+  },
+  {
+   "start": 201.0,
+   "duration": 7.0,
+   "text": "That basically means that when a network is overloaded, the ability to offload commercial users and give priority to public safety users."
+  },
+  {
+   "start": 208.0,
+   "duration": 4.0,
+   "text": "And that is a critical differentiating feature for the FirstNet service."
+  },
+  {
+   "start": 212.0,
+   "duration": 7.0,
+   "text": "We were able to simulate that here in the lab and it was delightful to see that service work in a satellite environment."
+  },
+  {
+   "start": 220.0,
+   "duration": 7.0,
+   "text": "Another thing that we did is we did mission-critical push-to-talk services and to ensure those services are also available on the satellite service."
+  },
+  {
+   "start": 227.0,
+   "duration": 3.0,
+   "text": "Coupled with that, we did some video testing as well, mission-critical video."
+  },
+  {
+   "start": 230.0,
+   "duration": 4.0,
+   "text": "And the objective, of course, being that we want to make this a seamless experience for public safety,"
+  },
+  {
+   "start": 234.0,
+   "duration": 5.0,
+   "text": "so that the experience they get eventually on the satellite service is similar to what they experience on the terrestrial network."
+  },
+  {
+   "start": 240.0,
+   "duration": 5.0,
+   "text": "There was a lot of engineering challenges, a lot of hard work to get to where we are today."
+  },
+  {
+   "start": 245.0,
+   "duration": 2.0,
+   "text": "So I'm really happy to be part of that."
+  },
+  {
+   "start": 247.0,
+   "duration": 7.0,
+   "text": "And now we are moving to the next phase, which is proving to our future customers how we can actually do this."
+  },
+  {
+   "start": 254.0,
+   "duration": 4.0,
+   "text": "Proving to our future customers how we can solve their existing problems."
+  },
+  {
+   "start": 260.0,
+   "duration": 4.0,
+   "text": "One of the things that is most impressive to the authority and to the AT&T personnel here"
+  },
+  {
+   "start": 264.0,
+   "duration": 6.0,
+   "text": "is the level of diligence by which this solution is being envisioned and deployed."
+  },
+  {
+   "start": 270.0,
+   "duration": 3.0,
+   "text": "We had the opportunity to take a tour of the facilities here."
+  },
+  {
+   "start": 273.0,
+   "duration": 6.0,
+   "text": "When you go to the manufacturing facility, you see all these elements being built and configured and manufactured."
+  },
+  {
+   "start": 279.0,
+   "duration": 6.0,
+   "text": "It all brings it home to the eventual point of being able to deliver the public safety mission"
+  },
+  {
+   "start": 285.0,
+   "duration": 5.0,
+   "text": "in a more effective and direct manner, so that at the end of the day, citizens can be served more effectively."
+  }
+ ]
+}

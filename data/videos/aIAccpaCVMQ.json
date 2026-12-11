@@ -1,0 +1,304 @@
+{
+ "video_id": "aIAccpaCVMQ",
+ "title": "[AST SpaceMobile Podcast] Who are the partners | AST SpaceMobile Explained (Episode 8)",
+ "url": "https://youtu.be/aIAccpaCVMQ",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.0,
+   "text": "This is episode 8 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.0,
+   "duration": 2.0,
+   "text": "Who are the partners?"
+  },
+  {
+   "start": 6.0,
+   "duration": 3.0,
+   "text": "AST SpaceMobile is not trying to build a phone company."
+  },
+  {
+   "start": 9.0,
+   "duration": 3.0,
+   "text": "It is trying to build a network that phone companies can plug into."
+  },
+  {
+   "start": 12.0,
+   "duration": 2.0,
+   "text": "So the partners are not a side note."
+  },
+  {
+   "start": 14.0,
+   "duration": 2.0,
+   "text": "They are the business."
+  },
+  {
+   "start": 16.0,
+   "duration": 2.0,
+   "text": "Let's go through them in groups."
+  },
+  {
+   "start": 18.0,
+   "duration": 2.0,
+   "text": "First, the carriers."
+  },
+  {
+   "start": 20.0,
+   "duration": 6.0,
+   "text": "In the United States, AT&T has a commercial agreement running through 2030, announced in May 2024."
+  },
+  {
+   "start": 26.0,
+   "duration": 4.0,
+   "text": "Verizon signed a definitive commercial agreement in October 2025."
+  },
+  {
+   "start": 30.0,
+   "duration": 4.0,
+   "text": "In Europe and Africa, Vodafone has an agreement through 2034."
+  },
+  {
+   "start": 34.0,
+   "duration": 6.0,
+   "text": "In Japan, Rakuten has been a partner since the early days, and the two companies have formed a joint venture."
+  },
+  {
+   "start": 40.0,
+   "duration": 7.0,
+   "text": "In Saudi Arabia, STC Group signed a 10-year agreement and committed to a prepayment of $175 million."
+  },
+  {
+   "start": 47.0,
+   "duration": 3.0,
+   "text": "In Canada, Telus and Bell are partners."
+  },
+  {
+   "start": 50.0,
+   "duration": 6.0,
+   "text": "In total, the company says it has more than 60 mobile operator partners covering over 3 billion subscribers."
+  },
+  {
+   "start": 56.0,
+   "duration": 5.0,
+   "text": "Many of those are early-stage agreements, not live services, so the number shows reach more than revenue."
+  },
+  {
+   "start": 61.0,
+   "duration": 2.0,
+   "text": "Still, it is a wide net."
+  },
+  {
+   "start": 63.0,
+   "duration": 3.0,
+   "text": "Second, the operators being integrated."
+  },
+  {
+   "start": 66.0,
+   "duration": 8.0,
+   "text": "Network integration and testing has been underway in Europe with Vodafone, Orange, Telefonica, Deutsche Telekom, and Vodafone Ukraine,"
+  },
+  {
+   "start": 74.0,
+   "duration": 5.0,
+   "text": "and in Africa with partners such as Axiom Telecom, Vodacom, MTN, and Orange."
+  },
+  {
+   "start": 79.0,
+   "duration": 3.0,
+   "text": "Third, the investors and technology partners."
+  },
+  {
+   "start": 82.0,
+   "duration": 4.0,
+   "text": "Google made a strategic investment announced in January 2024."
+  },
+  {
+   "start": 86.0,
+   "duration": 3.0,
+   "text": "Rakuten and Vodafone are shareholders as well as customers."
+  },
+  {
+   "start": 89.0,
+   "duration": 3.0,
+   "text": "That matters because the investors are also the customers."
+  },
+  {
+   "start": 92.0,
+   "duration": 3.0,
+   "text": "Fourth, the launch providers."
+  },
+  {
+   "start": 95.0,
+   "duration": 5.0,
+   "text": "The satellites fly on rockets from SpaceX, from Blue Origin, and from India's Satish Dhawan Space Center."
+  },
+  {
+   "start": 100.0,
+   "duration": 5.0,
+   "text": "Spreading launches across providers is meant to keep the schedule from depending on a single rocket."
+  },
+  {
+   "start": 105.0,
+   "duration": 3.0,
+   "text": "Fifth, the government and defense side."
+  },
+  {
+   "start": 108.0,
+   "duration": 4.0,
+   "text": "The United States Space Development Agency and the Missile Defense Agency are among the customers,"
+  },
+  {
+   "start": 112.0,
+   "duration": 4.0,
+   "text": "and the company has worked with Fairwinds Technologies on military demonstrations."
+  },
+  {
+   "start": 116.0,
+   "duration": 2.0,
+   "text": "Why does this structure matter?"
+  },
+  {
+   "start": 118.0,
+   "duration": 4.0,
+   "text": "Because carriers own what a satellite company cannot easily build."
+  },
+  {
+   "start": 122.0,
+   "duration": 5.0,
+   "text": "They own the customers, the billing, the cell phone spectrum, and the trust."
+  },
+  {
+   "start": 127.0,
+   "duration": 4.0,
+   "text": "A satellite operator that works with carriers does not have to compete for subscribers."
+  },
+  {
+   "start": 131.0,
+   "duration": 3.0,
+   "text": "It sells capacity to the companies that already have them."
+  },
+  {
+   "start": 134.0,
+   "duration": 2.0,
+   "text": "There is a downside."
+  },
+  {
+   "start": 136.0,
+   "duration": 4.0,
+   "text": "When your customers are carriers, their priorities become your priorities."
+  },
+  {
+   "start": 140.0,
+   "duration": 6.0,
+   "text": "If a carrier delays a launch, changes strategy, or signs a rival deal, that affects the timeline."
+  },
+  {
+   "start": 146.0,
+   "duration": 2.0,
+   "text": "And rivals are doing the same thing."
+  },
+  {
+   "start": 148.0,
+   "duration": 8.0,
+   "text": "In May 2026, AT&T, Verizon, and T-Mobile announced a joint venture to pool Spectrum for satellite-directed device service,"
+  },
+  {
+   "start": 156.0,
+   "duration": 3.0,
+   "text": "while each keeps its existing satellite partners."
+  },
+  {
+   "start": 159.0,
+   "duration": 3.0,
+   "text": "So the picture to hold in your head is a hub."
+  },
+  {
+   "start": 162.0,
+   "duration": 7.0,
+   "text": "AST builds the satellites in the center, and the carriers on the edges bring customers, spectrum, and distribution."
+  },
+  {
+   "start": 169.0,
+   "duration": 3.0,
+   "text": "Not every partner plays the same role, and that matters."
+  },
+  {
+   "start": 172.0,
+   "duration": 6.0,
+   "text": "Some are customers who will pay for service, such as AT&T, Verizon, Vodafone, and STC."
+  },
+  {
+   "start": 178.0,
+   "duration": 6.0,
+   "text": "Some are customers and shareholders at once, like Rokuten and Vodafone, which tie their own success to the network."
+  },
+  {
+   "start": 184.0,
+   "duration": 4.0,
+   "text": "Some are distribution partners, such as the Satco joint venture in Europe."
+  },
+  {
+   "start": 188.0,
+   "duration": 3.0,
+   "text": "And some are suppliers, like the launch companies."
+  },
+  {
+   "start": 191.0,
+   "duration": 3.0,
+   "text": "The weakest signal in this list is money committed up front."
+  },
+  {
+   "start": 194.0,
+   "duration": 7.0,
+   "text": "STC's prepayment of $175 million and Japan's decision to back the Rokuten joint venture with government funding"
+  },
+  {
+   "start": 201.0,
+   "duration": 3.0,
+   "text": "show partners putting real capital behind their plans."
+  },
+  {
+   "start": 204.0,
+   "duration": 3.0,
+   "text": "The weakest signal is a partner name with no schedule."
+  },
+  {
+   "start": 207.0,
+   "duration": 3.0,
+   "text": "When you hear that an operator has signed on, ask three questions."
+  },
+  {
+   "start": 210.0,
+   "duration": 2.0,
+   "text": "Is it a commercial agreement?"
+  },
+  {
+   "start": 212.0,
+   "duration": 2.0,
+   "text": "Is there a date for service?"
+  },
+  {
+   "start": 214.0,
+   "duration": 2.0,
+   "text": "And has any money changed hands?"
+  },
+  {
+   "start": 216.0,
+   "duration": 2.0,
+   "text": "That tells you how close it is to being real."
+  },
+  {
+   "start": 218.0,
+   "duration": 2.0,
+   "text": "Next, we go global."
+  },
+  {
+   "start": 220.0,
+   "duration": 4.0,
+   "text": "This was Episode 8 in the series AST Space Mobile Explained."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+data/app.db
+.DS_Store
+data/index/
+data/chroma/
+data/audio/

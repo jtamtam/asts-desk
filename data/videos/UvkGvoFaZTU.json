@@ -1,0 +1,3354 @@
+{
+ "video_id": "UvkGvoFaZTU",
+ "title": "[Earnings call] AST SpaceMobile Q1 2025 business update call, 2025-05-12 (re-upload by AST SpaceMobile Podcast)",
+ "url": "https://youtu.be/UvkGvoFaZTU",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 2.48,
+   "text": "Good day and thank you for standing by."
+  },
+  {
+   "start": 2.48,
+   "duration": 4.5,
+   "text": "Welcome to the AST SpaceMobile first quarter 2025 business update call."
+  },
+  {
+   "start": 6.98,
+   "duration": 3.0,
+   "text": "Please be advised that today's conference is being recorded."
+  },
+  {
+   "start": 9.98,
+   "duration": 2.42,
+   "text": "I would now like to hand the conference over to your host today,"
+  },
+  {
+   "start": 12.4,
+   "duration": 3.64,
+   "text": "Scott Wisniewski, president of AST SpaceMobile."
+  },
+  {
+   "start": 16.04,
+   "duration": 2.7,
+   "text": "Please go ahead."
+  },
+  {
+   "start": 18.74,
+   "duration": 2.34,
+   "text": "Thank you and good afternoon, everyone."
+  },
+  {
+   "start": 21.08,
+   "duration": 3.32,
+   "text": "Today, I'm also joined by Chairman and CEO Abel Avellan"
+  },
+  {
+   "start": 24.4,
+   "duration": 3.3,
+   "text": "and CFO and Chief Legal Officer, Andy Johnson."
+  },
+  {
+   "start": 27.7,
+   "duration": 2.1,
+   "text": "Let me refer you to slide two of the presentation,"
+  },
+  {
+   "start": 29.84,
+   "duration": 2.64,
+   "text": "which contains our safe harbor disclaimer."
+  },
+  {
+   "start": 32.48,
+   "duration": 3.52,
+   "text": "During today's call, we may make certain forward-looking statements."
+  },
+  {
+   "start": 36.0,
+   "duration": 2.64,
+   "text": "These statements are based on current expectations and assumptions"
+  },
+  {
+   "start": 38.64,
+   "duration": 2.96,
+   "text": "and as a result are subject to risks and uncertainties."
+  },
+  {
+   "start": 41.6,
+   "duration": 2.74,
+   "text": "Many factors could cause actual events to differ materially"
+  },
+  {
+   "start": 44.34,
+   "duration": 2.44,
+   "text": "from the forward-looking statements on this call."
+  },
+  {
+   "start": 46.78,
+   "duration": 2.56,
+   "text": "For more information about these risks and uncertainties,"
+  },
+  {
+   "start": 49.34,
+   "duration": 3.86,
+   "text": "please refer to the risks factors section of AST SpaceMobile's annual report"
+  },
+  {
+   "start": 53.2,
+   "duration": 4.14,
+   "text": "on Form 10-K for the year that ended December 31st, 2024"
+  },
+  {
+   "start": 57.34,
+   "duration": 2.14,
+   "text": "with the Securities and Exchange Commission"
+  },
+  {
+   "start": 59.48,
+   "duration": 3.34,
+   "text": "and other documents filed by AST SpaceMobile"
+  },
+  {
+   "start": 62.82,
+   "duration": 2.44,
+   "text": "with the SEC from time to time."
+  },
+  {
+   "start": 65.26,
+   "duration": 3.8,
+   "text": "Also, after our initial remarks, we will be starting our Q&A section"
+  },
+  {
+   "start": 69.06,
+   "duration": 3.06,
+   "text": "with questions submitted by our shareholders."
+  },
+  {
+   "start": 72.12,
+   "duration": 2.26,
+   "text": "For those of you who may be new to our company and mission,"
+  },
+  {
+   "start": 74.38,
+   "duration": 2.84,
+   "text": "there are over 5 billion mobile phones in use today around the world,"
+  },
+  {
+   "start": 77.22,
+   "duration": 3.94,
+   "text": "but many of us still experience gaps in coverage as we live, work, and travel."
+  },
+  {
+   "start": 81.16,
+   "duration": 3.16,
+   "text": "Additionally, there are billions of people without cellular broadband"
+  },
+  {
+   "start": 84.32,
+   "duration": 3.3,
+   "text": "and who remain unconnected to the global economy."
+  },
+  {
+   "start": 87.62,
+   "duration": 2.9,
+   "text": "The markets we are pursuing are massive and the problem we are solving"
+  },
+  {
+   "start": 90.52,
+   "duration": 2.5,
+   "text": "is important and touches nearly all of us."
+  },
+  {
+   "start": 93.02,
+   "duration": 3.04,
+   "text": "In this backdrop, AST SpaceMobile is building the first"
+  },
+  {
+   "start": 96.06,
+   "duration": 3.34,
+   "text": "and only global cellular broadband network in space"
+  },
+  {
+   "start": 99.4,
+   "duration": 3.6,
+   "text": "to operate directly with everyday unmodified mobile devices"
+  },
+  {
+   "start": 103.0,
+   "duration": 3.3,
+   "text": "and supported by our extensive IP and patent portfolio."
+  },
+  {
+   "start": 106.3,
+   "duration": 3.6,
+   "text": "It's now my pleasure to pass over to Chairman and CEO Abel Adelan"
+  },
+  {
+   "start": 109.9,
+   "duration": 2.36,
+   "text": "who will give us an update on our activities"
+  },
+  {
+   "start": 112.26,
+   "duration": 4.64,
+   "text": "since our last public call two months ago."
+  },
+  {
+   "start": 116.9,
+   "duration": 1.14,
+   "text": "Thank you, Scott."
+  },
+  {
+   "start": 118.04,
+   "duration": 2.6,
+   "text": "The first quarter was a strong start for us"
+  },
+  {
+   "start": 120.64,
+   "duration": 3.84,
+   "text": "and we're currently at an incredible inflection point for the company."
+  },
+  {
+   "start": 124.48,
+   "duration": 3.66,
+   "text": "I will start to accelerate the launch and scaling of our network"
+  },
+  {
+   "start": 128.14,
+   "duration": 1.96,
+   "text": "and revenue is starting to come in."
+  },
+  {
+   "start": 130.1,
+   "duration": 2.84,
+   "text": "We continue executing on satellite manufacturing,"
+  },
+  {
+   "start": 132.94,
+   "duration": 2.46,
+   "text": "commercialization, regulatory initiative,"
+  },
+  {
+   "start": 135.4,
+   "duration": 3.08,
+   "text": "and today we are unveiling our orbital launch plan"
+  },
+  {
+   "start": 138.48,
+   "duration": 3.56,
+   "text": "with five scheduled launches over the next six to nine months."
+  },
+  {
+   "start": 142.04,
+   "duration": 4.94,
+   "text": "I will touch on each of those key pieces in more detail."
+  },
+  {
+   "start": 146.98,
+   "duration": 3.04,
+   "text": "Let me start by discussing our orbital launch schedule."
+  },
+  {
+   "start": 150.02,
+   "duration": 4.06,
+   "text": "We expect to deploy over 60 satellites during 2025 and 2026,"
+  },
+  {
+   "start": 154.08,
+   "duration": 3.06,
+   "text": "which will drive continuous coverage in key markets"
+  },
+  {
+   "start": 157.14,
+   "duration": 4.28,
+   "text": "such as the United States, Europe, Japan,"
+  },
+  {
+   "start": 161.42,
+   "duration": 3.3,
+   "text": "the U.S. government, and other strategic markets."
+  },
+  {
+   "start": 164.72,
+   "duration": 4.96,
+   "text": "We anticipate five orbital launches occurring over the next six to nine months"
+  },
+  {
+   "start": 169.68,
+   "duration": 3.6,
+   "text": "with orbital launches occurring every one to two months on average"
+  },
+  {
+   "start": 173.28,
+   "duration": 2.38,
+   "text": "during 2025 and 2026."
+  },
+  {
+   "start": 175.66,
+   "duration": 2.16,
+   "text": "Our campaign will begin with the achievement"
+  },
+  {
+   "start": 177.82,
+   "duration": 3.2,
+   "text": "of our first Block II Bluebird satellites in Q2."
+  },
+  {
+   "start": 181.02,
+   "duration": 2.94,
+   "text": "We launched a schedule during July."
+  },
+  {
+   "start": 183.96,
+   "duration": 3.6,
+   "text": "Simply put, speed to orbit means speed to commercial service."
+  },
+  {
+   "start": 187.56,
+   "duration": 3.3,
+   "text": "Scaling our constellation is critical to delivering"
+  },
+  {
+   "start": 190.86,
+   "duration": 3.76,
+   "text": "on the global opportunity of providing space-based connectivity"
+  },
+  {
+   "start": 194.62,
+   "duration": 3.2,
+   "text": "to the modified phone in your pocket today."
+  },
+  {
+   "start": 197.82,
+   "duration": 2.54,
+   "text": "Satellite manufacturing remains on track."
+  },
+  {
+   "start": 200.36,
+   "duration": 4.36,
+   "text": "Accelerating our target of building 40 Block II Bluebird satellites,"
+  },
+  {
+   "start": 204.72,
+   "duration": 2.94,
+   "text": "each the largest ever commercial communications satellite"
+  },
+  {
+   "start": 207.66,
+   "duration": 3.4,
+   "text": "launched in orbit alongside contracted orbital launches"
+  },
+  {
+   "start": 211.06,
+   "duration": 2.5,
+   "text": "for every 60 satellites as of today."
+  },
+  {
+   "start": 213.56,
+   "duration": 2.14,
+   "text": "We have accelerated our manufacturing efforts"
+  },
+  {
+   "start": 215.7,
+   "duration": 3.26,
+   "text": "in order to move at the rapid speed to reach our goals."
+  },
+  {
+   "start": 218.96,
+   "duration": 4.14,
+   "text": "Scaling our satellite manufacturing will enable us to march"
+  },
+  {
+   "start": 223.1,
+   "duration": 5.5,
+   "text": "or exceed the launch cadence necessary to build out our space-based cellular network"
+  },
+  {
+   "start": 228.6,
+   "duration": 2.1,
+   "text": "for continuous cellular broadband coverage,"
+  },
+  {
+   "start": 230.7,
+   "duration": 3.48,
+   "text": "beginning with the key markets mentioned earlier."
+  },
+  {
+   "start": 234.18,
+   "duration": 4.0,
+   "text": "In doing so, we're also on track to reach manufacturing cadence"
+  },
+  {
+   "start": 238.18,
+   "duration": 4.4,
+   "text": "of six satellites per month during the fourth quarter of this year."
+  },
+  {
+   "start": 242.58,
+   "duration": 3.6,
+   "text": "We also expect to reach an equivalent manufacturing cadence"
+  },
+  {
+   "start": 246.18,
+   "duration": 4.66,
+   "text": "for our microns and phase array production during the third quarter of this year."
+  },
+  {
+   "start": 250.84,
+   "duration": 4.4,
+   "text": "We expect to achieve this cadence through our expanded global footprint,"
+  },
+  {
+   "start": 255.24,
+   "duration": 4.8,
+   "text": "a streamlined process, and 95% vertical integration strategy."
+  },
+  {
+   "start": 260.04,
+   "duration": 5.0,
+   "text": "Our content manufacturing house or through third parties using own intellectual property"
+  },
+  {
+   "start": 265.04,
+   "duration": 6.78,
+   "text": "help drive speed, certainty, lower cost, flexibility, and reliability."
+  },
+  {
+   "start": 271.82,
+   "duration": 4.22,
+   "text": "Specifically, the production of our microns or main building block"
+  },
+  {
+   "start": 276.04,
+   "duration": 5.58,
+   "text": "for our satellites are fully vertically integrated within our manufacturing ecosystem."
+  },
+  {
+   "start": 281.62,
+   "duration": 1.76,
+   "text": "This is an extremely important process."
+  },
+  {
+   "start": 283.38,
+   "duration": 2.9,
+   "text": "We have helped right-size our lines of production"
+  },
+  {
+   "start": 286.28,
+   "duration": 5.5,
+   "text": "and have enabled us to operate with complete control over the entire micron production process."
+  },
+  {
+   "start": 291.78,
+   "duration": 3.74,
+   "text": "Now that our satellite manufacturing cadence and accelerated production efforts"
+  },
+  {
+   "start": 295.52,
+   "duration": 6.12,
+   "text": "support our launch schedule, we're now more confident than ever"
+  },
+  {
+   "start": 301.64,
+   "duration": 3.88,
+   "text": "in our position to continue executing at scale"
+  },
+  {
+   "start": 305.52,
+   "duration": 3.58,
+   "text": "as we lead the industry with cellular broadband from space."
+  },
+  {
+   "start": 309.1,
+   "duration": 7.7,
+   "text": "On the ASIC front, our novel ASIC chip are currently undergoing assembly and testing stages"
+  },
+  {
+   "start": 316.8,
+   "duration": 4.46,
+   "text": "while the validation and qualification stages are nearing completion."
+  },
+  {
+   "start": 321.26,
+   "duration": 6.9,
+   "text": "We expect our ASIC chip will become available for satellite integration as early as June of this year."
+  },
+  {
+   "start": 328.16,
+   "duration": 5.94,
+   "text": "As you will recall, our custom ASIC chip will support up to 10 GHz"
+  },
+  {
+   "start": 334.1,
+   "duration": 7.3,
+   "text": "in processing bandwidth per satellite or 10 times the processing compared to our current FPGAs."
+  },
+  {
+   "start": 341.4,
+   "duration": 7.24,
+   "text": "With peak data speed of up to 120 megabits per cell, supporting many thousands of cells per satellite,"
+  },
+  {
+   "start": 348.64,
+   "duration": 6.3,
+   "text": "which is a key enabler of the first and only space-based broadband cellular system,"
+  },
+  {
+   "start": 354.94,
+   "duration": 4.8,
+   "text": "together with the largest ever commercial communication satellites in low-debt orbit."
+  },
+  {
+   "start": 359.74,
+   "duration": 4.8,
+   "text": "On the commercial front, we continue to integrate our services with our MNO partners."
+  },
+  {
+   "start": 364.54,
+   "duration": 5.84,
+   "text": "Recently, our longtime partner Rakuten Mobile completed a two-way broadband video call"
+  },
+  {
+   "start": 370.38,
+   "duration": 6.16,
+   "text": "in front of a live audience enabled by Block.1 satellites over Japan."
+  },
+  {
+   "start": 376.54,
+   "duration": 5.94,
+   "text": "The call was conducted using modified smartphones as part of our initial activation in the country"
+  },
+  {
+   "start": 382.48,
+   "duration": 5.6,
+   "text": "and followed with successful video calls with partners like AT&T, Verizon,"
+  },
+  {
+   "start": 388.08,
+   "duration": 3.74,
+   "text": "and Vodafone in the United States and Europe, respectively."
+  },
+  {
+   "start": 391.82,
+   "duration": 6.3,
+   "text": "The live activation is another example of our ability to successfully enable full cellular broadband capabilities,"
+  },
+  {
+   "start": 398.12,
+   "duration": 7.4,
+   "text": "including voice, text, data, video, and other native cellular capabilities."
+  },
+  {
+   "start": 405.52,
+   "duration": 4.8,
+   "text": "Japan is a country defined by its diverse geography, prone to national disasters."
+  },
+  {
+   "start": 410.32,
+   "duration": 5.1,
+   "text": "Being able to provide cellular broadband service direct to device over the country,"
+  },
+  {
+   "start": 415.42,
+   "duration": 6.14,
+   "text": "mountain regions, remote islands, and densely populated cities during routine and emergency situations"
+  },
+  {
+   "start": 421.56,
+   "duration": 3.7,
+   "text": "are transformational applications for our groundbreaking technology."
+  },
+  {
+   "start": 425.26,
+   "duration": 5.32,
+   "text": "I am proud of our company's long history of strategic partnership with Rakuten."
+  },
+  {
+   "start": 430.58,
+   "duration": 4.3,
+   "text": "I am excited for our continued progress in the country."
+  },
+  {
+   "start": 434.88,
+   "duration": 5.14,
+   "text": "Globally, we plan to activate initial cellular broadband capabilities in the United States,"
+  },
+  {
+   "start": 440.02,
+   "duration": 10.5,
+   "text": "Europe, and Japan on premium low-band wireless spectrum, together with partners AT&T, Google, Rakuten, Verizon,"
+  },
+  {
+   "start": 450.52,
+   "duration": 4.46,
+   "text": "and Vodafone, as well as other players in the wireless ecosystem."
+  },
+  {
+   "start": 454.98,
+   "duration": 3.6,
+   "text": "This is an important step for initial service activation."
+  },
+  {
+   "start": 458.58,
+   "duration": 3.5,
+   "text": "Enabling activation across several key markets in the U.S.,"
+  },
+  {
+   "start": 462.08,
+   "duration": 2.94,
+   "text": "all with varying geographic and demographic factors,"
+  },
+  {
+   "start": 465.02,
+   "duration": 5.54,
+   "text": "provide us the opportunity to optimize our network ahead of a full commercial deployment."
+  },
+  {
+   "start": 470.56,
+   "duration": 4.7,
+   "text": "We also receive a special temporary authority from the FCC for FirstNet Direct-to-Device"
+  },
+  {
+   "start": 475.26,
+   "duration": 4.76,
+   "text": "satellite connectivity on public safety band 14 spectrum."
+  },
+  {
+   "start": 480.02,
+   "duration": 5.94,
+   "text": "The FCC grants Direct-to-Device cellular broadband connectivity in support of mission-critical capabilities."
+  },
+  {
+   "start": 485.96,
+   "duration": 8.42,
+   "text": "With over 7 million public safety connections, FirstNet Network gives responders the critical connectivity they need across diverse geographies."
+  },
+  {
+   "start": 494.38,
+   "duration": 10.6,
+   "text": "Our groundbreaking technology stands to provide first responders with reliable and consistent space-based cellular broadband connectivity during crucial times of need."
+  },
+  {
+   "start": 504.98,
+   "duration": 13.1,
+   "text": "On the government business, we continue to expand our U.S. government opportunity and our ramping up activity against our $43 million contract in support of the United States Space Development Agency."
+  },
+  {
+   "start": 518.08,
+   "duration": 10.66,
+   "text": "Even more recently, we signed a new contract award with another government agency through a prime contractor to provide support of communications over land, sea, and air."
+  },
+  {
+   "start": 528.74,
+   "duration": 4.0,
+   "text": "Scott will speak more to our new contract award momentarily."
+  },
+  {
+   "start": 532.74,
+   "duration": 7.78,
+   "text": "But this contract award highlights AST SpaceMobile's innovative technology to back critical government missions across various use cases,"
+  },
+  {
+   "start": 540.52,
+   "duration": 5.86,
+   "text": "both for communications and non-communications applications."
+  },
+  {
+   "start": 546.38,
+   "duration": 13.4,
+   "text": "In addition to advancing commercial and government efforts, we're working closely with regulators and government officials who recognize that our technology is going to make our country both more connected and more secure."
+  },
+  {
+   "start": 559.78,
+   "duration": 9.84,
+   "text": "In summary, all key elements of our business are progressing as expected or have accelerated to meet the customer demand for our groundbreaking technology."
+  },
+  {
+   "start": 569.62,
+   "duration": 8.1,
+   "text": "The first quarter was a period of strong execution, serving as a springboard into another pivotal chapter of the company's life."
+  },
+  {
+   "start": 577.72,
+   "duration": 6.96,
+   "text": "We have now reached an inflection point as we scale fundamental aspects of our business toward full-scale commercialization."
+  },
+  {
+   "start": 584.68,
+   "duration": 14.1,
+   "text": "With our launch plan outlined, launch capacity secure, and commercial and government partnerships coming together, we expect positive momentum to compound at record speed for our months and quarters to come."
+  },
+  {
+   "start": 598.78,
+   "duration": 8.2,
+   "text": "Connectivity is a human right, and each step in this process is a reminder of the important mission at hand."
+  },
+  {
+   "start": 606.98,
+   "duration": 6.94,
+   "text": "Let me now turn the call to Scott to provide more details on our progress and initiatives."
+  },
+  {
+   "start": 613.92,
+   "duration": 1.22,
+   "text": "Thank you, Abel."
+  },
+  {
+   "start": 615.14,
+   "duration": 9.68,
+   "text": "This was a strong start to the year for AST SpaceMobile, and we're expecting continued progress across all aspects of our business as we charge into a pivotal year for the company."
+  },
+  {
+   "start": 624.82,
+   "duration": 6.9,
+   "text": "Let me expand upon our achievements over the last few months and what they mean for the commercialization of the company."
+  },
+  {
+   "start": 631.72,
+   "duration": 8.96,
+   "text": "Our commercial efforts are accelerating, and we're making major advancements in the deployment of our global network infrastructure, beginning with bookings of our gateway equipment."
+  },
+  {
+   "start": 640.68,
+   "duration": 8.28,
+   "text": "Gateways serve as a precursor to the rollout of our SpaceMobile service, providing a leading indicator of the markets where you'll see the initial service revenue."
+  },
+  {
+   "start": 648.96,
+   "duration": 11.74,
+   "text": "In the first quarter, we saw gateway equipment bookings of $13.6 million and expect continued bookings of approximately $10 million on average per quarter during 2025."
+  },
+  {
+   "start": 660.7,
+   "duration": 10.5,
+   "text": "We'll begin to recognize revenue from these bookings as and when gateways are installed and milestones are met, and we expect to continue to provide updates on bookings as we build out our ground infrastructure."
+  },
+  {
+   "start": 671.2,
+   "duration": 10.54,
+   "text": "As a reminder, our network infrastructure was designed from inception to closely mirror terrestrial cellular architecture, prioritizing privacy and security of cellular data and information."
+  },
+  {
+   "start": 681.74,
+   "duration": 13.9,
+   "text": "Our ground-based gateways receive signals from our satellites, each the largest ever commercially deployed communications satellites in low-Earth orbit, and seamlessly link those signals into the networks of our mobile operating partners."
+  },
+  {
+   "start": 695.64,
+   "duration": 17.74,
+   "text": "On the regulatory front, we were recently granted special temporary authority from the FCC for FirstNet on public safety's Band 14 spectrum, enabling us to begin activating test services to deliver space-based cellular broadband connectivity, supporting features critical to first responders."
+  },
+  {
+   "start": 713.38,
+   "duration": 11.7,
+   "text": "Through initial test activation, we're now able to address the massive opportunity of extending reliable broadband services to first responder agencies and consumers in emergency situations."
+  },
+  {
+   "start": 725.08,
+   "duration": 9.16,
+   "text": "This can be done across areas where terrestrial networks are unavailable, as well as during network outages caused by infrastructure failures or natural disasters."
+  },
+  {
+   "start": 734.24,
+   "duration": 10.38,
+   "text": "Our space-based cellular broadband solution provides seamless device compatibility, and our satellites enable automatic handoffs as consumers move in and out of terrestrial networks."
+  },
+  {
+   "start": 744.62,
+   "duration": 12.4,
+   "text": "Together, this provides first responders with enhanced, reliable broadband connectivity during the most critical situations, while maintaining the look and feel of the reliable terrestrial networks that they're used to."
+  },
+  {
+   "start": 757.02,
+   "duration": 5.96,
+   "text": "The sheer size of our satellites is another benefit in our effort to support first responder communications."
+  },
+  {
+   "start": 762.98,
+   "duration": 7.14,
+   "text": "Our large antennas enable precise beamforming, meaning we can focus our signals on specific targeted areas over land and water."
+  },
+  {
+   "start": 770.12,
+   "duration": 9.74,
+   "text": "Emergencies can happen anywhere, and responders need to stay connected across both accessible and hard-to-reach areas without geographical impediments."
+  },
+  {
+   "start": 779.86,
+   "duration": 12.1,
+   "text": "Continuing on to our partnership with Vodafone, I am also pleased to report that our jointly-owned European satellite service business, called SATCO, is progressing according to plan."
+  },
+  {
+   "start": 791.96,
+   "duration": 9.94,
+   "text": "Now to the U.S. government business. Our pipeline continues to strengthen, and as anticipated, we continue to expect it to be a meaningful contributor to revenue in the years to come."
+  },
+  {
+   "start": 801.9,
+   "duration": 16.06,
+   "text": "Our recently announced contract award with the DIU, a government agency through a prime contractor, facilitates initial communication services across various use cases and applications, supporting communications over land, sea, and air."
+  },
+  {
+   "start": 817.96,
+   "duration": 6.3,
+   "text": "We believe this contract could yield low tens of millions of dollars in revenue over the next 12 to 18 months."
+  },
+  {
+   "start": 824.26,
+   "duration": 16.5,
+   "text": "And earlier in the year, we also signed a $43 million revenue contract with a U.S. space development agency, through a prime contractor, for services delivered on our first five Block 1 Bluebird satellites in orbit and our first Block 2 Bluebird satellite."
+  },
+  {
+   "start": 840.76,
+   "duration": 9.6,
+   "text": "As a reminder, that contract is not a prepaid contract, but rather earned revenue we expect to receive and recognize under GAAP as we deliver those services."
+  },
+  {
+   "start": 850.36,
+   "duration": 13.7,
+   "text": "To date, our government contracts serve as important validation markers for our dual-use satellite technology, opening doors to sustained and substantial revenue streams across both communications and non-communications applications."
+  },
+  {
+   "start": 864.06,
+   "duration": 4.2,
+   "text": "I will now pass it over to Andy to walk you through our financial update."
+  },
+  {
+   "start": 868.26,
+   "duration": 2.7,
+   "text": "Thanks, Scott, and good afternoon, everyone."
+  },
+  {
+   "start": 870.96,
+   "duration": 13.3,
+   "text": "During the first quarter of 2025, our global team at AST SpaceMobile worked tirelessly to accelerate satellite manufacturing efforts as we prepare to commence our launch campaign beginning this summer."
+  },
+  {
+   "start": 884.26,
+   "duration": 21.1,
+   "text": "The company's financial performance during Q1 reflects our intense focus on executing on our manufacturing and launch objectives while simultaneously preparing for a meaningful revenue ramp over the coming periods as we begin to monetize both commercial and government opportunities for our dual-use satellites."
+  },
+  {
+   "start": 905.36,
+   "duration": 20.9,
+   "text": "As Abel and Scott conveyed in their earlier remarks, our progress against corporate objectives in Q1 positions us well to begin executing an extensive launch cadence in support of offering our SpaceMobile service while continuing to facilitate critical U.S. government applications in support of national security efforts."
+  },
+  {
+   "start": 926.26,
+   "duration": 16.4,
+   "text": "We've established our objective of manufacturing the next 40 satellites and are thrilled to start our launch campaign featuring at least five scheduled launches between Q2 of 2025 and Q1 of 2026."
+  },
+  {
+   "start": 942.66,
+   "duration": 11.0,
+   "text": "Our focus today is to move quickly and responsibly to bring our stakeholders' space-based broadband connectivity directly to their unmodified smartphones."
+  },
+  {
+   "start": 953.66,
+   "duration": 29.6,
+   "text": "From a financial perspective, this objective requires careful consideration of our spending, both in terms of operating expenses as we scale up our organization and capital expenditures as we incur the necessary costs to secure not only the materials to manufacture our Block II Bluebird satellites, but also contracts for sufficient launch capacity across multiple providers to successfully deploy our constellation."
+  },
+  {
+   "start": 984.16,
+   "duration": 16.0,
+   "text": "Inherent to our focus on prudent spending is a strategic and thoughtful approach to raising adequate capital in order to execute on our ambitious plans in the growing direct-to-device broadband market that AST created and invented."
+  },
+  {
+   "start": 1001.86,
+   "duration": 8.1,
+   "text": "Moving now to the operating and capital metrics slide, let's review the key operating metrics for the first quarter of 2025."
+  },
+  {
+   "start": 1010.56,
+   "duration": 14.0,
+   "text": "On the first chart for the first quarter, we incurred non-GAAP adjusted cash operating expenses of $44.9 million versus $40.8 million in the fourth quarter of 2024."
+  },
+  {
+   "start": 1025.26,
+   "duration": 11.7,
+   "text": "As a reminder, non-GAAP adjusted operating expenses excludes certain non-cash operating costs, including depreciation, enamorization, and stock-based compensation."
+  },
+  {
+   "start": 1037.96,
+   "duration": 19.3,
+   "text": "This quarter-over-quarter increase of $4.1 million resulted from $1.8 million in increased R&D costs, a $1.7 million increase in adjusted general and administrative costs, and a slight increase of $600,000 in adjusted engineering service costs."
+  },
+  {
+   "start": 1058.06,
+   "duration": 14.7,
+   "text": "This modest increase in adjusted OPEX for Q1 was expected and in line with the guidance I provided on our last earnings call as we continue to scale manufacturing and, importantly, add critical talent to our growing organization."
+  },
+  {
+   "start": 1073.76,
+   "duration": 13.5,
+   "text": "Turning towards the second chart on this slide, our capital expenditures for the first quarter of 2025 were approximately $124 million versus $86 million for the fourth quarter of 2024."
+  },
+  {
+   "start": 1088.26,
+   "duration": 17.0,
+   "text": "This figure was made up of approximately $105 million of capitalized direct materials, labor for our Block II Bluebird satellites, and payments made in connection with certain launch contracts with the balance relating to facility and production equipment expenditures."
+  },
+  {
+   "start": 1106.26,
+   "duration": 19.0,
+   "text": "This amount was slightly less than the guidance of approximately $150 to $175 million that I provided during our last earnings call and was primarily driven by changes in timing of certain launch contract payments from Q1 to later quarters during 2025."
+  },
+  {
+   "start": 1126.26,
+   "duration": 15.0,
+   "text": "In line with our adjusted operating expenses for the first quarter of 2025, we estimate that our adjusted cash operating expenses for the second quarter this year will come in at a similar level of approximately $45 million."
+  },
+  {
+   "start": 1142.26,
+   "duration": 23.0,
+   "text": "We expect our capital expenditures to increase significantly as compared to the first quarter, driven by our ramp in manufacturing enabling us to reach our bold plan of producing six satellites per month in the fourth quarter of this year, as well as planned payments related to our multiple launch contracts for our 2025 and 2026 launch schedule."
+  },
+  {
+   "start": 1166.26,
+   "duration": 17.0,
+   "text": "In line with our increasing CapEx needs, we currently estimate that the average capital costs, including direct materials and launch costs for our constellation of over 90 Block II Bluebird satellites, will fall in the range of $21 to $23 million per satellite."
+  },
+  {
+   "start": 1184.26,
+   "duration": 16.0,
+   "text": "This increase over our previous estimate of $19 million to $21 million per satellite is primarily driven by higher launch costs from our announced near-term launch schedule, as well as higher direct materials costs due to recently announced tariffs."
+  },
+  {
+   "start": 1201.26,
+   "duration": 9.0,
+   "text": "Our revised cost-per-satellite estimates are subject to fluctuations based on dynamic geopolitical factors which impact our direct materials costs."
+  },
+  {
+   "start": 1211.26,
+   "duration": 8.0,
+   "text": "We believe that the intrinsic value of our future business opportunities far outweighs the modest increase in costs due to tariffs."
+  },
+  {
+   "start": 1220.26,
+   "duration": 16.0,
+   "text": "We are empowered by the rising demand for space-based cellular broadband connectivity, an industry that we created and invented, and we are validated by the growing commercial and government opportunities before us and want to execute on them as quickly as possible."
+  },
+  {
+   "start": 1237.26,
+   "duration": 13.0,
+   "text": "Despite this increase in costs per satellite, we reiterate our belief that the operation of a constellation of 25 Bluebird satellites will enable us to potentially generate cash flows from operating activities."
+  },
+  {
+   "start": 1251.26,
+   "duration": 13.0,
+   "text": "We do expect an increase in CapEx in Q2 to a range we believe will be between $230 to $270 million to primarily reflect the timing of payments on multiple launch contracts."
+  },
+  {
+   "start": 1265.26,
+   "duration": 11.0,
+   "text": "The timing of the changes in our adjusted operating expenditures and capital expenditures, as I have just described, could be delayed or may not be realized due to a variety of factors."
+  },
+  {
+   "start": 1277.26,
+   "duration": 18.0,
+   "text": "While Q1 and prior recent quarters reflect the company's stage as pre-monetization with only modest revenue recognized in connection with primarily a limited government application contract, I am pleased to begin speaking to you about our expectations for revenue in the coming periods."
+  },
+  {
+   "start": 1296.26,
+   "duration": 4.0,
+   "text": "Our revenue opportunity is intimately linked to the number of our deployed satellites."
+  },
+  {
+   "start": 1301.26,
+   "duration": 16.0,
+   "text": "As we have previously stated, we believe we can enable continuous space mobile service across key markets such as the United States, Europe, Japan, and other strategic markets with the launch and operation of approximately 45 to 60 Bluebird satellites."
+  },
+  {
+   "start": 1318.26,
+   "duration": 10.0,
+   "text": "We also plan to achieve non-continuous space mobile service in selected targeted geographical markets with the launch of a total of 25 Bluebird satellites."
+  },
+  {
+   "start": 1329.26,
+   "duration": 8.0,
+   "text": "Additionally, we will continue to support U.S. government applications currently ongoing and accelerating as we launch additional satellites."
+  },
+  {
+   "start": 1338.26,
+   "duration": 8.0,
+   "text": "As we execute our launch and operation commencement efforts, we expect revenue to ramp towards the end of the year and into 2026."
+  },
+  {
+   "start": 1347.26,
+   "duration": 14.0,
+   "text": "Specifically, we believe we have a revenue opportunity in 2025 in the range of $50 to $75 billion back-end loaded in the second half of the year and based on several contingencies, including"
+  },
+  {
+   "start": 1362.26,
+   "duration": 8.0,
+   "text": "1. The successful launch and deployment of Block II Bluebird satellites related to U.S. government applications' contractual milestone achievements."
+  },
+  {
+   "start": 1371.26,
+   "duration": 9.0,
+   "text": "2. Critical gateway equipment sales to our M&O partners in support of their anticipated commercialization efforts of space mobile service."
+  },
+  {
+   "start": 1381.26,
+   "duration": 9.0,
+   "text": "3. Service revenues in connection with the activation of our commercial service provided by our existing and planned deployed and operational satellites."
+  },
+  {
+   "start": 1391.26,
+   "duration": 5.0,
+   "text": "Currently 6 in low-Earth orbit with more to come over the 6 to 9 months."
+  },
+  {
+   "start": 1397.26,
+   "duration": 7.0,
+   "text": "There can be no assurances that we will achieve any or all of these objectives and our actual revenue results will vary based on a multitude of factors."
+  },
+  {
+   "start": 1405.26,
+   "duration": 7.0,
+   "text": "Nevertheless, the AST team is proud to be commencing our revenue ramp and I look forward to updating you in subsequent quarters on our progress."
+  },
+  {
+   "start": 1413.26,
+   "duration": 14.0,
+   "text": "Finally, on the final chart on the slide, we ended the first quarter with $874.5 million in cash, up from $567.5 million at the end of the fourth quarter of 2024."
+  },
+  {
+   "start": 1428.26,
+   "duration": 11.0,
+   "text": "This significant increase in cash was driven primarily by approximately $403 million received from the convertible notes offering in late January that I discussed last call,"
+  },
+  {
+   "start": 1440.26,
+   "duration": 9.0,
+   "text": "and approximately $55 million raised from the remaining amount available under the September 2024 at-the-market or ATM facility."
+  },
+  {
+   "start": 1450.26,
+   "duration": 10.0,
+   "text": "Our effective use of the ATM facility over the past 9 months allowed us to increase critical liquidity and supplement other strategic financing initiatives."
+  },
+  {
+   "start": 1461.26,
+   "duration": 12.0,
+   "text": "Now that that facility is fully utilized, today we are establishing an incremental 2025 at-the-market or ATM facility for up to $500 million over the next 3 years,"
+  },
+  {
+   "start": 1473.26,
+   "duration": 8.0,
+   "text": "available to the company to accelerate our bold operational plans to bring our space mobile service to market as soon as possible."
+  },
+  {
+   "start": 1482.26,
+   "duration": 8.0,
+   "text": "We will continue to utilize this funding source in a disciplined fashion, balancing our capital needs to align with the interests of our shareholders."
+  },
+  {
+   "start": 1491.26,
+   "duration": 12.0,
+   "text": "We are also evaluating a path to provide for an equipment loan facility of between $50 to $100 million in the form of non-dilutive funding to support our manufacturing expansion."
+  },
+  {
+   "start": 1504.26,
+   "duration": 5.0,
+   "text": "We will provide additional information on that facility as we progress our conversations."
+  },
+  {
+   "start": 1510.26,
+   "duration": 8.0,
+   "text": "And finally, we continue to make good progress on non-dilutive financing from quasi-governmental sources of capital in the United States."
+  },
+  {
+   "start": 1518.26,
+   "duration": 16.0,
+   "text": "We recently completed initial clearances for funding, which commences an approximately 6 to 9 month diligence and documentation phase for over half a billion dollars in potential non-dilutive capital from multiple U.S. and international agencies."
+  },
+  {
+   "start": 1535.26,
+   "duration": 7.0,
+   "text": "We will provide updates as appropriate, and we will be working with the partner banks and our advisors to refine our alternatives."
+  },
+  {
+   "start": 1543.26,
+   "duration": 7.0,
+   "text": "Revenue is ramping on plan, and AST SpaceMobile remains well positioned to fund our near-term operational plans."
+  },
+  {
+   "start": 1551.26,
+   "duration": 11.0,
+   "text": "We will continue to leverage our balance sheet and ATM facility with prudence while focusing on the myriad opportunities available to us in the form of non-dilutive prepayments."
+  },
+  {
+   "start": 1563.26,
+   "duration": 5.0,
+   "text": "As a stakeholder in AST SpaceMobile, your takeaway for the first quarter of 2025 is simple."
+  },
+  {
+   "start": 1568.26,
+   "duration": 9.0,
+   "text": "The company is on target and continuing to execute against its accelerated operational plans for 2025 and 2026."
+  },
+  {
+   "start": 1578.26,
+   "duration": 9.0,
+   "text": "We have a lot to accomplish this calendar year, and the first quarter was a solid start to what we expect to be the most exciting year in AST's short but impressive history."
+  },
+  {
+   "start": 1588.26,
+   "duration": 2.0,
+   "text": "Thank you all for your continued support."
+  },
+  {
+   "start": 1591.26,
+   "duration": 5.0,
+   "text": "And with that, this completes the presentation component of our business update call, and I'll pass it back to Scott."
+  },
+  {
+   "start": 1598.26,
+   "duration": 1.0,
+   "text": "Thank you, Andy."
+  },
+  {
+   "start": 1599.26,
+   "duration": 5.0,
+   "text": "Before we go to the queue of analyst questions, we'd like to address a few of the questions submitted by our investors."
+  },
+  {
+   "start": 1604.26,
+   "duration": 3.0,
+   "text": "Operator, could you please start us off with the first question?"
+  },
+  {
+   "start": 1609.26,
+   "duration": 5.0,
+   "text": "Scott from Indiana asks, any further details to share on the Legado transaction?"
+  },
+  {
+   "start": 1616.26,
+   "duration": 1.0,
+   "text": "Yeah, this is Andy."
+  },
+  {
+   "start": 1617.26,
+   "duration": 4.0,
+   "text": "I'll be happy to take that question and appreciate the question, Scott."
+  },
+  {
+   "start": 1622.26,
+   "duration": 2.0,
+   "text": "Yeah, there are some updates that we'd be happy to share."
+  },
+  {
+   "start": 1624.26,
+   "duration": 12.0,
+   "text": "I mean, as a reminder, the transaction that Scott asked about is for AST to acquire usage rights for 45 megahertz of mid-band spectrum in the United States."
+  },
+  {
+   "start": 1637.26,
+   "duration": 10.0,
+   "text": "So, we view this as huge fuel to our business here in the U.S. as we look to actually access spectrum ourselves that can augment our service."
+  },
+  {
+   "start": 1648.26,
+   "duration": 15.0,
+   "text": "We announced the definitive agreements signed toward the end of the quarter in late March, and we're happy to say that we believe the approval process is on schedule and that we'll have more to say about this in the coming weeks."
+  },
+  {
+   "start": 1664.26,
+   "duration": 13.0,
+   "text": "Importantly, we are looking at a structure in which we are financing our usage rights with collateral that is restricted to the actual spectrum we're acquiring."
+  },
+  {
+   "start": 1677.26,
+   "duration": 13.0,
+   "text": "So, there will be a modest impact in G&A in subsequent quarters, but we are putting in place a separate financing package related to this strategic L-band acquisition."
+  },
+  {
+   "start": 1690.26,
+   "duration": 2.0,
+   "text": "So, thanks for the question."
+  },
+  {
+   "start": 1694.26,
+   "duration": 6.0,
+   "text": "Rick from the Netherlands asks, looks like the defense use case is growing. What is the outlook there?"
+  },
+  {
+   "start": 1703.26,
+   "duration": 1.0,
+   "text": "Hey, Rick. How are you doing?"
+  },
+  {
+   "start": 1705.26,
+   "duration": 6.0,
+   "text": "You know, we've been talking about the government use case with increasing emphasis over the last four quarters or so."
+  },
+  {
+   "start": 1711.26,
+   "duration": 8.0,
+   "text": "And in general, as everybody can see, government demand for space-based solutions like ours and others has been surging."
+  },
+  {
+   "start": 1719.26,
+   "duration": 19.0,
+   "text": "This is driven by an increased focus on defending our nation in space and is something that we're well-positioned around because of our extremely innovative new tech and the largest phased arrays that we can put into orbit today commercially."
+  },
+  {
+   "start": 1738.26,
+   "duration": 5.0,
+   "text": "So, we've already started deriving revenue from some of our government contract awards."
+  },
+  {
+   "start": 1743.26,
+   "duration": 5.0,
+   "text": "There's now six of them to date that serve as initial validations for this technology."
+  },
+  {
+   "start": 1749.26,
+   "duration": 5.0,
+   "text": "These contract awards provide clear paths for applications in a couple of use cases."
+  },
+  {
+   "start": 1755.26,
+   "duration": 8.0,
+   "text": "You know, in late 2024, we were selected by the Space Development Agency for a $43 million contract, and that's a non-communications use case."
+  },
+  {
+   "start": 1764.26,
+   "duration": 12.0,
+   "text": "But importantly, today we're announcing a DIU contract, and that is – you can read that as communications use cases across many government agencies, across many use cases."
+  },
+  {
+   "start": 1776.26,
+   "duration": 14.0,
+   "text": "So, I think we've seen really great progress on several different use cases that our unique technology can offer, and we're really excited about continuing to grow that even as early as the second half of the year, as Andy talked about."
+  },
+  {
+   "start": 1794.26,
+   "duration": 7.0,
+   "text": "Matt from Massachusetts asks, do you plan to submit any proposals for the announced $25 billion Golden Dome project?"
+  },
+  {
+   "start": 1803.26,
+   "duration": 1.0,
+   "text": "Thank you, Matt, for the question."
+  },
+  {
+   "start": 1805.26,
+   "duration": 12.0,
+   "text": "We really think that we are very well positioned with our technology to be an important contributor to the actual goals outlined in the Golden Dome."
+  },
+  {
+   "start": 1818.26,
+   "duration": 14.0,
+   "text": "We think the size and power of our satellites are unique and completely differentiated of what can be done by industry or by our adversaries."
+  },
+  {
+   "start": 1833.26,
+   "duration": 13.0,
+   "text": "And we think that our technology will enable applications for national security that are going to be important for this particular program."
+  },
+  {
+   "start": 1847.26,
+   "duration": 4.0,
+   "text": "Coach, you may want to talk a little bit about the size of the program and where it's approved."
+  },
+  {
+   "start": 1853.26,
+   "duration": 14.0,
+   "text": "Yeah, for those not as familiar with this, the $25 billion is a reference to what left the House Armed Services Committee recently, and we'll go for a vote with the whole House as part of the budget reconciliation process."
+  },
+  {
+   "start": 1867.26,
+   "duration": 4.0,
+   "text": "Importantly, this is not part of the new budget for fiscal year 2026."
+  },
+  {
+   "start": 1871.26,
+   "duration": 7.0,
+   "text": "This is part of the budget reconciliation package that is only subject to a 50 vote in the Senate."
+  },
+  {
+   "start": 1878.26,
+   "duration": 13.0,
+   "text": "So, this is a way that the House Armed Services Committee is looking to pre-fund Golden Dome and support this really significant national security goal."
+  },
+  {
+   "start": 1892.26,
+   "duration": 7.0,
+   "text": "Scott from Indiana asks, are shareholders expected to be invited to future launches this fall?"
+  },
+  {
+   "start": 1901.26,
+   "duration": 1.0,
+   "text": "Yes, absolutely."
+  },
+  {
+   "start": 1902.26,
+   "duration": 12.0,
+   "text": "We loved hosting our shareholders at the September launch event at the Cape, and we were really excited to host over 1,000 people in the middle of the night in the rain."
+  },
+  {
+   "start": 1914.26,
+   "duration": 3.0,
+   "text": "Many of you enjoyed that, and we certainly did."
+  },
+  {
+   "start": 1917.26,
+   "duration": 7.0,
+   "text": "For the upcoming launch in July, for reasons beyond our control, we won't be able to invite folks to our launch in India."
+  },
+  {
+   "start": 1924.26,
+   "duration": 9.0,
+   "text": "But as Abel laid out, our launch schedule with an orbital launch every one to two months on average going forward."
+  },
+  {
+   "start": 1933.26,
+   "duration": 11.0,
+   "text": "We expect a lot of exciting events to come at the Cape, and we'll be sure to keep everybody updated as these come together and hope to see many of you there."
+  },
+  {
+   "start": 1945.26,
+   "duration": 22.0,
+   "text": "Aurelio from Portugal asks, on Monday, April 28th, there was a power outage that led to most of Spain and Portugal being at a standstill, grounding planes, halting public transport, and forcing hospitals to suspend routine operations and merely cutting all types of communications, landlines, mobile phones, or internet access."
+  },
+  {
+   "start": 1968.26,
+   "duration": 5.0,
+   "text": "In my case, it was 10 hours without access to any type of communications except radio."
+  },
+  {
+   "start": 1973.26,
+   "duration": 6.0,
+   "text": "I don't know if you are aware of it, but I would be happy to know ASV's short-term plans for Europe."
+  },
+  {
+   "start": 1982.26,
+   "duration": 1.0,
+   "text": "Thank you, Aurelio."
+  },
+  {
+   "start": 1983.26,
+   "duration": 4.0,
+   "text": "And we saw this event on the news, of course, and watched it with interest."
+  },
+  {
+   "start": 1988.26,
+   "duration": 11.0,
+   "text": "Emergencies, whether caused by infrastructure failures or natural disasters, these cause immediate and lingering need, which is only compounded when communication is inaccessible."
+  },
+  {
+   "start": 1999.26,
+   "duration": 5.0,
+   "text": "So our service stands to provide cellular broadband connectivity directly to the phone in your pocket."
+  },
+  {
+   "start": 2004.26,
+   "duration": 9.0,
+   "text": "And this means consumers can feel safer in emergency situations knowing they'll still have this connectivity despite what's happening on the ground."
+  },
+  {
+   "start": 2013.26,
+   "duration": 8.0,
+   "text": "And as this applies to Europe specifically, our joint venture with Vodafone will exclusively distribute our service across Europe."
+  },
+  {
+   "start": 2021.26,
+   "duration": 19.0,
+   "text": "This means that we'll be sharing ground-based infrastructure to manage geographic boundaries and drive turnkey solutions to increase take-up, both for connectivity for citizens across the continent, as well as in very important emergency periods of need like the one you described."
+  },
+  {
+   "start": 2041.26,
+   "duration": 10.0,
+   "text": "And, of course, outside of Europe, we recently received special temporary authority from the FCC to do FirstNet testing activation on public safety spectrum."
+  },
+  {
+   "start": 2051.26,
+   "duration": 4.0,
+   "text": "That's really important to us as a priority here in the United States."
+  },
+  {
+   "start": 2055.26,
+   "duration": 8.0,
+   "text": "And in Japan, of course, our longtime partner Rakuten Mobile successfully did a video call in front of a live audience."
+  },
+  {
+   "start": 2063.26,
+   "duration": 13.0,
+   "text": "So these are places where this capability, both emergency backup, disaster recovery, and consumer emergency support that we can really support quite nicely."
+  },
+  {
+   "start": 2076.26,
+   "duration": 5.0,
+   "text": "And with that, I'd like to thank our shareholders for submitting those questions."
+  },
+  {
+   "start": 2081.26,
+   "duration": 3.0,
+   "text": "Operator, let's open the call to analyst questions now."
+  },
+  {
+   "start": 2084.26,
+   "duration": 3.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 2087.26,
+   "duration": 3.0,
+   "text": "We will now be conducting a question and answer session."
+  },
+  {
+   "start": 2090.26,
+   "duration": 4.0,
+   "text": "If you would like to ask a question, please press star 1 on your telephone keypad."
+  },
+  {
+   "start": 2094.26,
+   "duration": 3.0,
+   "text": "A confirmation tone will indicate your line is in the question queue."
+  },
+  {
+   "start": 2097.26,
+   "duration": 3.0,
+   "text": "You may press star 2 to remove yourself from the queue."
+  },
+  {
+   "start": 2100.26,
+   "duration": 6.0,
+   "text": "For participants using speaker equipment, it may be necessary to pick up your handset before pressing the star keys."
+  },
+  {
+   "start": 2106.26,
+   "duration": 13.0,
+   "text": "One moment, please, while we pull for questions."
+  },
+  {
+   "start": 2119.26,
+   "duration": 5.0,
+   "text": "Our first question comes from the line of Colin Canfield with Canterfield-Gerald."
+  },
+  {
+   "start": 2124.26,
+   "duration": 3.0,
+   "text": "Please proceed with your question."
+  },
+  {
+   "start": 2127.26,
+   "duration": 1.0,
+   "text": "Okay, thank you."
+  },
+  {
+   "start": 2128.26,
+   "duration": 11.0,
+   "text": "Maybe if you could discuss the nature of the higher launch costs and talk about how is that related to more ferry configuration for satellite or are there other pricing factors to consider?"
+  },
+  {
+   "start": 2139.26,
+   "duration": 9.0,
+   "text": "And then lastly, if you could maybe talk about how AFT thinks about passing through those costs to other launch suppliers in the form of liquidated damages."
+  },
+  {
+   "start": 2148.26,
+   "duration": 3.0,
+   "text": "Yes."
+  },
+  {
+   "start": 2151.26,
+   "duration": 4.0,
+   "text": "Hey, Colin, I'll kick off and Andy can add anything additional."
+  },
+  {
+   "start": 2155.26,
+   "duration": 7.0,
+   "text": "Basically, you know, the demand signals we're receiving are to get the service to market as fast as possible."
+  },
+  {
+   "start": 2162.26,
+   "duration": 6.0,
+   "text": "So the way we've organized the whole program over the last year, year and a half is against that goal."
+  },
+  {
+   "start": 2168.26,
+   "duration": 7.0,
+   "text": "So what you're seeing is essentially a little bit of pull forward on launch and a time when launch was harder to get."
+  },
+  {
+   "start": 2175.26,
+   "duration": 6.0,
+   "text": "And so we've spent a little bit more than anticipated just to keep the timeline moving fast, as Andy said."
+  },
+  {
+   "start": 2181.26,
+   "duration": 4.0,
+   "text": "And on the tariff side, you know, there's a little bit in there."
+  },
+  {
+   "start": 2185.26,
+   "duration": 4.0,
+   "text": "We, you know, more than half of our CapEx is launched at this point."
+  },
+  {
+   "start": 2189.26,
+   "duration": 6.0,
+   "text": "But the portion that's materials, you know, there's some particularly raw materials that we source from abroad."
+  },
+  {
+   "start": 2195.26,
+   "duration": 10.0,
+   "text": "So I think when you look at the totality of the move there in unit price, it's, you know, those two elements are what's driving it."
+  },
+  {
+   "start": 2205.26,
+   "duration": 2.0,
+   "text": "Scott, this is Andy."
+  },
+  {
+   "start": 2207.26,
+   "duration": 2.0,
+   "text": "I completely agree."
+  },
+  {
+   "start": 2209.26,
+   "duration": 5.0,
+   "text": "I would just add, and I think I mentioned this, that this is a dynamic situation."
+  },
+  {
+   "start": 2214.26,
+   "duration": 5.0,
+   "text": "I mean, we're looking at a tariff impact that many companies are looking at right now."
+  },
+  {
+   "start": 2219.26,
+   "duration": 7.0,
+   "text": "We all know that's somewhat volatile and ebbs and flows with geopolitical news."
+  },
+  {
+   "start": 2226.26,
+   "duration": 3.0,
+   "text": "So we'll continue to work to optimize."
+  },
+  {
+   "start": 2229.26,
+   "duration": 7.0,
+   "text": "We continue to look at our own ability to optimize things like payload to look at future launch optionality."
+  },
+  {
+   "start": 2236.26,
+   "duration": 5.0,
+   "text": "But as Scott said, the name of the game is getting our satellites built and launched quickly."
+  },
+  {
+   "start": 2242.26,
+   "duration": 11.0,
+   "text": "And in exchange for doing that in an environment in which tariffs are a reality, we have a slight increase from call it the 20 midpoint to the 22 midpoint."
+  },
+  {
+   "start": 2253.26,
+   "duration": 2.0,
+   "text": "And we'll continue to press on that."
+  },
+  {
+   "start": 2255.26,
+   "duration": 13.0,
+   "text": "But the good news is as we started the notes, we're about to kick off a launch cadence that starts in July with one to two every one to two months as we head out of 25 into 26."
+  },
+  {
+   "start": 2268.26,
+   "duration": 2.0,
+   "text": "So that's our priority right now."
+  },
+  {
+   "start": 2270.26,
+   "duration": 11.0,
+   "text": "And as our as I noted, we reiterate our belief that even an increase like that is is mitigated considerably by the opportunity of bringing our service to market as quickly as possible."
+  },
+  {
+   "start": 2283.26,
+   "duration": 9.0,
+   "text": "OK, I appreciate the color and then maybe talking a little bit about spectrum portfolios and spectrum sharing two subject dynamics to consider."
+  },
+  {
+   "start": 2292.26,
+   "duration": 8.0,
+   "text": "One is, you know, maybe talk about how you think about Echo Stars spectrum portfolio and maybe where you could unlock the most amount of value across RF bands."
+  },
+  {
+   "start": 2301.26,
+   "duration": 14.0,
+   "text": "And then also maybe some commentary on the FCC spectrum sharing commentary and maybe just communicating kind of how customers are talking about any potential interference in pricing recovery or damages recovery from from other players."
+  },
+  {
+   "start": 2316.26,
+   "duration": 1.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 2318.26,
+   "duration": 3.0,
+   "text": "Hey, Colin, that's a great question."
+  },
+  {
+   "start": 2322.26,
+   "duration": 15.0,
+   "text": "Well, for those that are not familiar with this business spectrum is like fuel for our business and we are on a strategy that actually maximize access to existing phones in a availability of."
+  },
+  {
+   "start": 2338.26,
+   "duration": 15.0,
+   "text": "Of spectrum on the phones, and also we have basically split the program in two phases, one that we call low band, which we started with AT&T and Verizon, Vodafone, Rakuten and others."
+  },
+  {
+   "start": 2354.26,
+   "duration": 10.0,
+   "text": "We were basically sharing the spectrum of the operator and reusing that spectrum that is it was originally located exclusively for the rest of what sharing for a space application."
+  },
+  {
+   "start": 2364.26,
+   "duration": 7.0,
+   "text": "We believe that that's the faster go to market and we believe also that is the best service possible that we can offer to the customers."
+  },
+  {
+   "start": 2372.26,
+   "duration": 11.0,
+   "text": "Even the premium nature of that spectrum in terms of penetration, ability to go through walls, the frame of an airplane, the fuselage of a car."
+  },
+  {
+   "start": 2384.26,
+   "duration": 3.0,
+   "text": "We have been demonstrated with our current operator operating satellites."
+  },
+  {
+   "start": 2388.26,
+   "duration": 19.0,
+   "text": "But as you probably aware, we also have signed a definitive agreement to complement our low band spectrum coming from our partner operators with our own spectrum in the mid band in the neighborhood of forty five megahertz."
+  },
+  {
+   "start": 2408.26,
+   "duration": 13.0,
+   "text": "Which together with the size of our satellites will enable one hundred and twenty megabits per second per individual cell and supporting thousands of cells per satellite."
+  },
+  {
+   "start": 2422.26,
+   "duration": 5.0,
+   "text": "So our spectrum strategy is the combination of the low band and the mid band."
+  },
+  {
+   "start": 2428.26,
+   "duration": 12.0,
+   "text": "Low band partner with the operators to get access to the premium band that is available in every phone that works today without requiring any modification to the phone or any new change to the phone."
+  },
+  {
+   "start": 2441.26,
+   "duration": 5.0,
+   "text": "And keep fueling the network with a spectrum."
+  },
+  {
+   "start": 2447.26,
+   "duration": 11.0,
+   "text": "In this case, when we conclude the current transaction to on the forty five megahertz, feeling that with with probably one of the largest block of a spectrum."
+  },
+  {
+   "start": 2459.26,
+   "duration": 4.0,
+   "text": "Certainly that exceeds in below the six gigahertz in the United States."
+  },
+  {
+   "start": 2464.26,
+   "duration": 1.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 2467.26,
+   "duration": 1.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 2469.26,
+   "duration": 5.0,
+   "text": "Our next question comes from the line of Mike Crawford with B value securities."
+  },
+  {
+   "start": 2475.26,
+   "duration": 1.0,
+   "text": "Please proceed with your question."
+  },
+  {
+   "start": 2478.26,
+   "duration": 1.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 2479.26,
+   "duration": 9.0,
+   "text": "Just continuing on that theme where you have this bifurcated strategy of sharing low band spectrum with your partners."
+  },
+  {
+   "start": 2488.26,
+   "duration": 3.0,
+   "text": "But now getting the cell band spectra from."
+  },
+  {
+   "start": 2492.26,
+   "duration": 17.0,
+   "text": "Does that change the way you're thinking about future or current agreements where they might become more bespoke versus kind of a very standard template that you initially have been working towards."
+  },
+  {
+   "start": 2509.26,
+   "duration": 7.0,
+   "text": "Well, not really. I mean, our focus is the user experience for the consumer that."
+  },
+  {
+   "start": 2516.26,
+   "duration": 4.0,
+   "text": "By the service from the."
+  },
+  {
+   "start": 2520.26,
+   "duration": 4.0,
+   "text": "Um, we think a."
+  },
+  {
+   "start": 2524.26,
+   "duration": 4.0,
+   "text": "Entering to the market on the spectrum."
+  },
+  {
+   "start": 2528.26,
+   "duration": 4.0,
+   "text": "Um, give us a great access to."
+  },
+  {
+   "start": 2533.26,
+   "duration": 7.0,
+   "text": "But, uh, but, uh, this is simply a way to enhance and permit more."
+  },
+  {
+   "start": 2540.26,
+   "duration": 3.0,
+   "text": "Simultaneous user with higher data rates."
+  },
+  {
+   "start": 2543.26,
+   "duration": 5.0,
+   "text": "A, when we combine both spectrums as part of one network, which is our network."
+  },
+  {
+   "start": 2548.26,
+   "duration": 6.0,
+   "text": "So, we, we don't we, we see it as a technical capability to combine both spectrums."
+  },
+  {
+   "start": 2554.26,
+   "duration": 4.0,
+   "text": "A, when we combine both spectrums as part of 1 network, which is our network."
+  },
+  {
+   "start": 2558.26,
+   "duration": 4.0,
+   "text": "So, we, we don't, we, we see it as a technical capability to basically."
+  },
+  {
+   "start": 2562.26,
+   "duration": 4.0,
+   "text": "Give the user the vessels."
+  },
+  {
+   "start": 2566.26,
+   "duration": 5.0,
+   "text": "Both spectrum 1 penetration and availability on phones and other 1 density."
+  },
+  {
+   "start": 2571.26,
+   "duration": 6.0,
+   "text": "Uh, with a lot with a large block of capacity in this case, 45 megahertz."
+  },
+  {
+   "start": 2577.26,
+   "duration": 5.0,
+   "text": "Okay, thank you. And then just 1 final question from me."
+  },
+  {
+   "start": 2582.26,
+   "duration": 3.0,
+   "text": "The custom basic, um, will we."
+  },
+  {
+   "start": 2585.26,
+   "duration": 8.0,
+   "text": "What what batch of satellites out of the, before you're launching after this, um, Indian wash."
+  },
+  {
+   "start": 2593.26,
+   "duration": 4.0,
+   "text": "What do you expect to be the 1st, 1 with the customers that included."
+  },
+  {
+   "start": 2597.26,
+   "duration": 6.0,
+   "text": "It will be in approximately 2 launches after the, the next launch."
+  },
+  {
+   "start": 2603.26,
+   "duration": 4.0,
+   "text": "Um, it will be very soon this in the final."
+  },
+  {
+   "start": 2607.26,
+   "duration": 4.0,
+   "text": "Final integration to the actual satellite built out."
+  },
+  {
+   "start": 2611.26,
+   "duration": 4.0,
+   "text": "And, um, that's, uh, that that is plan."
+  },
+  {
+   "start": 2615.26,
+   "duration": 5.0,
+   "text": "Not in this next imminent launch, but."
+  },
+  {
+   "start": 2620.26,
+   "duration": 4.0,
+   "text": "1 or 2 launches after that and as we said."
+  },
+  {
+   "start": 2624.26,
+   "duration": 5.0,
+   "text": "Yeah, we're trying to, we're trying to get into a cadence, so that will be launching."
+  },
+  {
+   "start": 2629.26,
+   "duration": 6.0,
+   "text": "Very constantly, um, uh, during the next 6 to 9 months."
+  },
+  {
+   "start": 2636.26,
+   "duration": 5.0,
+   "text": "All right. Thank you."
+  },
+  {
+   "start": 2641.26,
+   "duration": 4.0,
+   "text": "Thank you. Our next question."
+  },
+  {
+   "start": 2645.26,
+   "duration": 4.0,
+   "text": "Come from the line of Chris school with."
+  },
+  {
+   "start": 2649.26,
+   "duration": 4.0,
+   "text": "Please proceed with your question. Great. Thank you."
+  },
+  {
+   "start": 2653.26,
+   "duration": 10.0,
+   "text": "Last quarter, you indicated you were preparing to run beta tests with your carrier partners. Can you update us on the status of those tests and any early learnings you're willing to share at this stage."
+  },
+  {
+   "start": 2663.26,
+   "duration": 12.0,
+   "text": "And you talked about being able to manufacture 6 satellites per month by 4 Q, which is later than the timeline you mentioned last quarter. Can you just walk us through the cause and what still needs to be done to achieve that milestone? Thank you."
+  },
+  {
+   "start": 2675.26,
+   "duration": 7.0,
+   "text": "Yeah, we, we have, we have already started activation in the US, Europe and Japan."
+  },
+  {
+   "start": 2682.26,
+   "duration": 4.0,
+   "text": "I mean, as a matter of fact, a."
+  },
+  {
+   "start": 2686.26,
+   "duration": 15.0,
+   "text": "AT&T and Bryce on the all announced the initial usage of video capabilities, which is basically the most difficult application to run when you're running when you're running a broadband capability."
+  },
+  {
+   "start": 2701.26,
+   "duration": 3.0,
+   "text": "So, that means that we, we support statement, we support voice, we support text."
+  },
+  {
+   "start": 2704.26,
+   "duration": 3.0,
+   "text": "We support email support FaceTime."
+  },
+  {
+   "start": 2707.26,
+   "duration": 4.0,
+   "text": "We support any application that you can run in your, you can run a video call."
+  },
+  {
+   "start": 2711.26,
+   "duration": 12.0,
+   "text": "Which is a life streaming capability and you, you can support basically any native application that that is in your phone. So we are, we are at that phase."
+  },
+  {
+   "start": 2723.26,
+   "duration": 8.0,
+   "text": "We will be also starting lighting up all the 50 seats on the sales in United States."
+  },
+  {
+   "start": 2731.26,
+   "duration": 7.0,
+   "text": "Without in that process, starting in June, July, we complete that into the beta service."
+  },
+  {
+   "start": 2738.26,
+   "duration": 19.0,
+   "text": "And we will start offering a service that that will, it will reset on our beta plan. It will be an offer that resemble as much as possible. The final service when we have full constellation, but intermittent, we built on more satellites."
+  },
+  {
+   "start": 2757.26,
+   "duration": 4.0,
+   "text": "So, we are on target for that this year. We're on target to."
+  },
+  {
+   "start": 2761.26,
+   "duration": 12.0,
+   "text": "A, to start a beta services this year to offer broadband that include boy, text, data, email, Internet effects, time and video calls."
+  },
+  {
+   "start": 2773.26,
+   "duration": 12.0,
+   "text": "So that that is still that is still on target. The, the, the launch for the next generation, which is the largest generation is 3 and a half time bigger than the block."
+  },
+  {
+   "start": 2785.26,
+   "duration": 6.0,
+   "text": "1 is scheduled for July and we have maintained a, our plan."
+  },
+  {
+   "start": 2791.26,
+   "duration": 6.0,
+   "text": "A, to maintain a capacity or 6 per months."
+  },
+  {
+   "start": 2797.26,
+   "duration": 6.0,
+   "text": "A, a race, which is start in June, July again also this year."
+  },
+  {
+   "start": 2803.26,
+   "duration": 8.0,
+   "text": "A, when we're referring to the 6 satellite per month is the fully integrated satellite the more closer to toward the end of the year."
+  },
+  {
+   "start": 2812.26,
+   "duration": 11.0,
+   "text": "Thank you and if I can just fit in 1 more appreciate, there's a number of moving pieces, but as you look to 2026 and the ability to fund the launch of the 60 satellites, any help sizing the amount of capital."
+  },
+  {
+   "start": 2823.26,
+   "duration": 7.0,
+   "text": "You would need to raise and how you evaluate the different sources, whether it be the ATM or the quasi government progress you mentioned."
+  },
+  {
+   "start": 2831.26,
+   "duration": 6.0,
+   "text": "Yeah, we'll let Scott and Andy to answer that in more detail, but we, we are focusing in non diluted."
+  },
+  {
+   "start": 2837.26,
+   "duration": 7.0,
+   "text": "A capital, I mean, for the 1st time, we're giving initial indication of revenue."
+  },
+  {
+   "start": 2844.26,
+   "duration": 4.0,
+   "text": "A, for the 2nd, half of this year, between 50 and 75Million."
+  },
+  {
+   "start": 2848.26,
+   "duration": 4.0,
+   "text": "Uh, we have a advanced significantly."
+  },
+  {
+   "start": 2853.26,
+   "duration": 14.0,
+   "text": "Our non diluted financing from sources like IFC and the bank and more importantly, contracts, either government contracts, contracts, infrastructure payments from."
+  },
+  {
+   "start": 2867.26,
+   "duration": 9.0,
+   "text": "From from operators, and that's our focus is basically getting financed by non diluted sources."
+  },
+  {
+   "start": 2877.26,
+   "duration": 6.0,
+   "text": "Right about this Andy here are Chris as well just to kind of piggyback on."
+  },
+  {
+   "start": 2883.26,
+   "duration": 7.0,
+   "text": "On that, I mean, gives us great flexibility and we've proven to be very disciplined how we use it."
+  },
+  {
+   "start": 2890.26,
+   "duration": 7.0,
+   "text": "And it's a, it's an instrument that we like to have as we look at all optionality. It's not the priority for sure."
+  },
+  {
+   "start": 2898.26,
+   "duration": 4.0,
+   "text": "Last last quarter, we did mention that our."
+  },
+  {
+   "start": 2902.26,
+   "duration": 12.0,
+   "text": "Convertible raise put us in a position to fund through the 25 satellites, which is our threshold for non continuous service and major major markets and beyond."
+  },
+  {
+   "start": 2914.26,
+   "duration": 5.0,
+   "text": "And as you look at a constellation for over 60."
+  },
+  {
+   "start": 2919.26,
+   "duration": 13.0,
+   "text": "For the US and similar geographies and over 90, you can do the math and sort of look at what the average costs with materials and launch costs are that we give and you get a sense for what we need."
+  },
+  {
+   "start": 2932.26,
+   "duration": 16.0,
+   "text": "The reality is we, we feel very fortunate that we have a lot of opportunities, both on the equity side as well as debt programs, like the XM bank financing, different manufacturing equipment, which were quite mature in our exploration to do."
+  },
+  {
+   "start": 2948.26,
+   "duration": 7.0,
+   "text": "So, you put all that together and and also layer on top of it, the priority to move quickly."
+  },
+  {
+   "start": 2955.26,
+   "duration": 8.0,
+   "text": "Last quarter, we did say 6 satellites per month. We had a reference to during the 2nd, half of 2025."
+  },
+  {
+   "start": 2963.26,
+   "duration": 6.0,
+   "text": "Our message this quarter is consistent with that. We just are more precise in Q4."
+  },
+  {
+   "start": 2970.26,
+   "duration": 9.0,
+   "text": "So, when you're trying to move as quickly as we are, and you're manufacturing at the pace, which has never been done before ever, this is now it's never been done."
+  },
+  {
+   "start": 2979.26,
+   "duration": 18.0,
+   "text": "You, you, you look at your financing needs as a package of opportunity, and you sort of way when you when you access the capital markets versus other alternatives, while always prioritizing prioritizing the prepayments from our partners, which is proven to be a great structure."
+  },
+  {
+   "start": 2997.26,
+   "duration": 4.0,
+   "text": "So, that kind of gives you a flavor. We're in great position with the balance sheet."
+  },
+  {
+   "start": 3001.26,
+   "duration": 6.0,
+   "text": "But if we want to move quickly, and if we want to expedite manufacturing, like we talked about today."
+  },
+  {
+   "start": 3007.26,
+   "duration": 8.0,
+   "text": "We want to make sure that that balance sheet stays incredibly strong in what we all know is a very volatile macro climate."
+  },
+  {
+   "start": 3015.26,
+   "duration": 6.0,
+   "text": "For the markets right now, so that's that's how we'd look at it and hopefully that that's responsive to your question."
+  },
+  {
+   "start": 3022.26,
+   "duration": 2.0,
+   "text": "Yes, thank you very much."
+  },
+  {
+   "start": 3027.26,
+   "duration": 1.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 3028.26,
+   "duration": 4.0,
+   "text": "Our next question comes from the line of Caleb Henry with space."
+  },
+  {
+   "start": 3032.26,
+   "duration": 3.0,
+   "text": "Please proceed with your question."
+  },
+  {
+   "start": 3036.26,
+   "duration": 6.0,
+   "text": "I think a couple of questions 1 on the spectrum and kind of how that would be."
+  },
+  {
+   "start": 3042.26,
+   "duration": 10.0,
+   "text": "Implemented or am I right in thinking that that will require some sort of modification to the satellite, like, uh, or to tailored or something. Uh."
+  },
+  {
+   "start": 3052.26,
+   "duration": 6.0,
+   "text": "And if so, how does a plan to kind of go forward with that introducing that new spectrum."
+  },
+  {
+   "start": 3059.26,
+   "duration": 4.0,
+   "text": "Yeah, when we are a paste, which is 6 per month."
+  },
+  {
+   "start": 3063.26,
+   "duration": 5.0,
+   "text": "The 72 satellites per year, and our basic design."
+  },
+  {
+   "start": 3068.26,
+   "duration": 5.0,
+   "text": "Is 96 satellites in low band 96 satellites in in in mid band."
+  },
+  {
+   "start": 3073.26,
+   "duration": 7.0,
+   "text": "Um, uh, we already have in our, and our core technology."
+  },
+  {
+   "start": 3081.26,
+   "duration": 4.0,
+   "text": "The support of these 1 and all the big 1 is back to the 4 of our."
+  },
+  {
+   "start": 3085.26,
+   "duration": 4.0,
+   "text": "A partner operator, so so the."
+  },
+  {
+   "start": 3089.26,
+   "duration": 7.0,
+   "text": "And 3 expect to see me, but I already part of our design."
+  },
+  {
+   "start": 3098.26,
+   "duration": 4.0,
+   "text": "Okay, great. And then a clarification just on the."
+  },
+  {
+   "start": 3102.26,
+   "duration": 6.0,
+   "text": "The Barcelona facility, I read that it was for manufacturing space, but it wasn't quite clear to me."
+  },
+  {
+   "start": 3108.26,
+   "duration": 5.0,
+   "text": "What it would be building is that the secondary factory for manufacturing satellites or that."
+  },
+  {
+   "start": 3113.26,
+   "duration": 5.0,
+   "text": "Gateways basics, right? Some clarity on what that will be used for."
+  },
+  {
+   "start": 3120.26,
+   "duration": 8.0,
+   "text": "Yeah, we're focusing on the factor is manufacturing here in the United States. Um, 95%, we're 95% vertically integrated."
+  },
+  {
+   "start": 3128.26,
+   "duration": 4.0,
+   "text": "All the parts final integration testing."
+  },
+  {
+   "start": 3132.26,
+   "duration": 4.0,
+   "text": "It happened here in Texas. Uh, we are."
+  },
+  {
+   "start": 3137.26,
+   "duration": 3.0,
+   "text": "Approaching half a 1Million square feet of manufacturing facility."
+  },
+  {
+   "start": 3140.26,
+   "duration": 5.0,
+   "text": "When we are the new, the new Barcelona facility and the new Florida facilities."
+  },
+  {
+   "start": 3145.26,
+   "duration": 6.0,
+   "text": "Uh, in Spain, we, we, we, we do build a certain."
+  },
+  {
+   "start": 3151.26,
+   "duration": 5.0,
+   "text": "A high, high, high, high reliability parts that are using the central unit."
+  },
+  {
+   "start": 3156.26,
+   "duration": 6.0,
+   "text": "Um, but all of them get get integrated here in, uh, in, uh, finally."
+  },
+  {
+   "start": 3162.26,
+   "duration": 8.0,
+   "text": "In in Texas, uh, uh, where we integrate on the, the, the, the, the complete spacecraft."
+  },
+  {
+   "start": 3172.26,
+   "duration": 7.0,
+   "text": "Okay, and then my last question was just on gateways mentioned, uh, looking at those rolling out and I think it was 10Million dollars."
+  },
+  {
+   "start": 3179.26,
+   "duration": 7.0,
+   "text": "Executive year, do you have a sense of how many gateways will have up by the end of the year and kind of how that."
+  },
+  {
+   "start": 3186.26,
+   "duration": 9.0,
+   "text": "Lots alongside the ramp up of the constellation. I don't know if there's a need of X number of gateways for for satellite or something to that effect."
+  },
+  {
+   "start": 3195.26,
+   "duration": 11.0,
+   "text": "Hey, Caleb, just a few reminders for the audience, you know, because our satellites are large, uh, the largest ever and lower orbit as we, as we say, um."
+  },
+  {
+   "start": 3207.26,
+   "duration": 5.0,
+   "text": "They have a large field of view, so what that means practically is fewer gateways than is typical."
+  },
+  {
+   "start": 3212.26,
+   "duration": 3.0,
+   "text": "Uh, in a constellation, and so in the US."
+  },
+  {
+   "start": 3215.26,
+   "duration": 7.0,
+   "text": "We'll have, you know, 4 or more gateways we've applied for in other countries, it'll be 1 or 2."
+  },
+  {
+   "start": 3222.26,
+   "duration": 5.0,
+   "text": "Um, so it's a, it's a much smaller lift on the ground infrastructure side, and it's 1."
+  },
+  {
+   "start": 3227.26,
+   "duration": 8.0,
+   "text": "That we've designed to be shared with the operators, because when when the operators roll out a new wireless service, they are accustomed to."
+  },
+  {
+   "start": 3235.26,
+   "duration": 10.0,
+   "text": "Uh, deployment of base stations, and so those base stations are integrated into our centralized gateway. So when you look at all of it, you know, and we go country by country."
+  },
+  {
+   "start": 3245.26,
+   "duration": 4.0,
+   "text": "Uh, there's 1 or 2 in a country, bigger countries will have more in Europe."
+  },
+  {
+   "start": 3249.26,
+   "duration": 6.0,
+   "text": "We've got a, a, uh, more of a continental solution that manages the smaller size of the."
+  },
+  {
+   "start": 3255.26,
+   "duration": 4.0,
+   "text": "Of the, um, of the, of the countries individually."
+  },
+  {
+   "start": 3259.26,
+   "duration": 5.0,
+   "text": "And so what all that means is you're going to see, you know, gateways deployed."
+  },
+  {
+   "start": 3264.26,
+   "duration": 6.0,
+   "text": "Low single digit millions per gateway, and you roll that up and we're building it out and taking orders now."
+  },
+  {
+   "start": 3270.26,
+   "duration": 8.0,
+   "text": "And in terms of how many we have at the end of the year, we won't, we won't give a firm target on that, but you've heard us say repeatedly, you know, us, Europe and."
+  },
+  {
+   "start": 3278.26,
+   "duration": 7.0,
+   "text": "And Japan are our priorities, so those are certainly places you'll start seeing more gateways installed faster."
+  },
+  {
+   "start": 3285.26,
+   "duration": 3.0,
+   "text": "Got it."
+  },
+  {
+   "start": 3288.26,
+   "duration": 4.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 3292.26,
+   "duration": 4.0,
+   "text": "Our next question comes from the line of Tim Horan with open hiring company."
+  },
+  {
+   "start": 3296.26,
+   "duration": 4.0,
+   "text": "Please proceed with your question."
+  },
+  {
+   "start": 3300.26,
+   "duration": 6.0,
+   "text": "Thanks guys give us an update when you might well, when we might see a commercial launch in the United States."
+  },
+  {
+   "start": 3306.26,
+   "duration": 5.0,
+   "text": "And have you worked out a wholesale agreement yet with the carriers in the United States, dividing the, uh."
+  },
+  {
+   "start": 3311.26,
+   "duration": 7.0,
+   "text": "The economics and to be clear, when you do that commercial launch, it'll have the, the full suite of services that you mentioned."
+  },
+  {
+   "start": 3319.26,
+   "duration": 5.0,
+   "text": "Yeah, the answer is yes, we did announce a definitive agreement with AT&T."
+  },
+  {
+   "start": 3324.26,
+   "duration": 3.0,
+   "text": "Uh, and, um."
+  },
+  {
+   "start": 3327.26,
+   "duration": 4.0,
+   "text": "And, uh, we're working on the details for the commercial agreement with Verizon."
+  },
+  {
+   "start": 3331.26,
+   "duration": 5.0,
+   "text": "And, um, the idea is to have a beta service sometime."
+  },
+  {
+   "start": 3336.26,
+   "duration": 5.0,
+   "text": "By the end of the year, a commercial service, a fully open for consumers."
+  },
+  {
+   "start": 3341.26,
+   "duration": 5.0,
+   "text": "Uh, some time during early 2026."
+  },
+  {
+   "start": 3347.26,
+   "duration": 4.0,
+   "text": "And he will be on our plan."
+  },
+  {
+   "start": 3351.26,
+   "duration": 3.0,
+   "text": "It is for the service to be."
+  },
+  {
+   "start": 3354.26,
+   "duration": 5.0,
+   "text": "A text, a Internet data."
+  },
+  {
+   "start": 3359.26,
+   "duration": 4.0,
+   "text": "Uh, an access to applications like video conferencing."
+  },
+  {
+   "start": 3363.26,
+   "duration": 4.0,
+   "text": "Great and just out of curiosity."
+  },
+  {
+   "start": 3367.26,
+   "duration": 4.0,
+   "text": "Why why do you think you need the legato spectrum when you're doing spectrum sharing and I."
+  },
+  {
+   "start": 3372.26,
+   "duration": 5.0,
+   "text": "I'm assuming you're doing spectrum sharing in areas primarily where they're not using the spectrum."
+  },
+  {
+   "start": 3377.26,
+   "duration": 5.0,
+   "text": "So, I guess, can you just maybe elaborate how much spectrum you expect to get from your partners?"
+  },
+  {
+   "start": 3382.26,
+   "duration": 3.0,
+   "text": "And, you know, why would you need legato if you're getting enough from them?"
+  },
+  {
+   "start": 3385.26,
+   "duration": 3.0,
+   "text": "Yeah, um."
+  },
+  {
+   "start": 3388.26,
+   "duration": 4.0,
+   "text": "1 thing that is important to recognize that we."
+  },
+  {
+   "start": 3392.26,
+   "duration": 3.0,
+   "text": "We don't only serve."
+  },
+  {
+   "start": 3396.26,
+   "duration": 5.0,
+   "text": "When you're in a campaign location where you're in a remote location, we are the ability to serve."
+  },
+  {
+   "start": 3401.26,
+   "duration": 5.0,
+   "text": "The consumer, whatever the service is no good enough or is not supporting a full G."
+  },
+  {
+   "start": 3406.26,
+   "duration": 3.0,
+   "text": "A full 5G experience for the end user."
+  },
+  {
+   "start": 3409.26,
+   "duration": 3.0,
+   "text": "So, in order to support that, you need."
+  },
+  {
+   "start": 3412.26,
+   "duration": 4.0,
+   "text": "You need a lot of capacity in order to basically fill up."
+  },
+  {
+   "start": 3416.26,
+   "duration": 4.0,
+   "text": "What we call the imperfections of the network and, uh."
+  },
+  {
+   "start": 3421.26,
+   "duration": 3.0,
+   "text": "You need to be able to overlap."
+  },
+  {
+   "start": 3424.26,
+   "duration": 3.0,
+   "text": "And and satellite and satellite."
+  },
+  {
+   "start": 3427.26,
+   "duration": 4.0,
+   "text": "Over the same footprint, and then you need to have a lot of."
+  },
+  {
+   "start": 3431.26,
+   "duration": 4.0,
+   "text": "Traffic that make make that possible."
+  },
+  {
+   "start": 3435.26,
+   "duration": 3.0,
+   "text": "So, uh, the, with with."
+  },
+  {
+   "start": 3438.26,
+   "duration": 4.0,
+   "text": "The low band spectrum, um."
+  },
+  {
+   "start": 3442.26,
+   "duration": 3.0,
+   "text": "We get access to, uh, we call it premium."
+  },
+  {
+   "start": 3445.26,
+   "duration": 9.0,
+   "text": "Spectrum with great penetration, go through trees, go through walls, you go through, through, through, through cars, and it's unavailable in every phone."
+  },
+  {
+   "start": 3454.26,
+   "duration": 2.0,
+   "text": "Um, but."
+  },
+  {
+   "start": 3456.26,
+   "duration": 5.0,
+   "text": "Typically, you know, limitations on how much spectrum you can allocate in low band."
+  },
+  {
+   "start": 3461.26,
+   "duration": 5.0,
+   "text": "Um, so is the 1st, I mean, like."
+  },
+  {
+   "start": 3466.26,
+   "duration": 3.0,
+   "text": "Historically, operators have deployed spectrum."
+  },
+  {
+   "start": 3469.26,
+   "duration": 4.0,
+   "text": "They always start with the lowest spectrum because that's the 1 that provide most coverage."
+  },
+  {
+   "start": 3473.26,
+   "duration": 4.0,
+   "text": "Better penetration, better user user user experience."
+  },
+  {
+   "start": 3477.26,
+   "duration": 4.0,
+   "text": "I think that will get fill up by usage. You keep adding a spectrum."
+  },
+  {
+   "start": 3481.26,
+   "duration": 3.0,
+   "text": "Uh, and that's."
+  },
+  {
+   "start": 3484.26,
+   "duration": 3.0,
+   "text": "You go back in time and when when happens with when."
+  },
+  {
+   "start": 3488.26,
+   "duration": 12.0,
+   "text": "They always start in the low band and then keep going up in frequency to to create more, more, more density and that the intent of the, the, the, the, our."
+  },
+  {
+   "start": 3500.26,
+   "duration": 3.0,
+   "text": "Our plan, 45 megahertz a band."
+  },
+  {
+   "start": 3503.26,
+   "duration": 4.0,
+   "text": "Is to basically being able to continue."
+  },
+  {
+   "start": 3507.26,
+   "duration": 4.0,
+   "text": "Adding subscribers, um."
+  },
+  {
+   "start": 3512.26,
+   "duration": 3.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 3515.26,
+   "duration": 3.0,
+   "text": "Our next question comes in the line of Scott serial with."
+  },
+  {
+   "start": 3518.26,
+   "duration": 3.0,
+   "text": "Roth capital, please proceed with your question."
+  },
+  {
+   "start": 3521.26,
+   "duration": 3.0,
+   "text": "Good afternoon. Thanks for taking my questions."
+  },
+  {
+   "start": 3524.26,
+   "duration": 3.0,
+   "text": "Maybe just to follow up on the."
+  },
+  {
+   "start": 3528.26,
+   "duration": 4.0,
+   "text": "Um, how long does the date before you have a."
+  },
+  {
+   "start": 3532.26,
+   "duration": 5.0,
+   "text": "A large supply of of users within the United States that support the all been spectrum in the U.S."
+  },
+  {
+   "start": 3537.26,
+   "duration": 3.0,
+   "text": "And how long does it take to get to the end of the transaction?"
+  },
+  {
+   "start": 3540.26,
+   "duration": 3.0,
+   "text": "I'm going to be asking the question to Scott Sierl with Roth Capital."
+  },
+  {
+   "start": 3543.26,
+   "duration": 4.0,
+   "text": "Please proceed with your question."
+  },
+  {
+   "start": 3547.26,
+   "duration": 5.0,
+   "text": "Good afternoon. Thanks for taking my questions. Maybe just to follow up on the legato front in terms of L band support within existing cell phones in North America."
+  },
+  {
+   "start": 3552.26,
+   "duration": 5.0,
+   "text": "How is that progressing from from day one, provided you're able to close the transaction?"
+  },
+  {
+   "start": 3557.26,
+   "duration": 5.0,
+   "text": "A large supply of of users within the United States that support the event spectrum."
+  },
+  {
+   "start": 3562.26,
+   "duration": 3.0,
+   "text": "And then I had a follow up. Yes."
+  },
+  {
+   "start": 3565.26,
+   "duration": 5.0,
+   "text": "I mean, the the currently the L one is already in the Android ecosystem."
+  },
+  {
+   "start": 3570.26,
+   "duration": 11.0,
+   "text": "Actually, you have a that ban enable is part of the three GDP standard."
+  },
+  {
+   "start": 3581.26,
+   "duration": 13.0,
+   "text": "We anticipate with the support of AT&T, Verizon, Vodafone and 50 operators around the globe that would benefit of this ban."
+  },
+  {
+   "start": 3594.26,
+   "duration": 14.0,
+   "text": "We we anticipate one or two interactions on the new on the new on the new phones for for the for the for the phone be available with with the full ban in in every phone."
+  },
+  {
+   "start": 3608.26,
+   "duration": 10.0,
+   "text": "So that's the reason why we all we had a hybrid approach where we start with low ban, where we get the the the advantage of is in every phone."
+  },
+  {
+   "start": 3618.26,
+   "duration": 15.0,
+   "text": "It is it have an RF performance that is much better, maximize coverage and then add the the L band in the tail end of our deployment."
+  },
+  {
+   "start": 3633.26,
+   "duration": 16.0,
+   "text": "Great. Thank you. Very helpful. And and if I could just on the U.S. government and budget front defense space has done actually very well in terms of whether it's continuing resolution or the projected discretionary budget, I guess, for fiscal 26."
+  },
+  {
+   "start": 3649.26,
+   "duration": 4.0,
+   "text": "So but there's some give and takes there, too, because FEMA has been a little bit on the ropes."
+  },
+  {
+   "start": 3653.26,
+   "duration": 12.0,
+   "text": "So I'm wondering, as you kind of look at some of the opportunities and programs and discussions we're having, whether it's PEO or otherwise, I'd even throw first net into the mix there, a huge opportunity to be able to support band 14."
+  },
+  {
+   "start": 3665.26,
+   "duration": 10.0,
+   "text": "How do you see the gives and takes between what getting funded, what's not getting funded? And you guys still feel very comfortable about the position with U.S. government opportunities?"
+  },
+  {
+   "start": 3676.26,
+   "duration": 15.0,
+   "text": "Yeah, I mean, what I would say the the U.S. government is using our satellites now, so what is the capability that they get from our technology? It is actually very, very clear for them at this point."
+  },
+  {
+   "start": 3691.26,
+   "duration": 22.0,
+   "text": "That has been resulted in six programs that we have ongoing with them. We see the Golden Dome opportunity as an opportunity that we feel very strong in participating as the government is already using our satellites for applications that are supported for the needs of that program."
+  },
+  {
+   "start": 3714.26,
+   "duration": 12.0,
+   "text": "So a portion of that program was prioritized by the government, and we believe that that is a good opportunity for us to be part of that."
+  },
+  {
+   "start": 3727.26,
+   "duration": 13.0,
+   "text": "And I would also say, Scott, that, you know, you've seen us building small contracts over the last couple of quarters with them. It's been pretty broad based dialogue, broad based early contracts."
+  },
+  {
+   "start": 3740.26,
+   "duration": 8.0,
+   "text": "And in terms of where money is slowing, where it's not, you know, one good example is the D.I.U., which the contract was just announced today."
+  },
+  {
+   "start": 3748.26,
+   "duration": 5.0,
+   "text": "That's one area that just received another incremental large increase of funding."
+  },
+  {
+   "start": 3753.26,
+   "duration": 5.0,
+   "text": "So we think it's the puts and takes as much more puts than takes, of course."
+  },
+  {
+   "start": 3758.26,
+   "duration": 9.0,
+   "text": "And we're of a novel technology that's being used, as Abel said today, and we're on the short list as we have conversations."
+  },
+  {
+   "start": 3767.26,
+   "duration": 11.0,
+   "text": "And we see a lot of positive momentum, broad based, but also in places that are receiving more funding and incremental funding even recently."
+  },
+  {
+   "start": 3778.26,
+   "duration": 5.0,
+   "text": "Thanks so much."
+  },
+  {
+   "start": 3783.26,
+   "duration": 8.0,
+   "text": "Thank you. Our next question comes from Brian Kraft with Deutsche Bank. Please proceed with your question."
+  },
+  {
+   "start": 3791.26,
+   "duration": 4.0,
+   "text": "Hi, good afternoon. I had two if I could."
+  },
+  {
+   "start": 3795.26,
+   "duration": 10.0,
+   "text": "First question, how many satellites will the first five launches this year actually include roughly?"
+  },
+  {
+   "start": 3805.26,
+   "duration": 9.0,
+   "text": "And is that a mix of launch providers or is it, you know, one particular launch provider that's that's doing all those or most of them?"
+  },
+  {
+   "start": 3814.26,
+   "duration": 8.0,
+   "text": "And I guess just a high level strategic question, I was wondering if you could just talk about what you think your competitive vote looks like at this point."
+  },
+  {
+   "start": 3822.26,
+   "duration": 4.0,
+   "text": "I mean, obviously, you know, the market."
+  },
+  {
+   "start": 3827.26,
+   "duration": 4.0,
+   "text": "Encouraged by the great progress that you guys have made over the last few years."
+  },
+  {
+   "start": 3831.26,
+   "duration": 11.0,
+   "text": "There's always this concern about, you know, another company or companies effectively competing with you, maybe with a much larger fleet of smaller satellites."
+  },
+  {
+   "start": 3842.26,
+   "duration": 6.0,
+   "text": "So I was wondering if you just talked about that. Would love to hear your perspective on it. Thank you."
+  },
+  {
+   "start": 3848.26,
+   "duration": 6.0,
+   "text": "Yeah, I will say in demo competitive landscape."
+  },
+  {
+   "start": 3854.26,
+   "duration": 9.0,
+   "text": "What have been proven possible by any other system is simply text messaging."
+  },
+  {
+   "start": 3863.26,
+   "duration": 2.0,
+   "text": "We."
+  },
+  {
+   "start": 3865.26,
+   "duration": 1.0,
+   "text": "A."
+  },
+  {
+   "start": 3866.26,
+   "duration": 4.0,
+   "text": "We have a capability that is way beyond that."
+  },
+  {
+   "start": 3870.26,
+   "duration": 7.0,
+   "text": "That is basically go from text voice data, Internet and video. So."
+  },
+  {
+   "start": 3877.26,
+   "duration": 8.0,
+   "text": "And there is a limitation of what you can do with a with a with with a smaller satellites. This basically physics."
+  },
+  {
+   "start": 3885.26,
+   "duration": 15.0,
+   "text": "There's also a lot of inherent problems when you have thousands of satellites, a, a, a, the revisit time, the handovers and and basically get the practicality of the phone being able to connect it."
+  },
+  {
+   "start": 3900.26,
+   "duration": 1.0,
+   "text": "To connect to a smaller."
+  },
+  {
+   "start": 3901.26,
+   "duration": 3.0,
+   "text": "To a smaller satellite, so I think at this point."
+  },
+  {
+   "start": 3904.26,
+   "duration": 5.0,
+   "text": "It'd be improved, but what what the industry has been historically being capable of doing."
+  },
+  {
+   "start": 3910.26,
+   "duration": 3.0,
+   "text": "Our capability has been supported by."
+  },
+  {
+   "start": 3913.26,
+   "duration": 14.0,
+   "text": "The vast majority of the operators is a capability for broadband, and we think our capability is very differentiated and it's a capability that is also dual use. That means what we mean by dual uses is used by."
+  },
+  {
+   "start": 3928.26,
+   "duration": 9.0,
+   "text": "Gourmets particular our government and and the vast majority of the network operators around the globe."
+  },
+  {
+   "start": 3937.26,
+   "duration": 5.0,
+   "text": "We have access through the agreement that we have with operators today."
+  },
+  {
+   "start": 3942.26,
+   "duration": 12.0,
+   "text": "Uh, we had access to billions of subscribers provided that we build enough capacity for them. So that's where we continue to build our, our, our portfolio perspective and starting in the United States."
+  },
+  {
+   "start": 3958.26,
+   "duration": 10.0,
+   "text": "Thanks, I appreciate that thoughtful answer. Um, and I don't know if you can say anything around the 1st, 5 launches and how many satellites that will encompass and."
+  },
+  {
+   "start": 3968.26,
+   "duration": 6.0,
+   "text": "Um, whether that's, you know, a single launch provider providing those 1st, 5, or if it's a mix of provider."
+  },
+  {
+   "start": 3974.26,
+   "duration": 3.0,
+   "text": "Hey, Brian, uh."
+  },
+  {
+   "start": 3978.26,
+   "duration": 13.0,
+   "text": "You know, our strategy has been multi operator, you know, all along, uh, launch vehicle agnostic all along. And, uh, and so these early launches, we expect will be, uh, you know, consistent with that strategy."
+  },
+  {
+   "start": 3991.26,
+   "duration": 11.0,
+   "text": "Um, we do have some flexibility, you know, these things are a little dynamic. So, you know, we can't make firm commitments on all of it, but in aggregate, we feel that, uh, the timeline we laid out makes a lot of sense."
+  },
+  {
+   "start": 4002.26,
+   "duration": 3.0,
+   "text": "So, 5, 5 launches in the next 6 to 9 months."
+  },
+  {
+   "start": 4005.26,
+   "duration": 4.0,
+   "text": "And, you know, our 1st 1, of course, we'll only have 1 satellite."
+  },
+  {
+   "start": 4009.26,
+   "duration": 5.0,
+   "text": "Um, some of the earlier launches will have fewer than than full capacity, but."
+  },
+  {
+   "start": 4014.26,
+   "duration": 3.0,
+   "text": "Would really like to be in a position to have."
+  },
+  {
+   "start": 4017.26,
+   "duration": 6.0,
+   "text": "Uh, 20 satellites up, you know, as soon as we can thereabouts, but, uh, but we're doing everything we can to."
+  },
+  {
+   "start": 4023.26,
+   "duration": 8.0,
+   "text": "To keep moving to the left on time, uh, we're, we're overproducing with with our factory for sure to make sure that we're not the long pole."
+  },
+  {
+   "start": 4031.26,
+   "duration": 10.0,
+   "text": "And, uh, and and we've been very proactive on on on this multi operator, multi launch provider strategy. So so that's kind of how we're thinking about it, Brian, and we're going to."
+  },
+  {
+   "start": 4041.26,
+   "duration": 9.0,
+   "text": "We'll play it out month by month and quarter by quarter and give you better updates, but we're pushing, pushing hard on this because we know that we'll have the satellites to launch when we have the vehicles to go to orbit."
+  },
+  {
+   "start": 4051.26,
+   "duration": 6.0,
+   "text": "As a guidance, I mean, depending on the vehicle, you're talking about 3 to 4 vehicles per satellite."
+  },
+  {
+   "start": 4057.26,
+   "duration": 4.0,
+   "text": "Or 8 vehicles per satellite, and, uh."
+  },
+  {
+   "start": 4061.26,
+   "duration": 6.0,
+   "text": "And as a reminder, these are very large satellites. I mean, these are the largest ever satellite for communication. So."
+  },
+  {
+   "start": 4067.26,
+   "duration": 5.0,
+   "text": "Typically, we try to the 1st launch, it will be single single launch given the."
+  },
+  {
+   "start": 4072.26,
+   "duration": 3.0,
+   "text": "The vehicle that we're using, um."
+  },
+  {
+   "start": 4075.26,
+   "duration": 3.0,
+   "text": "Um, but, uh."
+  },
+  {
+   "start": 4078.26,
+   "duration": 4.0,
+   "text": "Our launch contract support 3 to 4."
+  },
+  {
+   "start": 4082.26,
+   "duration": 5.0,
+   "text": "On these motor vehicles and 8 in in the bulk of the launch agreements that we have."
+  },
+  {
+   "start": 4087.26,
+   "duration": 5.0,
+   "text": "Okay, thanks so much."
+  },
+  {
+   "start": 4092.26,
+   "duration": 4.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 4096.26,
+   "duration": 4.0,
+   "text": "Our next question comes in the line of Chris with space."
+  },
+  {
+   "start": 4100.26,
+   "duration": 3.0,
+   "text": "Please proceed with your question."
+  },
+  {
+   "start": 4103.26,
+   "duration": 9.0,
+   "text": "Hi, guys didn't expect to get a 2nd bite at the Apple, but just want to follow up on the block to Bluebird launch."
+  },
+  {
+   "start": 4112.26,
+   "duration": 8.0,
+   "text": "Should we view that is that a fully operational off the production line, or is it still being viewed as."
+  },
+  {
+   "start": 4120.26,
+   "duration": 5.0,
+   "text": "More of a pathfinder in terms of testing the unfurling mechanism and other."
+  },
+  {
+   "start": 4125.26,
+   "duration": 4.0,
+   "text": "You know, aspects that will be bled into the production."
+  },
+  {
+   "start": 4129.26,
+   "duration": 3.0,
+   "text": "Um."
+  },
+  {
+   "start": 4132.26,
+   "duration": 3.0,
+   "text": "Is it more of the forward than the ladder?"
+  },
+  {
+   "start": 4135.26,
+   "duration": 3.0,
+   "text": "No, no, it's a full blown operational satellite."
+  },
+  {
+   "start": 4138.26,
+   "duration": 3.0,
+   "text": "Uh, it does use."
+  },
+  {
+   "start": 4141.26,
+   "duration": 7.0,
+   "text": "The same, uh, micro, which, uh, you know, is the building block of the phase array."
+  },
+  {
+   "start": 4148.26,
+   "duration": 6.0,
+   "text": "Uh, exact same models that we use on the, on the block 1 satellites, which we have now in operation."
+  },
+  {
+   "start": 4154.26,
+   "duration": 3.0,
+   "text": "But, of course, it's larger is 3 and a half times larger than the."
+  },
+  {
+   "start": 4157.26,
+   "duration": 5.0,
+   "text": "Roman satellites, but it's come out of out of the production line."
+  },
+  {
+   "start": 4162.26,
+   "duration": 2.0,
+   "text": "And by the way, we're producing."
+  },
+  {
+   "start": 4164.26,
+   "duration": 5.0,
+   "text": "Uh, we're launching everyone, but we, we, we are producing 40 satellites."
+  },
+  {
+   "start": 4169.26,
+   "duration": 3.0,
+   "text": "Uh, this year, we, we will be."
+  },
+  {
+   "start": 4173.26,
+   "duration": 4.0,
+   "text": "We think that we will get closer to 53 satellite worth of."
+  },
+  {
+   "start": 4177.26,
+   "duration": 5.0,
+   "text": "Phase arrays by the end of this year."
+  },
+  {
+   "start": 4182.26,
+   "duration": 2.0,
+   "text": "So, it's coming out of the production line."
+  },
+  {
+   "start": 4184.26,
+   "duration": 6.0,
+   "text": "It's a, it's a, it's an operational satellite. It will be part of the constellation."
+  },
+  {
+   "start": 4190.26,
+   "duration": 9.0,
+   "text": "But to be clear, I think you said by the 4th launch that production line will shift from the correct."
+  },
+  {
+   "start": 4199.26,
+   "duration": 3.0,
+   "text": "Yes, the 1st, the 1st batches are."
+  },
+  {
+   "start": 4202.26,
+   "duration": 4.0,
+   "text": "Right."
+  },
+  {
+   "start": 4206.26,
+   "duration": 9.0,
+   "text": "2nd question of, you know, real quickly, I, I guess in the press release, you said the 50 to 75Million of revenue in the 2nd, half the year."
+  },
+  {
+   "start": 4215.26,
+   "duration": 6.0,
+   "text": "How much of that is actual service type revenue versus."
+  },
+  {
+   "start": 4221.26,
+   "duration": 5.0,
+   "text": "Contractual payment as as milestones with customers."
+  },
+  {
+   "start": 4226.26,
+   "duration": 12.5,
+   "text": "Hey, Chris, um, I would say, you know, a big contributor, of course, is our government business, including the, uh, the 43Million SDA contract."
+  },
+  {
+   "start": 4238.76,
+   "duration": 3.5,
+   "text": "We announced last quarter and is milestone based, but."
+  },
+  {
+   "start": 4242.26,
+   "duration": 6.0,
+   "text": "Based on, uh, work being done on our 5 block 1 satellites and our 1st."
+  },
+  {
+   "start": 4248.26,
+   "duration": 7.5,
+   "text": "Block 2 satellite, uh, so there's a, there's a good portion of it. That is milestone payments and they'll, they'll probably be some other government revenue in there."
+  },
+  {
+   "start": 4255.76,
+   "duration": 7.0,
+   "text": "But, uh, there's also expected to be a good component of commercial revenue as well with early activations and."
+  },
+  {
+   "start": 4262.76,
+   "duration": 7.5,
+   "text": "Importantly, those gateway installations we, we walked through earlier in the call, so it'll be a balance. Uh, certainly government's a big."
+  },
+  {
+   "start": 4270.26,
+   "duration": 12.0,
+   "text": "Contributor of our early revenue, and that's primarily milestone based, but on the on the commercial side, you'll, you'll see both the gateway installations and then also some initial activations. We think."
+  },
+  {
+   "start": 4282.26,
+   "duration": 4.5,
+   "text": "Gotcha and just to follow up on the gateways."
+  },
+  {
+   "start": 4287.76,
+   "duration": 11.0,
+   "text": "Thanks for the guidance, you know, around 10Million a quarter. Is there any reason that should ever accelerate or is that a good run rate to kind of expect as we look out the next year and the year after."
+  },
+  {
+   "start": 4298.76,
+   "duration": 4.0,
+   "text": "And fair to assume that, you know, you're running that mostly."
+  },
+  {
+   "start": 4302.76,
+   "duration": 4.5,
+   "text": "You know, as a loss leader, not a profit center."
+  },
+  {
+   "start": 4307.26,
+   "duration": 5.0,
+   "text": "In terms of how we should model the margin contribution."
+  },
+  {
+   "start": 4313.26,
+   "duration": 6.0,
+   "text": "Yeah, that's correct. I mean, the, the, the gateway is just an enabler. I mean, we're taking."
+  },
+  {
+   "start": 4319.26,
+   "duration": 7.3,
+   "text": "Basically, the gateway for United States are ready to operations. So then."
+  },
+  {
+   "start": 4326.56,
+   "duration": 5.74,
+   "text": "A, the JV in Europe is taking up the initial."
+  },
+  {
+   "start": 4332.3,
+   "duration": 3.96,
+   "text": "Activations that we've been using actually for the initial."
+  },
+  {
+   "start": 4336.76,
+   "duration": 6.1,
+   "text": "A, a activation that we had in particular in the UK, so that would be a chair infrastructure in Europe."
+  },
+  {
+   "start": 4342.86,
+   "duration": 4.14,
+   "text": "And then Japan is also partially activated."
+  },
+  {
+   "start": 4347.0,
+   "duration": 4.2,
+   "text": "A, we are multiple gateway. We are once in operations now."
+  },
+  {
+   "start": 4351.2,
+   "duration": 4.76,
+   "text": "So, as we said, initial focus is US, Europe, Japan."
+  },
+  {
+   "start": 4355.96,
+   "duration": 4.18,
+   "text": "And then some selected markets where we're getting."
+  },
+  {
+   "start": 4360.14,
+   "duration": 3.72,
+   "text": "Payments prepayments from from."
+  },
+  {
+   "start": 4363.86,
+   "duration": 4.88,
+   "text": "And, uh, to put it in perspective, us is 4 gateways."
+  },
+  {
+   "start": 4368.74,
+   "duration": 5.2,
+   "text": "A large country lab, Brazil is 3 gateways and then."
+  },
+  {
+   "start": 4373.94,
+   "duration": 3.7,
+   "text": "Block of smaller countries are chair infrastructure."
+  },
+  {
+   "start": 4377.64,
+   "duration": 3.4,
+   "text": "A, a, a in Europe."
+  },
+  {
+   "start": 4381.04,
+   "duration": 3.0,
+   "text": "And in terms of modeling, Chris, I would add."
+  },
+  {
+   "start": 4384.04,
+   "duration": 4.54,
+   "text": "Uh, there is there is a margin on those. It's a low margin."
+  },
+  {
+   "start": 4388.58,
+   "duration": 4.08,
+   "text": "We did we do this as a way to enable the service, but it's not it's not a loss leader."
+  },
+  {
+   "start": 4392.88,
+   "duration": 6.32,
+   "text": "And and 2nd, we think there's upside to that quarterly guidance we gave."
+  },
+  {
+   "start": 4399.2,
+   "duration": 6.48,
+   "text": "Uh, for sure, but but note that these can be lumpy as well. So we wanted to be conservative and as we started talking about this metric."
+  },
+  {
+   "start": 4405.68,
+   "duration": 4.52,
+   "text": "Great, thanks for the color."
+  },
+  {
+   "start": 4412.2,
+   "duration": 4.8,
+   "text": "Thank you. And our next question comes from the line of Colin can feel with can to Gerald."
+  },
+  {
+   "start": 4417.0,
+   "duration": 8.06,
+   "text": "Please proceed with your question. Yeah, thanks for the follow up. So to make sure I understand the contract, um, maybe talk about."
+  },
+  {
+   "start": 4425.06,
+   "duration": 6.7,
+   "text": "Kind of how we think about that as a tax quarter is a larger of a larger contract, or if that's the feeling value of the contract and then."
+  },
+  {
+   "start": 4431.76,
+   "duration": 4.98,
+   "text": "Um, you know, maybe talk about the conversations that you've had with folks like you to have."
+  },
+  {
+   "start": 4436.74,
+   "duration": 5.72,
+   "text": "Um, you know, former American tower court executives that are leading the company and maybe some of the other primes."
+  },
+  {
+   "start": 4442.56,
+   "duration": 5.78,
+   "text": "Thank you thanks. Colin."
+  },
+  {
+   "start": 4448.34,
+   "duration": 3.66,
+   "text": "I think I would say on the, you know, this is."
+  },
+  {
+   "start": 4452.0,
+   "duration": 7.04,
+   "text": "You know, they recently received 2Billion of additional funding. This is definitely a place where, uh, the government's looking to."
+  },
+  {
+   "start": 4459.04,
+   "duration": 12.52,
+   "text": "Support new technologies and move fast with them. The way to think about it is that it's a little bit of an incubation place where, uh, you know, a broad base of different government agencies can."
+  },
+  {
+   "start": 4471.56,
+   "duration": 8.1,
+   "text": "Take a look at the tech across different types of applications and, uh, and and it's a good place to get projects moving fast."
+  },
+  {
+   "start": 4479.66,
+   "duration": 5.22,
+   "text": "So, I think on the 1 side, think of it as a place to germinate new."
+  },
+  {
+   "start": 4484.88,
+   "duration": 6.84,
+   "text": "Use cases and for us, but it's also a place to accelerate use cases. We've been discussing that maybe just didn't."
+  },
+  {
+   "start": 4491.72,
+   "duration": 5.18,
+   "text": "Didn't hit the 1st, half a dozen that in our priority conversations. So these are."
+  },
+  {
+   "start": 4497.2,
+   "duration": 14.34,
+   "text": "And in terms of the dollar amount, you know, I gave some guidance on low tens of millions, uh, potential, uh, and then we said a 20Million ceiling, you know, some of some of these are a little artificial relative to how some of these contracts get initially awarded."
+  },
+  {
+   "start": 4511.54,
+   "duration": 10.32,
+   "text": "I think this is just a great place for us to continue to push the use cases across a broad, uh, reach, uh, within the and and beyond."
+  },
+  {
+   "start": 4522.16,
+   "duration": 7.8,
+   "text": "But I think it, but thank you."
+  },
+  {
+   "start": 4529.96,
+   "duration": 6.54,
+   "text": "And we have reached the end of the question and answer session. I would like to turn the floor back to Scott for closing remarks."
+  },
+  {
+   "start": 4536.5,
+   "duration": 11.54,
+   "text": "Thank you. Operator we want to thank everyone for the questions all shareholders and the research analysts to join the call. Uh, we look forward to providing more updates in the future and stay tuned."
+  },
+  {
+   "start": 4549.04,
+   "duration": 10.64,
+   "text": "Yeah, and this concludes today's conference and you may disconnect your lines at this time. Thank you for your participation and have a great day."
+  },
+  {
+   "start": 4559.68,
+   "duration": 9.9,
+   "text": "For more videos on head over to our YouTube channel and of course, please subscribe to connect to space to help support our work."
+  }
+ ]
+}

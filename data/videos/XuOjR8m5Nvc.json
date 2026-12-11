@@ -1,0 +1,264 @@
+{
+ "video_id": "XuOjR8m5Nvc",
+ "title": "[AST SpaceMobile Podcast] Beyond phones: IoT, vehicles, ships and aircraft | AST SpaceMobile Explained (Episode 22)",
+ "url": "https://youtu.be/XuOjR8m5Nvc",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 8.5,
+   "text": "This is episode 22 in the series AST SpaceMobile ExoLand, Beyond Phones, IoT, Vehicles, Ships, and Aircraft."
+  },
+  {
+   "start": 8.5,
+   "duration": 5.1,
+   "text": "Everything so far has been about phones, but phones are only a fraction of the things that need a connection."
+  },
+  {
+   "start": 13.6,
+   "duration": 8.2,
+   "text": "There are sensors, trackers, trucks, tractors, ships, planes, and machines, many of them in places no tower reaches."
+  },
+  {
+   "start": 21.8,
+   "duration": 2.8,
+   "text": "Let's look at the opportunity beyond the smartphone."
+  },
+  {
+   "start": 24.6,
+   "duration": 8.0,
+   "text": "First, the idea. A satellite network that talks standard 4G and 5G can, in principle, talk to anything with a standard cellular modem."
+  },
+  {
+   "start": 32.6,
+   "duration": 4.5,
+   "text": "That includes the connected devices known as IoT, the Internet of Things."
+  },
+  {
+   "start": 37.1,
+   "duration": 4.8,
+   "text": "Industry builds these devices by the billions because the hardware is cheap and the standards are universal."
+  },
+  {
+   "start": 41.9,
+   "duration": 4.5,
+   "text": "If a satellite can serve them directly, there is no need for a separate satellite terminal."
+  },
+  {
+   "start": 46.4,
+   "duration": 11.0,
+   "text": "AST has pointed to this broader market. Its recent investor materials list IoT, federal emergency response, and AI edge computing as additional applications, alongside its main business with carriers."
+  },
+  {
+   "start": 57.4,
+   "duration": 5.8,
+   "text": "The company has not published detailed IoT plans, so it is best to see this as a direction, not a product."
+  },
+  {
+   "start": 63.2,
+   "duration": 2.0,
+   "text": "What kinds of things might connect?"
+  },
+  {
+   "start": 65.2,
+   "duration": 7.0,
+   "text": "Asset tracking. A container moving across an ocean, a trailer on a long haul, a pallet of medicine on a remote route."
+  },
+  {
+   "start": 72.2,
+   "duration": 3.0,
+   "text": "Today, these often rely on specialized satellite trackers."
+  },
+  {
+   "start": 75.2,
+   "duration": 5.0,
+   "text": "A standard cellular tracker that falls back to a satellite when it is out of range could be cheaper and simpler."
+  },
+  {
+   "start": 80.2,
+   "duration": 9.0,
+   "text": "Agriculture and energy. Farm sensors, irrigation controllers, pipeline monitors, wind farms, and solar sites are often in rural areas with poor coverage."
+  },
+  {
+   "start": 89.2,
+   "duration": 3.0,
+   "text": "Remote monitoring makes them safer and more efficient."
+  },
+  {
+   "start": 92.2,
+   "duration": 6.0,
+   "text": "Vehicles. Cars and trucks increasingly depend on connectivity for navigation, safety, and software updates."
+  },
+  {
+   "start": 98.2,
+   "duration": 3.0,
+   "text": "A satellite backup would keep them connected on remote roads."
+  },
+  {
+   "start": 101.2,
+   "duration": 5.0,
+   "text": "Maritime. Ships and fishing boats have long been among the heaviest users of satellite."
+  },
+  {
+   "start": 106.2,
+   "duration": 5.0,
+   "text": "Axion Telecom's partnership with AST explicitly mentions maritime and aviation zones."
+  },
+  {
+   "start": 111.2,
+   "duration": 4.0,
+   "text": "And remember, the company's founder came from maritime satellite communications."
+  },
+  {
+   "start": 115.2,
+   "duration": 8.0,
+   "text": "Aviation. Passengers and crews on aircraft are a large market for connectivity, though it needs different spectrum and approvals."
+  },
+  {
+   "start": 123.2,
+   "duration": 3.0,
+   "text": "Where does competition come in? This is not an empty field."
+  },
+  {
+   "start": 126.2,
+   "duration": 5.0,
+   "text": "Skylo, which works with Verizon, offers satellite connectivity for IoT and messaging."
+  },
+  {
+   "start": 131.2,
+   "duration": 5.0,
+   "text": "And other providers are active, too. The question will be cost, power use, and coverage."
+  },
+  {
+   "start": 136.2,
+   "duration": 2.0,
+   "text": "What are the challenges?"
+  },
+  {
+   "start": 138.2,
+   "duration": 5.0,
+   "text": "Many IoT devices send tiny amounts of data and need to run for years on a small battery."
+  },
+  {
+   "start": 143.2,
+   "duration": 3.0,
+   "text": "A satellite link uses more power than a tower link."
+  },
+  {
+   "start": 146.2,
+   "duration": 4.0,
+   "text": "Devices need antennas and radios that work well with satellites."
+  },
+  {
+   "start": 150.2,
+   "duration": 4.0,
+   "text": "And pricing has to make sense for a sensor that earns very little revenue."
+  },
+  {
+   "start": 154.2,
+   "duration": 2.0,
+   "text": "Why does it matter for the story?"
+  },
+  {
+   "start": 156.2,
+   "duration": 4.0,
+   "text": "Because the number of connected things is expected to far exceed the number of people."
+  },
+  {
+   "start": 160.2,
+   "duration": 4.0,
+   "text": "A network that serves them adds a second demand curve to the same satellites."
+  },
+  {
+   "start": 164.2,
+   "duration": 3.0,
+   "text": "And it does not depend on how many phones are out of coverage."
+  },
+  {
+   "start": 167.2,
+   "duration": 2.0,
+   "text": "What would make this work commercially?"
+  },
+  {
+   "start": 169.2,
+   "duration": 1.0,
+   "text": "Three things."
+  },
+  {
+   "start": 170.2,
+   "duration": 1.0,
+   "text": "Cheap modules."
+  },
+  {
+   "start": 171.2,
+   "duration": 6.0,
+   "text": "Standard cellular chips are already low cost, and satellite capability needs to be added without raising the price."
+  },
+  {
+   "start": 177.2,
+   "duration": 1.0,
+   "text": "Low power."
+  },
+  {
+   "start": 178.2,
+   "duration": 5.0,
+   "text": "Devices must be able to send a short message and sleep, so a battery can last years."
+  },
+  {
+   "start": 183.2,
+   "duration": 1.0,
+   "text": "And simple pricing."
+  },
+  {
+   "start": 184.2,
+   "duration": 5.0,
+   "text": "A sensor that sends a few kilobytes a day cannot carry a phone-sized data plan."
+  },
+  {
+   "start": 189.2,
+   "duration": 2.0,
+   "text": "The phone market proves the model."
+  },
+  {
+   "start": 191.2,
+   "duration": 4.0,
+   "text": "The IoT market scales it because the number of devices is so much larger."
+  },
+  {
+   "start": 195.2,
+   "duration": 5.0,
+   "text": "If direct-to-sell can serve both, a satellite is no longer just a phone tower in the sky."
+  },
+  {
+   "start": 200.2,
+   "duration": 5.0,
+   "text": "It becomes a general-purpose network layer for anything that moves or sits somewhere remote."
+  },
+  {
+   "start": 205.2,
+   "duration": 2.0,
+   "text": "So watch this space."
+  },
+  {
+   "start": 207.2,
+   "duration": 2.0,
+   "text": "The phone is the first customer."
+  },
+  {
+   "start": 209.2,
+   "duration": 2.0,
+   "text": "The machines could be the second."
+  },
+  {
+   "start": 211.2,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 212.2,
+   "duration": 3.0,
+   "text": "This was Episode 22 in the series AST Space Mobile Explained."
+  }
+ ]
+}

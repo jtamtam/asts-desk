@@ -1,0 +1,448 @@
+{
+ "video_id": "LxSUAI7XAGQ",
+ "title": "[AST official] How AST SpaceMobile's BlueBird 1-5 Mission Will Work",
+ "url": "https://youtu.be/LxSUAI7XAGQ",
+ "auto_generated": true,
+ "segments": [
+  {
+   "start": 2.36,
+   "duration": 4.56,
+   "text": "cellular Broadband has transformed our"
+  },
+  {
+   "start": 4.72,
+   "duration": 4.36,
+   "text": "world it has brought Humanity closer"
+  },
+  {
+   "start": 6.92,
+   "duration": 3.32,
+   "text": "together on the move and in times of"
+  },
+  {
+   "start": 9.08,
+   "duration": 4.88,
+   "text": "great"
+  },
+  {
+   "start": 10.24,
+   "duration": 6.68,
+   "text": "need yet today 2.6 billion people have"
+  },
+  {
+   "start": 13.96,
+   "duration": 5.04,
+   "text": "no internet access and more than 5.5"
+  },
+  {
+   "start": 16.92,
+   "duration": 4.48,
+   "text": "billion cellular subscribers still"
+  },
+  {
+   "start": 19.0,
+   "duration": 5.6,
+   "text": "experience coverage"
+  },
+  {
+   "start": 21.4,
+   "duration": 5.68,
+   "text": "gaps that's why as space mobile a"
+  },
+  {
+   "start": 24.6,
+   "duration": 4.64,
+   "text": "pioneering American satellite company is"
+  },
+  {
+   "start": 27.08,
+   "duration": 4.48,
+   "text": "on a mission to revolutionize mobile"
+  },
+  {
+   "start": 29.24,
+   "duration": 4.64,
+   "text": "connectivity we're building the first"
+  },
+  {
+   "start": 31.56,
+   "duration": 4.52,
+   "text": "and only space-based cellular Broadband"
+  },
+  {
+   "start": 33.88,
+   "duration": 4.76,
+   "text": "Network one designed to work directly"
+  },
+  {
+   "start": 36.08,
+   "duration": 5.64,
+   "text": "with off-the-shelf smartphones and at 4G"
+  },
+  {
+   "start": 38.64,
+   "duration": 4.72,
+   "text": "and 5G speeds a new dawn for the mobile"
+  },
+  {
+   "start": 41.72,
+   "duration": 4.32,
+   "text": "web begins with our first five"
+  },
+  {
+   "start": 43.36,
+   "duration": 4.56,
+   "text": "commercial satellites called bluebirds"
+  },
+  {
+   "start": 46.04,
+   "duration": 4.72,
+   "text": "here's how as space Mobile's"
+  },
+  {
+   "start": 47.92,
+   "duration": 5.4,
+   "text": "unprecedented Mission will"
+  },
+  {
+   "start": 50.76,
+   "duration": 4.68,
+   "text": "work our first generation Bluebird"
+  },
+  {
+   "start": 53.32,
+   "duration": 4.72,
+   "text": "satellites have large thin arrays made"
+  },
+  {
+   "start": 55.44,
+   "duration": 5.68,
+   "text": "of microns each Micron has solar cells"
+  },
+  {
+   "start": 58.04,
+   "duration": 5.44,
+   "text": "on one side that power cellular antennas"
+  },
+  {
+   "start": 61.12,
+   "duration": 5.92,
+   "text": "on the other together they form a phased"
+  },
+  {
+   "start": 63.48,
+   "duration": 5.16,
+   "text": "array with an area of nearly 700 s ft"
+  },
+  {
+   "start": 67.04,
+   "duration": 3.68,
+   "text": "that's just under half the size of a"
+  },
+  {
+   "start": 68.64,
+   "duration": 4.68,
+   "text": "volleyball court yet each folds up to"
+  },
+  {
+   "start": 70.72,
+   "duration": 4.96,
+   "text": "the size of a large refrigerator this"
+  },
+  {
+   "start": 73.32,
+   "duration": 4.28,
+   "text": "allows our Engineers to tuck all five of"
+  },
+  {
+   "start": 75.68,
+   "duration": 4.16,
+   "text": "the satellites inside the top of a"
+  },
+  {
+   "start": 77.6,
+   "duration": 4.2,
+   "text": "rocket or fairing it takes under 10"
+  },
+  {
+   "start": 79.84,
+   "duration": 5.2,
+   "text": "minutes for the rocket to accelerate to"
+  },
+  {
+   "start": 81.8,
+   "duration": 5.6,
+   "text": "177,000 mph and reach a Zone called Low"
+  },
+  {
+   "start": 85.04,
+   "duration": 4.12,
+   "text": "Earth orbit or Leo hundreds of miles"
+  },
+  {
+   "start": 87.4,
+   "duration": 3.36,
+   "text": "above the planet each packed up"
+  },
+  {
+   "start": 89.16,
+   "duration": 4.56,
+   "text": "satellite separate operates from the"
+  },
+  {
+   "start": 90.76,
+   "duration": 5.2,
+   "text": "rocket our team will check all Satellite"
+  },
+  {
+   "start": 93.72,
+   "duration": 4.8,
+   "text": "Systems before releasing each Bluebird"
+  },
+  {
+   "start": 95.96,
+   "duration": 4.8,
+   "text": "from its container next the microns will"
+  },
+  {
+   "start": 98.52,
+   "duration": 4.8,
+   "text": "start automatically unfolding as an"
+  },
+  {
+   "start": 100.76,
+   "duration": 4.76,
+   "text": "array once the array is deployed two"
+  },
+  {
+   "start": 103.32,
+   "duration": 4.36,
+   "text": "steerable antennas will pop out from a"
+  },
+  {
+   "start": 105.52,
+   "duration": 4.52,
+   "text": "central Hub called the control set a"
+  },
+  {
+   "start": 107.68,
+   "duration": 4.16,
+   "text": "monthlong process then begins to bring"
+  },
+  {
+   "start": 110.04,
+   "duration": 4.4,
+   "text": "the satellites into service with"
+  },
+  {
+   "start": 111.84,
+   "duration": 5.52,
+   "text": "industry-leading Partners like at&"
+  },
+  {
+   "start": 114.44,
+   "duration": 4.8,
+   "text": "forizon and Vodaphone among others this"
+  },
+  {
+   "start": 117.36,
+   "duration": 5.08,
+   "text": "includes spacing out the five Bluebird"
+  },
+  {
+   "start": 119.24,
+   "duration": 5.56,
+   "text": "satellites in Leo to provide optimal"
+  },
+  {
+   "start": 122.44,
+   "duration": 5.04,
+   "text": "coverage so how will these marvelous"
+  },
+  {
+   "start": 124.8,
+   "duration": 4.48,
+   "text": "machines squash dead zones the same way"
+  },
+  {
+   "start": 127.48,
+   "duration": 4.08,
+   "text": "phones normally work with cell towers"
+  },
+  {
+   "start": 129.28,
+   "duration": 4.52,
+   "text": "and providers let's break it down in a"
+  },
+  {
+   "start": 131.56,
+   "duration": 4.04,
+   "text": "regular Cellular Connection a smartphone"
+  },
+  {
+   "start": 133.8,
+   "duration": 3.96,
+   "text": "attaches to antennas at the top of a"
+  },
+  {
+   "start": 135.6,
+   "duration": 4.2,
+   "text": "tower when the signals are strong enough"
+  },
+  {
+   "start": 137.76,
+   "duration": 3.92,
+   "text": "at the bottom of the tower a Bas station"
+  },
+  {
+   "start": 139.8,
+   "duration": 3.56,
+   "text": "computer interprets those signals like a"
+  },
+  {
+   "start": 141.68,
+   "duration": 4.4,
+   "text": "switchboard operator connecting the"
+  },
+  {
+   "start": 143.36,
+   "duration": 4.88,
+   "text": "phone to networks like AT&T and Verizon"
+  },
+  {
+   "start": 146.08,
+   "duration": 4.16,
+   "text": "and the internet each Bluebird array is"
+  },
+  {
+   "start": 148.24,
+   "duration": 4.04,
+   "text": "like squeezing hundreds of cell Tower"
+  },
+  {
+   "start": 150.24,
+   "duration": 3.92,
+   "text": "Toops together this allows each"
+  },
+  {
+   "start": 152.28,
+   "duration": 3.68,
+   "text": "satellite to beam hundreds of cells of"
+  },
+  {
+   "start": 154.16,
+   "duration": 4.76,
+   "text": "coverage over hundreds of thousands of"
+  },
+  {
+   "start": 155.96,
+   "duration": 5.32,
+   "text": "square miles as it flies overhead in the"
+  },
+  {
+   "start": 158.92,
+   "duration": 5.0,
+   "text": "US bluebirds will connect directly to"
+  },
+  {
+   "start": 161.28,
+   "duration": 4.96,
+   "text": "unmodified phones using premium low band"
+  },
+  {
+   "start": 163.92,
+   "duration": 5.2,
+   "text": "cellular Spectrum these signals can pass"
+  },
+  {
+   "start": 166.24,
+   "duration": 4.72,
+   "text": "through foilage cars and even buildings"
+  },
+  {
+   "start": 169.12,
+   "duration": 3.4,
+   "text": "meanwhile our Gateway antennas on the"
+  },
+  {
+   "start": 170.96,
+   "duration": 3.64,
+   "text": "ground connect the satellite to our"
+  },
+  {
+   "start": 172.52,
+   "duration": 4.68,
+   "text": "partners networks it's like combining"
+  },
+  {
+   "start": 174.6,
+   "duration": 4.48,
+   "text": "hundreds of Base stations our solution"
+  },
+  {
+   "start": 177.2,
+   "duration": 5.36,
+   "text": "makes smartphones function as if they"
+  },
+  {
+   "start": 179.08,
+   "duration": 6.24,
+   "text": "are connected to ordinary cell"
+  },
+  {
+   "start": 182.56,
+   "duration": 4.96,
+   "text": "towers to provide continuous coverage we"
+  },
+  {
+   "start": 185.32,
+   "duration": 4.28,
+   "text": "plan to launch many satellites including"
+  },
+  {
+   "start": 187.52,
+   "duration": 4.24,
+   "text": "a Next Generation Bluebird that's three"
+  },
+  {
+   "start": 189.6,
+   "duration": 4.28,
+   "text": "times larger as we build out our"
+  },
+  {
+   "start": 191.76,
+   "duration": 5.44,
+   "text": "constellation we aim to bring seamless"
+  },
+  {
+   "start": 193.88,
+   "duration": 5.0,
+   "text": "4G and 5G coverage to the US flying"
+  },
+  {
+   "start": 197.2,
+   "duration": 3.92,
+   "text": "additional bluebirds would help build"
+  },
+  {
+   "start": 198.88,
+   "duration": 5.12,
+   "text": "substantial Global coverage kicking off"
+  },
+  {
+   "start": 201.12,
+   "duration": 5.88,
+   "text": "a bold New Era for mobile and human"
+  },
+  {
+   "start": 204.0,
+   "duration": 3.0,
+   "text": "connectivity"
+  },
+  {
+   "start": 209.92,
+   "duration": 3.0,
+   "text": "oh"
+  }
+ ]
+}

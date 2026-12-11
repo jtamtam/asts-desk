@@ -1,0 +1,254 @@
+{
+ "video_id": "0yfi1gO8gLA",
+ "title": "[AST SpaceMobile Podcast] Rakuten, Rast and Japan's Satellite-to-Phone Plan | Space Connectivity Explained #13",
+ "url": "https://youtu.be/0yfi1gO8gLA",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.12,
+   "text": "This is episode 13 in the series Space Connectivity Explained."
+  },
+  {
+   "start": 4.12,
+   "duration": 2.04,
+   "text": "Rakuten and Japan."
+  },
+  {
+   "start": 6.16,
+   "duration": 5.24,
+   "text": "On the 25th of April, 2023, a phone call went from Midland, Texas, to Japan."
+  },
+  {
+   "start": 11.4,
+   "duration": 3.36,
+   "text": "The satellite in the middle was AST's BlueWalker 3."
+  },
+  {
+   "start": 14.76,
+   "duration": 2.46,
+   "text": "The person at the other end worked for Rakuten."
+  },
+  {
+   "start": 17.22,
+   "duration": 3.88,
+   "text": "It was the first voice call between ordinary phones through a satellite like that,"
+  },
+  {
+   "start": 21.1,
+   "duration": 2.72,
+   "text": "and it tells you how deep this relationship goes."
+  },
+  {
+   "start": 23.82,
+   "duration": 1.74,
+   "text": "So, who is Rakuten?"
+  },
+  {
+   "start": 25.62,
+   "duration": 3.46,
+   "text": "It is a Japanese internet giant, famous for online shopping,"
+  },
+  {
+   "start": 29.08,
+   "duration": 2.64,
+   "text": "with a fresh mobile network built in the cloud."
+  },
+  {
+   "start": 31.72,
+   "duration": 4.3,
+   "text": "Rakuten Mobile is the challenger in a market dominated by three big operators."
+  },
+  {
+   "start": 36.02,
+   "duration": 2.4,
+   "text": "And Rakuten has an unusual problem."
+  },
+  {
+   "start": 38.42,
+   "duration": 2.66,
+   "text": "Japan is mountainous, with many islands."
+  },
+  {
+   "start": 41.08,
+   "duration": 3.2,
+   "text": "Covering every valley by tower is slow and expensive."
+  },
+  {
+   "start": 44.28,
+   "duration": 2.84,
+   "text": "Rakuten has been a partner of AST since the early days,"
+  },
+  {
+   "start": 47.12,
+   "duration": 2.9,
+   "text": "and is widely reported to be a shareholder as well."
+  },
+  {
+   "start": 50.02,
+   "duration": 4.5,
+   "text": "Because it is also a strategic investor, its interest goes beyond buying a service."
+  },
+  {
+   "start": 54.52,
+   "duration": 1.9,
+   "text": "It wants this to succeed."
+  },
+  {
+   "start": 56.42,
+   "duration": 1.42,
+   "text": "Here is where it gets bigger."
+  },
+  {
+   "start": 57.84,
+   "duration": 4.24,
+   "text": "Japan has a government program to support low-Earth-orbit satellite-to-phone service,"
+  },
+  {
+   "start": 62.08,
+   "duration": 1.44,
+   "text": "known as J-LEO."
+  },
+  {
+   "start": 63.52,
+   "duration": 6.52,
+   "text": "According to AST, Japan's communications ministry has preliminarily selected a joint venture between Rakuten and AST."
+  },
+  {
+   "start": 70.04,
+   "duration": 3.0,
+   "text": "It is called RAST, and it is split 50-50."
+  },
+  {
+   "start": 73.04,
+   "duration": 3.74,
+   "text": "Reports say the government plans a grant of up to 150 billion yen,"
+  },
+  {
+   "start": 76.78,
+   "duration": 3.46,
+   "text": "roughly 900 million dollars, spread over about three years."
+  },
+  {
+   "start": 80.26,
+   "duration": 4.44,
+   "text": "AST says the total could reach about one billion dollars in non-dilutive money."
+  },
+  {
+   "start": 84.7,
+   "duration": 4.4,
+   "text": "Non-dilutive means it does not come from selling new shares or taking on debt."
+  },
+  {
+   "start": 89.1,
+   "duration": 1.8,
+   "text": "Why would a government do this?"
+  },
+  {
+   "start": 90.9,
+   "duration": 3.16,
+   "text": "Japan is prone to earthquakes, typhoons, and tsunamis."
+  },
+  {
+   "start": 94.06,
+   "duration": 3.54,
+   "text": "When towers go down, people need a way to reach emergency services."
+  },
+  {
+   "start": 97.6,
+   "duration": 3.46,
+   "text": "A satellite link that works with ordinary phones is a resilience tool,"
+  },
+  {
+   "start": 101.06,
+   "duration": 2.24,
+   "text": "and that is a national priority."
+  },
+  {
+   "start": 103.3,
+   "duration": 1.74,
+   "text": "What are the steps to come?"
+  },
+  {
+   "start": 105.04,
+   "duration": 3.6,
+   "text": "The joint venture needs full regulatory approval for operations in Japan."
+  },
+  {
+   "start": 108.64,
+   "duration": 4.66,
+   "text": "Network testing is reported to be underway, but service depends on final approvals."
+  },
+  {
+   "start": 113.3,
+   "duration": 4.1,
+   "text": "And, of course, the satellites have to be in orbit and working."
+  },
+  {
+   "start": 117.4,
+   "duration": 1.4,
+   "text": "What are the risks?"
+  },
+  {
+   "start": 118.8,
+   "duration": 4.06,
+   "text": "The grant is described as preliminary, so details can change."
+  },
+  {
+   "start": 122.86,
+   "duration": 3.08,
+   "text": "Japanese regulators will want proof of reliability."
+  },
+  {
+   "start": 125.94,
+   "duration": 7.4,
+   "text": "And Rakuten itself has been working to improve its finances, so large commitments must make business sense."
+  },
+  {
+   "start": 133.34,
+   "duration": 3.1,
+   "text": "Why does this matter for the rest of the world?"
+  },
+  {
+   "start": 136.44,
+   "duration": 5.66,
+   "text": "Japan is a test of the model where a government helps fund a satellite network for national resilience."
+  },
+  {
+   "start": 142.1,
+   "duration": 2.8,
+   "text": "If it works, other countries may copy it."
+  },
+  {
+   "start": 144.9,
+   "duration": 3.16,
+   "text": "If it fails, it will be a warning."
+  },
+  {
+   "start": 148.06,
+   "duration": 1.4,
+   "text": "The key idea."
+  },
+  {
+   "start": 149.46,
+   "duration": 2.64,
+   "text": "Rakuten is not just a customer."
+  },
+  {
+   "start": 152.1,
+   "duration": 7.04,
+   "text": "It is a partner, an investor, and the door into one of the richest mobile markets in the world."
+  },
+  {
+   "start": 159.14,
+   "duration": 1.06,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 160.2,
+   "duration": 3.54,
+   "text": "This was episode 13 in the series Space Connectivity Explained."
+  }
+ ]
+}

@@ -1,0 +1,849 @@
+{
+ "video_id": "UIVLAM8XWU8",
+ "title": "[AST official] AST SpaceMobile Founder and CEO Abel Avellan interviewed live at BlueWalker 3 test satellite launch",
+ "url": "https://youtu.be/UIVLAM8XWU8",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 27.0,
+   "text": "Without further ado, I want to introduce you to a very special guest, Abel Avellan, founder,"
+  },
+  {
+   "start": 27.0,
+   "duration": 2.4,
+   "text": "chairman, and CEO of AST SpaceMobile."
+  },
+  {
+   "start": 29.4,
+   "duration": 2.0,
+   "text": "Hey, guys. Thank you, Scott."
+  },
+  {
+   "start": 31.4,
+   "duration": 1.0,
+   "text": "Thank you for joining us."
+  },
+  {
+   "start": 32.4,
+   "duration": 1.0,
+   "text": "Yes."
+  },
+  {
+   "start": 33.4,
+   "duration": 4.0,
+   "text": "You know, this is quite an exciting day for the company, for us, for you personally."
+  },
+  {
+   "start": 37.4,
+   "duration": 1.0,
+   "text": "Yeah."
+  },
+  {
+   "start": 38.4,
+   "duration": 3.0,
+   "text": "Maybe you could start by just taking us back to the beginning of AST."
+  },
+  {
+   "start": 41.4,
+   "duration": 3.0,
+   "text": "How did you come to decide to tackle this problem?"
+  },
+  {
+   "start": 44.4,
+   "duration": 3.0,
+   "text": "Why did you think that direct-to-sell was a good problem for you?"
+  },
+  {
+   "start": 47.4,
+   "duration": 1.0,
+   "text": "How did you find this?"
+  },
+  {
+   "start": 48.4,
+   "duration": 9.0,
+   "text": "Right. Well, as you know, Scott, I've been in communication for 25 years, and this is not my first company."
+  },
+  {
+   "start": 57.4,
+   "duration": 7.0,
+   "text": "And one day, of course, to me, what would happen if everybody can have a phone that works regardless of where you are?"
+  },
+  {
+   "start": 64.4,
+   "duration": 1.0,
+   "text": "Yeah."
+  },
+  {
+   "start": 65.4,
+   "duration": 11.0,
+   "text": "And when that idea came to fruition, I mean, I really started thinking about how we do it, with who we do it."
+  },
+  {
+   "start": 77.4,
+   "duration": 10.0,
+   "text": "And one of the most important things that we thought at the time is it has to work in any phone, every phone, regardless of where it is,"
+  },
+  {
+   "start": 87.4,
+   "duration": 7.0,
+   "text": "or what is the manufacturer, what is the G, if it's 2G, 3G, 4G, 5G."
+  },
+  {
+   "start": 94.4,
+   "duration": 8.0,
+   "text": "And more importantly, it has to be something that does not leave people behind, you know."
+  },
+  {
+   "start": 102.4,
+   "duration": 8.0,
+   "text": "This concept that only people that live in New York, in Miami, in Los Angeles, in San Francisco are the ones that can have 30 megabits into their phone."
+  },
+  {
+   "start": 110.4,
+   "duration": 7.0,
+   "text": "My view, my mission in life, and what we engineer here, we're about to launch now,"
+  },
+  {
+   "start": 117.4,
+   "duration": 4.0,
+   "text": "it is a solution that regardless of where you are, you will have 5G speeds."
+  },
+  {
+   "start": 121.4,
+   "duration": 4.0,
+   "text": "And that's what we're doing. That's what occurred to us."
+  },
+  {
+   "start": 125.4,
+   "duration": 3.0,
+   "text": "And then, of course, I'm not doing this alone."
+  },
+  {
+   "start": 128.4,
+   "duration": 9.0,
+   "text": "I'm doing it with great people like you, and a lot of scientists, and a lot of hard work to get to this."
+  },
+  {
+   "start": 137.4,
+   "duration": 5.0,
+   "text": "Yeah, so building on that, do you mind talking a little bit about kind of how you came to the partners that we're involved in?"
+  },
+  {
+   "start": 142.4,
+   "duration": 4.0,
+   "text": "How we ended up with relationships with over 25 MNOs globally?"
+  },
+  {
+   "start": 146.4,
+   "duration": 3.0,
+   "text": "How do they think about this direct-to-cellphone solution?"
+  },
+  {
+   "start": 149.4,
+   "duration": 3.0,
+   "text": "Well, as you know, this is not my first rodeo."
+  },
+  {
+   "start": 152.4,
+   "duration": 3.0,
+   "text": "And it is obvious that you want to get to 5 billion users."
+  },
+  {
+   "start": 155.4,
+   "duration": 2.0,
+   "text": "You cannot do it by yourself."
+  },
+  {
+   "start": 157.4,
+   "duration": 4.0,
+   "text": "The wireless industry is an industry within 25 companies."
+  },
+  {
+   "start": 161.4,
+   "duration": 2.0,
+   "text": "There's billions of users."
+  },
+  {
+   "start": 163.4,
+   "duration": 9.0,
+   "text": "So on our initial mission always has been we want to have a solution where we can get fast to market,"
+  },
+  {
+   "start": 172.4,
+   "duration": 3.0,
+   "text": "where we will focus on the technology and our IP."
+  },
+  {
+   "start": 175.4,
+   "duration": 9.0,
+   "text": "That requires partners that have a spectrum, that have marketing, that have ability to get to the end user."
+  },
+  {
+   "start": 185.4,
+   "duration": 4.0,
+   "text": "The mobile operator has 5 billion subscribers."
+  },
+  {
+   "start": 189.4,
+   "duration": 3.0,
+   "text": "So our concept was we need to partner with them."
+  },
+  {
+   "start": 192.4,
+   "duration": 2.0,
+   "text": "We need to be an extension of them."
+  },
+  {
+   "start": 194.4,
+   "duration": 2.0,
+   "text": "We don't want to compete with them."
+  },
+  {
+   "start": 196.4,
+   "duration": 2.0,
+   "text": "We want to complement them."
+  },
+  {
+   "start": 198.4,
+   "duration": 4.0,
+   "text": "When you think about that, 90% of the Earth's surface do not have cellular coverage."
+  },
+  {
+   "start": 202.4,
+   "duration": 7.0,
+   "text": "When you think about that, 50% of the world population do not have broadband on their phone."
+  },
+  {
+   "start": 210.4,
+   "duration": 7.0,
+   "text": "There's a community of wonderful companies that invest hundreds of billions of dollars a year to serve that market."
+  },
+  {
+   "start": 217.4,
+   "duration": 3.0,
+   "text": "And it's very complementary."
+  },
+  {
+   "start": 220.4,
+   "duration": 2.0,
+   "text": "So they are our partners."
+  },
+  {
+   "start": 222.4,
+   "duration": 1.0,
+   "text": "They are our customers."
+  },
+  {
+   "start": 223.4,
+   "duration": 1.0,
+   "text": "They are our investors."
+  },
+  {
+   "start": 224.4,
+   "duration": 4.0,
+   "text": "Vodafone is the largest cellular operator outside China."
+  },
+  {
+   "start": 228.4,
+   "duration": 4.0,
+   "text": "It's the largest holder of spectrum globally."
+  },
+  {
+   "start": 232.4,
+   "duration": 3.0,
+   "text": "And they are a founder partner for us."
+  },
+  {
+   "start": 235.4,
+   "duration": 4.0,
+   "text": "So for us, the relationship with Itelco is very symbiotic."
+  },
+  {
+   "start": 239.4,
+   "duration": 4.0,
+   "text": "It's been for a long time."
+  },
+  {
+   "start": 243.4,
+   "duration": 2.0,
+   "text": "I've been in this for 25 years."
+  },
+  {
+   "start": 245.4,
+   "duration": 4.0,
+   "text": "We've truly understood what it takes to work and operate with them."
+  },
+  {
+   "start": 249.4,
+   "duration": 2.0,
+   "text": "And that's how it happened."
+  },
+  {
+   "start": 251.4,
+   "duration": 7.0,
+   "text": "So now we have access to around 2 billion subscribers that we can access through the partnership that we have with Itelco,"
+  },
+  {
+   "start": 258.4,
+   "duration": 2.0,
+   "text": "that we partner with."
+  },
+  {
+   "start": 260.4,
+   "duration": 3.0,
+   "text": "And it has been fantastic, and it's not stopping here."
+  },
+  {
+   "start": 263.4,
+   "duration": 1.0,
+   "text": "Yeah."
+  },
+  {
+   "start": 264.4,
+   "duration": 1.0,
+   "text": "No, for sure."
+  },
+  {
+   "start": 265.4,
+   "duration": 5.0,
+   "text": "You know, one other common question we get, you know, there's a lot of excitement about space, about building over the last decade."
+  },
+  {
+   "start": 270.4,
+   "duration": 1.0,
+   "text": "You know, how do we fit in?"
+  },
+  {
+   "start": 271.4,
+   "duration": 4.0,
+   "text": "How do you look at the other historical space communications companies?"
+  },
+  {
+   "start": 275.4,
+   "duration": 3.0,
+   "text": "You know, how do we fit in that ecosystem, that ecosystem that you helped create?"
+  },
+  {
+   "start": 278.4,
+   "duration": 1.0,
+   "text": "Yeah."
+  },
+  {
+   "start": 279.4,
+   "duration": 8.0,
+   "text": "I think you have to think about it and always relate it back to terrestrial, what people use on the ground today,"
+  },
+  {
+   "start": 287.4,
+   "duration": 3.0,
+   "text": "and then extrapolate how they look in space."
+  },
+  {
+   "start": 290.4,
+   "duration": 9.0,
+   "text": "So you have the fiber people, people that provide a lot of – companies that provide a lot of connectivity into a location."
+  },
+  {
+   "start": 299.4,
+   "duration": 7.0,
+   "text": "That's the equivalent to the companies that provide broadband using an antenna, you know,"
+  },
+  {
+   "start": 306.4,
+   "duration": 4.0,
+   "text": "something where you need to plug into electricity, you need to buy it, you need to install it,"
+  },
+  {
+   "start": 310.4,
+   "duration": 3.0,
+   "text": "you need to make sure there's not a tree in front of it."
+  },
+  {
+   "start": 313.4,
+   "duration": 6.0,
+   "text": "But the good thing about that is that you will get a lot of capacity that you will do in fiber."
+  },
+  {
+   "start": 319.4,
+   "duration": 4.0,
+   "text": "Of course, satellite is not built to compete with fiber, but it's the equivalent of that."
+  },
+  {
+   "start": 323.4,
+   "duration": 5.0,
+   "text": "So you have the Wi-Fi or broadband solutions."
+  },
+  {
+   "start": 328.4,
+   "duration": 6.0,
+   "text": "By the way, that's been going for 25 years, and that's what I did before for a long, long time."
+  },
+  {
+   "start": 334.4,
+   "duration": 3.0,
+   "text": "Then that's one segment of the market."
+  },
+  {
+   "start": 338.4,
+   "duration": 8.0,
+   "text": "Then you have the other segment of the market where you have specialized phones."
+  },
+  {
+   "start": 346.4,
+   "duration": 7.0,
+   "text": "We're connecting a phone into something that is in space."
+  },
+  {
+   "start": 353.4,
+   "duration": 1.0,
+   "text": "It's nothing new."
+  },
+  {
+   "start": 354.4,
+   "duration": 2.0,
+   "text": "It has been going on forever."
+  },
+  {
+   "start": 356.4,
+   "duration": 9.0,
+   "text": "But, of course, an ugly, bulky phone that nobody wants to carry unless that is an absolute necessity."
+  },
+  {
+   "start": 365.4,
+   "duration": 3.0,
+   "text": "I have one, but I only have one or two of them."
+  },
+  {
+   "start": 368.4,
+   "duration": 8.0,
+   "text": "But that's that market that obviously has saved lives and has fit the purpose."
+  },
+  {
+   "start": 376.4,
+   "duration": 2.0,
+   "text": "And then you have us."
+  },
+  {
+   "start": 378.4,
+   "duration": 6.0,
+   "text": "And within us, you're going to see a shape in how the market works."
+  },
+  {
+   "start": 385.4,
+   "duration": 16.0,
+   "text": "And with us, we're the only one that is designed from the get-go through IP, through our bottom-up design of a system,"
+  },
+  {
+   "start": 401.4,
+   "duration": 3.0,
+   "text": "which is to provide broadband regardless of where you are."
+  },
+  {
+   "start": 405.4,
+   "duration": 9.0,
+   "text": "I always have been coming from emerging markets and grew up in places where connectivity is no good."
+  },
+  {
+   "start": 414.4,
+   "duration": 6.0,
+   "text": "I remember the first time that I had my phone, a rotary phone, and how that changed my life."
+  },
+  {
+   "start": 420.4,
+   "duration": 10.0,
+   "text": "So I am a big believer that nobody needs to be a secondary or a second type of citizen because of where they live or work."
+  },
+  {
+   "start": 430.4,
+   "duration": 5.0,
+   "text": "So our mission, our differentiation, and that's where size matters."
+  },
+  {
+   "start": 435.4,
+   "duration": 2.0,
+   "text": "That's where the IP matters."
+  },
+  {
+   "start": 437.4,
+   "duration": 3.0,
+   "text": "That's where the technology matters."
+  },
+  {
+   "start": 440.4,
+   "duration": 5.0,
+   "text": "We will be providing 5G, 4G speeds no matter where."
+  },
+  {
+   "start": 445.4,
+   "duration": 3.0,
+   "text": "And we will do that everywhere."
+  },
+  {
+   "start": 448.4,
+   "duration": 7.0,
+   "text": "We will fill the gaps in 90% of the Earth that do not have cellular broadband."
+  },
+  {
+   "start": 455.4,
+   "duration": 3.0,
+   "text": "We will connect people that will be connected for the first time."
+  },
+  {
+   "start": 458.4,
+   "duration": 1.0,
+   "text": "And that's us."
+  },
+  {
+   "start": 459.4,
+   "duration": 1.0,
+   "text": "That's what we're doing."
+  },
+  {
+   "start": 460.4,
+   "duration": 3.0,
+   "text": "We're super excited to be launching BlueWalker 3 today."
+  },
+  {
+   "start": 463.4,
+   "duration": 2.0,
+   "text": "It is long coming for us."
+  },
+  {
+   "start": 465.4,
+   "duration": 6.0,
+   "text": "It is the implementation of our patents, IPs, and the technology that we have developed."
+  },
+  {
+   "start": 471.4,
+   "duration": 2.0,
+   "text": "And again, we're doing it together with the telcos."
+  },
+  {
+   "start": 473.4,
+   "duration": 1.0,
+   "text": "Yeah."
+  },
+  {
+   "start": 474.4,
+   "duration": 4.0,
+   "text": "Now, with our last couple of minutes, it would be great to talk a little bit more about the satellite on the launch pad back here."
+  },
+  {
+   "start": 478.4,
+   "duration": 5.0,
+   "text": "So tell us a little bit more about why BlueWalker 3 matters at this stage for us."
+  },
+  {
+   "start": 483.4,
+   "duration": 1.0,
+   "text": "How did you build it?"
+  },
+  {
+   "start": 484.4,
+   "duration": 1.0,
+   "text": "How long did it take?"
+  },
+  {
+   "start": 485.4,
+   "duration": 1.0,
+   "text": "Yeah."
+  },
+  {
+   "start": 486.4,
+   "duration": 5.0,
+   "text": "Well, BlueWalker 3 is the end of the R&D process."
+  },
+  {
+   "start": 491.4,
+   "duration": 9.0,
+   "text": "It has thousands of learnings of how to build a large structure that's deployed in space"
+  },
+  {
+   "start": 500.4,
+   "duration": 4.0,
+   "text": "and that is designed to connect directly to a handset."
+  },
+  {
+   "start": 504.4,
+   "duration": 3.0,
+   "text": "So building a structure of this kind never has been done."
+  },
+  {
+   "start": 507.4,
+   "duration": 11.0,
+   "text": "So this is a one and a half ton satellite with a large array that needs to stay in orbit moving at a speed faster than a bullet."
+  },
+  {
+   "start": 518.4,
+   "duration": 5.0,
+   "text": "And it has to be pointing in a certain way that the phones can receive the signal"
+  },
+  {
+   "start": 523.4,
+   "duration": 5.0,
+   "text": "and at the same time implement a lot of the IPs that we have,"
+  },
+  {
+   "start": 528.4,
+   "duration": 5.0,
+   "text": "which are the fixes that you need to do in order to allow any phone without any modification,"
+  },
+  {
+   "start": 533.4,
+   "duration": 3.0,
+   "text": "without any built-in insight to work."
+  },
+  {
+   "start": 536.4,
+   "duration": 3.0,
+   "text": "So that, of course, is extremely important for us."
+  },
+  {
+   "start": 539.4,
+   "duration": 2.0,
+   "text": "We are in the middle already."
+  },
+  {
+   "start": 541.4,
+   "duration": 2.0,
+   "text": "We're constructing the next five satellites."
+  },
+  {
+   "start": 543.4,
+   "duration": 2.0,
+   "text": "We're going to be launching them next year."
+  },
+  {
+   "start": 545.4,
+   "duration": 5.0,
+   "text": "We're also industrializing the technology with Site 2 in Texas,"
+  },
+  {
+   "start": 550.4,
+   "duration": 4.0,
+   "text": "where we will be ramping up to six satellites per month."
+  },
+  {
+   "start": 554.4,
+   "duration": 7.0,
+   "text": "And we're very hopeful that BlueWalker 3 is the beginning of us changing the world for better for a little bit."
+  },
+  {
+   "start": 561.4,
+   "duration": 2.0,
+   "text": "That's what is important."
+  },
+  {
+   "start": 563.4,
+   "duration": 1.0,
+   "text": "It's a great night."
+  },
+  {
+   "start": 564.4,
+   "duration": 3.0,
+   "text": "There's a lot of people here, very grateful for that."
+  },
+  {
+   "start": 567.4,
+   "duration": 4.0,
+   "text": "And we will launch it soon, hopefully."
+  },
+  {
+   "start": 571.4,
+   "duration": 1.0,
+   "text": "Absolutely."
+  },
+  {
+   "start": 572.4,
+   "duration": 1.0,
+   "text": "And that's our last question for you."
+  },
+  {
+   "start": 573.4,
+   "duration": 2.0,
+   "text": "We're getting a lot of audience feedback right now."
+  },
+  {
+   "start": 575.4,
+   "duration": 2.0,
+   "text": "So what is going to happen next?"
+  },
+  {
+   "start": 577.4,
+   "duration": 1.0,
+   "text": "What should we expect next?"
+  },
+  {
+   "start": 578.4,
+   "duration": 1.0,
+   "text": "Obviously, we're going to launch."
+  },
+  {
+   "start": 579.4,
+   "duration": 6.0,
+   "text": "We're going to touch the satellite, connect to the satellite, do health and wellness checks we've talked about over the next two months."
+  },
+  {
+   "start": 585.4,
+   "duration": 3.0,
+   "text": "We're going to unfold the satellite, configure the satellite."
+  },
+  {
+   "start": 588.4,
+   "duration": 2.0,
+   "text": "What does this launch campaign look like?"
+  },
+  {
+   "start": 590.4,
+   "duration": 1.0,
+   "text": "What should people look for?"
+  },
+  {
+   "start": 591.4,
+   "duration": 5.0,
+   "text": "Well, what will happen tonight when the launch is a go, hopefully in a few minutes,"
+  },
+  {
+   "start": 596.4,
+   "duration": 8.0,
+   "text": "we will go up for approximately 45 minutes, and they will be injected to the orbit where we will be located."
+  },
+  {
+   "start": 604.4,
+   "duration": 6.0,
+   "text": "That orbit is designed to be high enough that you are on a low-gravity environment,"
+  },
+  {
+   "start": 610.4,
+   "duration": 4.0,
+   "text": "but low enough that you can connect directly to the cell phones because of the size of the array."
+  },
+  {
+   "start": 614.4,
+   "duration": 9.0,
+   "text": "So tonight, after the first 45 minutes, we will get to the orbit where we are expecting to get."
+  },
+  {
+   "start": 623.4,
+   "duration": 6.0,
+   "text": "Immediately when we launch, my team, myself, we had a bus here that is taken back to the control room,"
+  },
+  {
+   "start": 629.4,
+   "duration": 4.0,
+   "text": "basically to make sure that we get into where we need to be."
+  },
+  {
+   "start": 633.4,
+   "duration": 7.0,
+   "text": "There will be weeks of testing the satellite, observing how it got to orbit,"
+  },
+  {
+   "start": 640.4,
+   "duration": 6.0,
+   "text": "doing some slow maneuvers to check it, and then over the several weeks,"
+  },
+  {
+   "start": 646.4,
+   "duration": 6.0,
+   "text": "we will plan at the right temperature and the right time when we will deploy."
+  },
+  {
+   "start": 652.4,
+   "duration": 7.0,
+   "text": "After deploying, we have a frequency allocation."
+  },
+  {
+   "start": 659.4,
+   "duration": 7.0,
+   "text": "The FCC has given us experimental license in the United States to do testing."
+  },
+  {
+   "start": 666.4,
+   "duration": 6.0,
+   "text": "We have two sites in Texas, two sites in Hawaii."
+  },
+  {
+   "start": 672.4,
+   "duration": 4.0,
+   "text": "Also, we have sites in the ocean, but we also have sites in every continent"
+  },
+  {
+   "start": 676.4,
+   "duration": 7.0,
+   "text": "where we have gotten a spectrum in partnership with our network operators to basically test the technology,"
+  },
+  {
+   "start": 683.4,
+   "duration": 3.0,
+   "text": "and that will be a long process of around six months."
+  },
+  {
+   "start": 686.4,
+   "duration": 6.0,
+   "text": "But in the next few weeks, four to six weeks, we will be gearing up to that,"
+  },
+  {
+   "start": 692.4,
+   "duration": 3.0,
+   "text": "and then we will be deploying people all around the globe doing testing."
+  },
+  {
+   "start": 695.4,
+   "duration": 2.0,
+   "text": "It's super, super exciting."
+  },
+  {
+   "start": 697.4,
+   "duration": 1.0,
+   "text": "It's amazing."
+  },
+  {
+   "start": 698.4,
+   "duration": 1.0,
+   "text": "Super exciting."
+  },
+  {
+   "start": 699.4,
+   "duration": 7.0,
+   "text": "Again, our view and our plan is not an SOS, super limited."
+  },
+  {
+   "start": 706.4,
+   "duration": 4.0,
+   "text": "We want everybody to be able to get broadband regardless of where they live or work."
+  },
+  {
+   "start": 710.4,
+   "duration": 3.0,
+   "text": "It's an impressive mission, one I'm really proud to be a part of,"
+  },
+  {
+   "start": 713.4,
+   "duration": 1.0,
+   "text": "so thank you so much, Abel."
+  },
+  {
+   "start": 714.4,
+   "duration": 1.0,
+   "text": "Thank you, Scott."
+  },
+  {
+   "start": 715.4,
+   "duration": 1.0,
+   "text": "I'll let you get back to it."
+  },
+  {
+   "start": 716.4,
+   "duration": 1.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 722.4,
+   "duration": 1.0,
+   "text": "Thank you."
+  }
+ ]
+}

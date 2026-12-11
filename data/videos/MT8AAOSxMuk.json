@@ -1,0 +1,534 @@
+{
+ "video_id": "MT8AAOSxMuk",
+ "title": "[AST official] How Vodafone and AST SpaceMobile plan to connect for a better future",
+ "url": "https://youtu.be/MT8AAOSxMuk",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 6.0,
+   "text": "Vem är AST SpaceMobile?"
+  },
+  {
+   "start": 6.0,
+   "duration": 8.0,
+   "text": "Den stora innovationen med AST SpaceMobile är att din telefon automatiskt uppfattar satellitet."
+  },
+  {
+   "start": 14.0,
+   "duration": 5.0,
+   "text": "Din telefon kommer automatiskt att kopplas till satellitet och du kommer att bli kopplad till internet."
+  },
+  {
+   "start": 19.0,
+   "duration": 3.0,
+   "text": "Du kan browsera, du kan göra telefonkallar."
+  },
+  {
+   "start": 22.0,
+   "duration": 6.0,
+   "text": "Det är en stor service för våra kunder och vi tror på den teknologiska möjligheten."
+  },
+  {
+   "start": 29.0,
+   "duration": 4.0,
+   "text": "Vem är Johan Weiberg?"
+  },
+  {
+   "start": 33.0,
+   "duration": 5.0,
+   "text": "Jag heter Johan Weiberg. Jag är chef teknologiförvaltare för Vodafone."
+  },
+  {
+   "start": 38.0,
+   "duration": 7.0,
+   "text": "Det betyder att jag är ansvarig för alla aspekter av Vodafones nätverk, IT och digitala system."
+  },
+  {
+   "start": 45.0,
+   "duration": 5.0,
+   "text": "Vår mål som företag är att kopplas till en bättre framtid."
+  },
+  {
+   "start": 50.0,
+   "duration": 5.0,
+   "text": "Vi vill verkligen få till en inklusive och hållbar digital samhälle."
+  },
+  {
+   "start": 55.0,
+   "duration": 7.0,
+   "text": "Vi är den största mobila och fixa nätverksförvaltaren i Europa och en av de största även i Afrika."
+  },
+  {
+   "start": 62.0,
+   "duration": 11.0,
+   "text": "Vi har fler än 300 miljoner mobila abonnemang, 28 miljoner fixa broadband-kunder, 22 miljoner tv-kunder"
+  },
+  {
+   "start": 73.0,
+   "duration": 5.0,
+   "text": "och runt 140 miljoner IoT-apparater som vi stödjer världsvis."
+  },
+  {
+   "start": 78.0,
+   "duration": 4.0,
+   "text": "Vi har byggt mobila nätverk i nästan 30 år nu."
+  },
+  {
+   "start": 82.0,
+   "duration": 9.0,
+   "text": "Det är svårt jobb. Vi har nästan 200 000 tower runt om i världen där vi har basstationer."
+  },
+  {
+   "start": 91.0,
+   "duration": 5.0,
+   "text": "Så det kan vara svårt, bara i normala städer och i rullare områden."
+  },
+  {
+   "start": 96.0,
+   "duration": 4.0,
+   "text": "Men när man går för långt ut har man fjärtor, fjärtor."
+  },
+  {
+   "start": 100.0,
+   "duration": 5.0,
+   "text": "Det finns ingen elektricitet där. Det finns ingen sätt att få ut kraft där."
+  },
+  {
+   "start": 105.0,
+   "duration": 2.0,
+   "text": "Man kan inte gå upp på en fjärta."
+  },
+  {
+   "start": 107.0,
+   "duration": 4.0,
+   "text": "Så det är väldigt svårt att bygga en mobil nätverk överallt."
+  },
+  {
+   "start": 113.0,
+   "duration": 5.0,
+   "text": "Vi började prata med AST Spacemobile i mitten av 2018."
+  },
+  {
+   "start": 118.0,
+   "duration": 5.0,
+   "text": "Det var min R&D-team som började arbeta med ASTs CEO"
+  },
+  {
+   "start": 123.0,
+   "duration": 5.0,
+   "text": "och med några av de riktigt briljanta människorna i AST."
+  },
+  {
+   "start": 128.0,
+   "duration": 6.0,
+   "text": "Det var en diskussion om om det skulle vara möjligt att bygga en satellit som kunde"
+  },
+  {
+   "start": 134.0,
+   "duration": 2.0,
+   "text": "kopplas direkt till människors telefoner."
+  },
+  {
+   "start": 136.0,
+   "duration": 5.0,
+   "text": "Vi har ganska många skillade ingenjörer som vet vad som fungerar och vad som inte fungerar."
+  },
+  {
+   "start": 141.0,
+   "duration": 4.0,
+   "text": "Vi har också varit en del av att standardisera teknologin under många år."
+  },
+  {
+   "start": 145.0,
+   "duration": 3.0,
+   "text": "Det var flera möten mellan AST och Vodafone."
+  },
+  {
+   "start": 148.0,
+   "duration": 6.0,
+   "text": "Vi diskusserade tekniska lösningar, vilka av de utmaningarna, hur de skulle överkommas etc."
+  },
+  {
+   "start": 154.0,
+   "duration": 3.0,
+   "text": "Vi tittade på simulationer och kalkylationer."
+  },
+  {
+   "start": 157.0,
+   "duration": 5.0,
+   "text": "Vi gjorde våra egna jämförelser för att bli förvånade att det skulle fungera."
+  },
+  {
+   "start": 162.0,
+   "duration": 4.0,
+   "text": "Vi kom ganska snabbt till beslutet att vi verkligen tror på det."
+  },
+  {
+   "start": 166.0,
+   "duration": 4.0,
+   "text": "Vi tror att det är en bra idé och att det är väldigt realistiskt att det kan lyckas."
+  },
+  {
+   "start": 171.0,
+   "duration": 4.0,
+   "text": "Därför bestämde vi oss för att investera i AST Spacemobile."
+  },
+  {
+   "start": 177.0,
+   "duration": 4.0,
+   "text": "Det som verkligen motiverade oss var att vi trodde att det skulle vara en bra"
+  },
+  {
+   "start": 181.0,
+   "duration": 2.0,
+   "text": "komplementarbete för våra kunder."
+  },
+  {
+   "start": 183.0,
+   "duration": 4.0,
+   "text": "Vi har gränsbaserade jämförelser men vi har inte upprätthet."
+  },
+  {
+   "start": 187.0,
+   "duration": 4.0,
+   "text": "Med att tillägga satellitupprätthet från AST Spacemobile"
+  },
+  {
+   "start": 191.0,
+   "duration": 4.0,
+   "text": "så kommer vi att ha upprätthet överallt vi opererar."
+  },
+  {
+   "start": 195.0,
+   "duration": 5.0,
+   "text": "Idag finns det en basstation på varje torn som handlar om kommunikationen"
+  },
+  {
+   "start": 200.0,
+   "duration": 2.0,
+   "text": "med din smartphone."
+  },
+  {
+   "start": 202.0,
+   "duration": 4.0,
+   "text": "AST Spacemobile släpper basstationen i halv."
+  },
+  {
+   "start": 206.0,
+   "duration": 3.0,
+   "text": "De tar den högsta delen som talar till din smartphone"
+  },
+  {
+   "start": 209.0,
+   "duration": 3.0,
+   "text": "och flyttar den upp och sätter den i satellit."
+  },
+  {
+   "start": 212.0,
+   "duration": 2.0,
+   "text": "Och den delen talar till din smartphone."
+  },
+  {
+   "start": 214.0,
+   "duration": 4.0,
+   "text": "Och den halva delen av basstationen talar ner till grunden"
+  },
+  {
+   "start": 218.0,
+   "duration": 2.0,
+   "text": "till den halva som är kvar här."
+  },
+  {
+   "start": 220.0,
+   "duration": 3.0,
+   "text": "Några av de briljanta innovationerna och patenterna"
+  },
+  {
+   "start": 223.0,
+   "duration": 2.0,
+   "text": "kommer från hur du gör det för att flytta upp."
+  },
+  {
+   "start": 225.0,
+   "duration": 3.0,
+   "text": "Och det är därför jag tror att det kommer att fungera så bra."
+  },
+  {
+   "start": 228.0,
+   "duration": 4.0,
+   "text": "Och det är en väldigt enkel och effektiv lösning till ett problem."
+  },
+  {
+   "start": 232.0,
+   "duration": 3.0,
+   "text": "Vi ser många olika företag som nu försöker"
+  },
+  {
+   "start": 235.0,
+   "duration": 5.0,
+   "text": "lajta nya gränsbaserade jämförelser."
+  },
+  {
+   "start": 240.0,
+   "duration": 3.0,
+   "text": "Jag tror att det unika i partnerskapet här"
+  },
+  {
+   "start": 243.0,
+   "duration": 3.0,
+   "text": "och det unika i vad AST gör"
+  },
+  {
+   "start": 246.0,
+   "duration": 2.0,
+   "text": "är att det är den enda tekniska lösningen"
+  },
+  {
+   "start": 248.0,
+   "duration": 3.0,
+   "text": "där du faktiskt kan använda din existerande lösning."
+  },
+  {
+   "start": 251.0,
+   "duration": 3.0,
+   "text": "Alla andra gränsbaserade jämförelser"
+  },
+  {
+   "start": 254.0,
+   "duration": 4.0,
+   "text": "är baserade på nya typer av lösningar, nya typer av telefoner"
+  },
+  {
+   "start": 258.0,
+   "duration": 3.0,
+   "text": "och det förlorar verkligen upptäckten och kostnaden."
+  },
+  {
+   "start": 261.0,
+   "duration": 3.0,
+   "text": "Nu är de bra, de är komplementära servicer"
+  },
+  {
+   "start": 264.0,
+   "duration": 4.0,
+   "text": "men det här är verkligen det främsta från det jag ser."
+  },
+  {
+   "start": 270.0,
+   "duration": 4.0,
+   "text": "Några av värdena som Vodafone tar till AST är"
+  },
+  {
+   "start": 274.0,
+   "duration": 5.0,
+   "text": "att vi har byggt och opererat mobilnätverk i 30 år."
+  },
+  {
+   "start": 279.0,
+   "duration": 3.0,
+   "text": "Och vi har väldigt starka förhållanden med"
+  },
+  {
+   "start": 282.0,
+   "duration": 3.0,
+   "text": "viktiga partners och vändare i den här industrin"
+  },
+  {
+   "start": 285.0,
+   "duration": 3.0,
+   "text": "som är väldigt viktiga för AST"
+  },
+  {
+   "start": 288.0,
+   "duration": 3.0,
+   "text": "i att bygga och designa lösningen."
+  },
+  {
+   "start": 291.0,
+   "duration": 3.0,
+   "text": "Vi har också opereringar på grunden i de här länderna."
+  },
+  {
+   "start": 294.0,
+   "duration": 5.0,
+   "text": "Och det finns också regleringar som måste handlas"
+  },
+  {
+   "start": 299.0,
+   "duration": 4.0,
+   "text": "och gränsbaserade stationer som måste vara på plats etc."
+  },
+  {
+   "start": 303.0,
+   "duration": 2.0,
+   "text": "Vi har haft erfarenhet av att handla allt det här"
+  },
+  {
+   "start": 305.0,
+   "duration": 2.0,
+   "text": "i många år i många länder."
+  },
+  {
+   "start": 307.0,
+   "duration": 2.0,
+   "text": "Så jag tror att det är en bra partnerskap."
+  },
+  {
+   "start": 309.0,
+   "duration": 4.0,
+   "text": "Vi vill ge så enkel och smidig erfarenhet som möjligt"
+  },
+  {
+   "start": 313.0,
+   "duration": 3.0,
+   "text": "till våra kunder så att vi gör det tillgängligt"
+  },
+  {
+   "start": 316.0,
+   "duration": 2.0,
+   "text": "som en del av deras plan."
+  },
+  {
+   "start": 318.0,
+   "duration": 4.0,
+   "text": "Så snart de flyttar ut på grunden"
+  },
+  {
+   "start": 322.0,
+   "duration": 3.0,
+   "text": "så förändras automatiskt deras koppling till att jobba"
+  },
+  {
+   "start": 325.0,
+   "duration": 3.0,
+   "text": "genom AST, Spacemobilsatelliten."
+  },
+  {
+   "start": 328.0,
+   "duration": 3.0,
+   "text": "Du som kund fortsätter att kommunicera"
+  },
+  {
+   "start": 331.0,
+   "duration": 3.0,
+   "text": "utan ens att du har gjort den förändringen."
+  },
+  {
+   "start": 334.0,
+   "duration": 4.0,
+   "text": "Det finns två bra saker som du kan göra med AST, Spacemobilen."
+  },
+  {
+   "start": 338.0,
+   "duration": 3.0,
+   "text": "Först och främst så kommer vi aldrig att ha"
+  },
+  {
+   "start": 341.0,
+   "duration": 2.0,
+   "text": "tillgänglighet från hela jorden"
+  },
+  {
+   "start": 343.0,
+   "duration": 2.0,
+   "text": "när vi bygger mobilnätverk idag."
+  },
+  {
+   "start": 345.0,
+   "duration": 1.0,
+   "text": "Det är bara inte möjligt."
+  },
+  {
+   "start": 346.0,
+   "duration": 3.0,
+   "text": "Det är för dyrt och du kan inte ge tillgänglighet"
+  },
+  {
+   "start": 349.0,
+   "duration": 2.0,
+   "text": "i en flygplan eller när du är ute på sjön."
+  },
+  {
+   "start": 351.0,
+   "duration": 3.0,
+   "text": "Genom att använda satelliter kan vi faktiskt"
+  },
+  {
+   "start": 354.0,
+   "duration": 3.0,
+   "text": "ge konnektivitet var du är på den här planeten."
+  },
+  {
+   "start": 357.0,
+   "duration": 2.0,
+   "text": "Din vanliga, normala telefon"
+  },
+  {
+   "start": 359.0,
+   "duration": 3.0,
+   "text": "kan inte ha konnektivitet var du är."
+  },
+  {
+   "start": 362.0,
+   "duration": 3.0,
+   "text": "Det andra är att det finns så många människor idag"
+  },
+  {
+   "start": 365.0,
+   "duration": 3.0,
+   "text": "som inte har konnektivitet där de bor."
+  },
+  {
+   "start": 368.0,
+   "duration": 3.0,
+   "text": "Bara i Afrika är det förväntat"
+  },
+  {
+   "start": 371.0,
+   "duration": 3.0,
+   "text": "att 375 miljoner unga afrikanskar"
+  },
+  {
+   "start": 374.0,
+   "duration": 2.0,
+   "text": "kommer tillbaka till arbetsmarknaden vid 2030."
+  },
+  {
+   "start": 376.0,
+   "duration": 2.0,
+   "text": "Och de kommer att behöva skillnaderna för att"
+  },
+  {
+   "start": 378.0,
+   "duration": 2.0,
+   "text": "utvecklas i digital ekonomi."
+  },
+  {
+   "start": 380.0,
+   "duration": 2.0,
+   "text": "Inte alla av dem har konnektivitet"
+  },
+  {
+   "start": 382.0,
+   "duration": 1.0,
+   "text": "där de bor idag."
+  },
+  {
+   "start": 383.0,
+   "duration": 3.0,
+   "text": "Om vi inte hade AST, Spacemobilteknikens"
+  },
+  {
+   "start": 386.0,
+   "duration": 2.0,
+   "text": "lösning så tror jag att"
+  },
+  {
+   "start": 388.0,
+   "duration": 3.0,
+   "text": "alternativet är att det inte finns konnektivitet."
+  }
+ ]
+}

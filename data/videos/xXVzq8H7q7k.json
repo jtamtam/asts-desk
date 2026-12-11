@@ -1,0 +1,214 @@
+{
+ "video_id": "xXVzq8H7q7k",
+ "title": "[AST SpaceMobile Podcast] How it works | AST SpaceMobile Explained (Episode 4)",
+ "url": "https://youtu.be/xXVzq8H7q7k",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 5.44,
+   "text": "This is episode 4 in the series AST SpaceMobile Explained. How it works."
+  },
+  {
+   "start": 5.44,
+   "duration": 5.52,
+   "text": "How does a satellite connect to an ordinary phone? Let's follow one phone call, step by step."
+  },
+  {
+   "start": 10.96,
+   "duration": 6.56,
+   "text": "Step 1. Your phone. You are standing outside, away from any tower. Your phone looks for a signal,"
+  },
+  {
+   "start": 17.52,
+   "duration": 6.32,
+   "text": "as it always does, and finds one. It does not know or care that this signal comes from space."
+  },
+  {
+   "start": 23.84,
+   "duration": 5.2,
+   "text": "It uses the same 4G or 5G technology it uses everywhere. Nothing changes on the phone."
+  },
+  {
+   "start": 30.0,
+   "duration": 5.12,
+   "text": "Step 2. The satellite. A few hundred kilometers above you, in low Earth orbit,"
+  },
+  {
+   "start": 35.12,
+   "duration": 5.44,
+   "text": "a Bluebird satellite is passing overhead. It carries a huge flat antenna, called a phased"
+  },
+  {
+   "start": 40.56,
+   "duration": 5.68,
+   "text": "array. This antenna is made of many small elements working together, and it can form beams and steer"
+  },
+  {
+   "start": 46.24,
+   "duration": 5.84,
+   "text": "them electronically, with no moving parts. Each beam covers a patch of ground, called a cell,"
+  },
+  {
+   "start": 52.08,
+   "duration": 5.12,
+   "text": "just like a tower covers a cell. The company says a single satellite can create over 2,000 of them."
+  },
+  {
+   "start": 58.16,
+   "duration": 6.72,
+   "text": "Step 3. The gateway. The satellite does not hold your call. It passes the signal down to a gateway,"
+  },
+  {
+   "start": 64.88,
+   "duration": 5.04,
+   "text": "a ground station on Earth connected to your carrier's network. AT&T, for example, designs"
+  },
+  {
+   "start": 69.92,
+   "duration": 5.28,
+   "text": "and builds gateways for its service. The company says it has nearly 50 gateways in various stages"
+  },
+  {
+   "start": 75.2,
+   "duration": 6.88,
+   "text": "of installation and completion around the world. Step 4. Your carrier. From the gateway, the signal"
+  },
+  {
+   "start": 82.08,
+   "duration": 4.4,
+   "text": "enters your carrier's core network, the same system that handles calls and data on the ground."
+  },
+  {
+   "start": 87.2,
+   "duration": 5.76,
+   "text": "From there, your call connects to the other person, or to the internet as normal. Your number,"
+  },
+  {
+   "start": 92.96,
+   "duration": 5.76,
+   "text": "your plan, and your bill stay with your carrier. The reverse trip works the same way. Data goes"
+  },
+  {
+   "start": 98.72,
+   "duration": 4.48,
+   "text": "from the carrier's core, to the gateway, up to the satellite, and down to your phone."
+  },
+  {
+   "start": 104.16,
+   "duration": 5.52,
+   "text": "Two things make this hard. The first is distance. Your phone transmits at less than a quarter of a"
+  },
+  {
+   "start": 109.68,
+   "duration": 5.36,
+   "text": "watt, and the satellite is hundreds of kilometers away. The satellite's big antenna is what makes"
+  },
+  {
+   "start": 115.04,
+   "duration": 6.96,
+   "text": "that link possible. The second is speed. A low-orbit satellite moves at around 27,000 kilometers an"
+  },
+  {
+   "start": 122.0,
+   "duration": 5.36,
+   "text": "hour, so a single satellite is only overhead for minutes. As one moves out of view, the connection"
+  },
+  {
+   "start": 127.36,
+   "duration": 4.56,
+   "text": "has to hand off to the next one, and the software has to compensate for the speed of the satellite"
+  },
+  {
+   "start": 131.92,
+   "duration": 5.84,
+   "text": "without dropping your call. What spectrum does it use? Mainly the carrier's own licensed cellular"
+  },
+  {
+   "start": 137.76,
+   "duration": 5.2,
+   "text": "spectrum, in the low bands that standard phones already support. In the United States, the FCC"
+  },
+  {
+   "start": 142.96,
+   "duration": 4.56,
+   "text": "has a framework called Supplemental Coverage from Space, which allows carriers to extend their"
+  },
+  {
+   "start": 147.52,
+   "duration": 6.08,
+   "text": "licensed spectrum to satellites. There is a catch. In the early phase, coverage will come and go,"
+  },
+  {
+   "start": 153.6,
+   "duration": 4.4,
+   "text": "because there are not yet enough satellites for one to always be overhead. The company says it"
+  },
+  {
+   "start": 158.0,
+   "duration": 5.6,
+   "text": "needs around 90 satellites for continuous service. As the constellation grows, the gaps between passes"
+  },
+  {
+   "start": 163.6,
+   "duration": 6.32,
+   "text": "shrink. Here are three details that complete the picture. First, delay. A satellite in low-earth"
+  },
+  {
+   "start": 169.92,
+   "duration": 5.12,
+   "text": "orbit is a few hundred kilometers away, while older communication satellites sit in geostationary"
+  },
+  {
+   "start": 175.04,
+   "duration": 6.0,
+   "text": "orbit about 36,000 kilometers up. That difference means much shorter delays, which is why a voice"
+  },
+  {
+   "start": 181.04,
+   "duration": 7.2,
+   "text": "or video call over a low-orbit satellite can feel natural instead of laggy. Second, voice. In mid-2025,"
+  },
+  {
+   "start": 188.24,
+   "duration": 5.12,
+   "text": "the company reported the first native voice over LTE calls through its satellites, on both AT&T"
+  },
+  {
+   "start": 193.36,
+   "duration": 6.48,
+   "text": "and Verizon Core networks, which is the same kind of call you make on the ground. Third, reuse. Because"
+  },
+  {
+   "start": 199.84,
+   "duration": 4.4,
+   "text": "each beam covers a small patch, the same radio frequencies can be used again in other cells of"
+  },
+  {
+   "start": 204.24,
+   "duration": 5.44,
+   "text": "the same satellite, the way a ground network reuses frequencies from tower to tower. That is how one"
+  },
+  {
+   "start": 209.68,
+   "duration": 5.28,
+   "text": "satellite can serve many users at once, and why a larger antenna with narrower beams matters so much."
+  },
+  {
+   "start": 215.68,
+   "duration": 7.6,
+   "text": "So the chain is phone, satellite, gateway, carrier, internet. The innovation is in the second link,"
+  },
+  {
+   "start": 223.28,
+   "duration": 5.2,
+   "text": "a satellite built to hear a normal phone. Thanks for watching. This was Episode 4 in the series"
+  },
+  {
+   "start": 228.48,
+   "duration": 1.84,
+   "text": "AST Space Mobile Explained."
+  }
+ ]
+}

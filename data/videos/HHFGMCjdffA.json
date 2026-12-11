@@ -1,0 +1,424 @@
+{
+ "video_id": "HHFGMCjdffA",
+ "title": "[AST SpaceMobile Podcast] What comes next: smarter satellites | AST SpaceMobile Explained (Episode 29)",
+ "url": "https://youtu.be/HHFGMCjdffA",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.7,
+   "text": "This is Episode 29 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.7,
+   "duration": 3.0,
+   "text": "What comes next? Smarter Satellites."
+  },
+  {
+   "start": 7.7,
+   "duration": 2.2,
+   "text": "So far we have talked about big antennas,"
+  },
+  {
+   "start": 9.9,
+   "duration": 3.4,
+   "text": "but the next chapter for AST is not only about getting bigger,"
+  },
+  {
+   "start": 13.3,
+   "duration": 1.8,
+   "text": "it is about getting smarter."
+  },
+  {
+   "start": 15.1,
+   "duration": 2.8,
+   "text": "Let's look at what is planned and what it could mean."
+  },
+  {
+   "start": 17.9,
+   "duration": 2.1,
+   "text": "First, where things stand."
+  },
+  {
+   "start": 20.0,
+   "duration": 3.9,
+   "text": "The first generation satellites have arrays of about 693 square feet"
+  },
+  {
+   "start": 23.9,
+   "duration": 4.8,
+   "text": "and have shown peak speeds of nearly 100 megabits per second to an unmodified phone."
+  },
+  {
+   "start": 28.8,
+   "duration": 3.8,
+   "text": "The next generation design has an array of about 2,400 square feet"
+  },
+  {
+   "start": 32.6,
+   "duration": 2.6,
+   "text": "and targets peak speeds of around 200."
+  },
+  {
+   "start": 35.2,
+   "duration": 2.5,
+   "text": "Peak is not typical, but the direction is clear."
+  },
+  {
+   "start": 37.7,
+   "duration": 2.0,
+   "text": "More capacity per satellite."
+  },
+  {
+   "start": 39.7,
+   "duration": 2.1,
+   "text": "The key ingredient is a chip."
+  },
+  {
+   "start": 41.8,
+   "duration": 3.3,
+   "text": "AST designed its own, called the AST5000."
+  },
+  {
+   "start": 45.1,
+   "duration": 3.7,
+   "text": "It is built to process cellular signals in orbit in real time."
+  },
+  {
+   "start": 48.8,
+   "duration": 3.9,
+   "text": "The company says it supports up to 10 gigahertz of processing bandwidth per satellite"
+  },
+  {
+   "start": 52.7,
+   "duration": 1.9,
+   "text": "and around 2,000 coverage cells"
+  },
+  {
+   "start": 54.6,
+   "duration": 3.5,
+   "text": "and describes about 10 times the throughput of the first generation."
+  },
+  {
+   "start": 58.3,
+   "duration": 1.5,
+   "text": "Why make a custom chip?"
+  },
+  {
+   "start": 59.8,
+   "duration": 2.3,
+   "text": "Because a satellite that serves thousands of cells at once"
+  },
+  {
+   "start": 62.1,
+   "duration": 2.7,
+   "text": "cannot send everything down to the ground to be sorted out."
+  },
+  {
+   "start": 64.8,
+   "duration": 2.0,
+   "text": "It has to think on board."
+  },
+  {
+   "start": 66.8,
+   "duration": 2.0,
+   "text": "Now the part that points forward."
+  },
+  {
+   "start": 68.8,
+   "duration": 2.9,
+   "text": "The company has said it is developing AI edge computing"
+  },
+  {
+   "start": 71.7,
+   "duration": 2.5,
+   "text": "and AI spectrum management for its satellites"
+  },
+  {
+   "start": 74.2,
+   "duration": 2.7,
+   "text": "with the aim of adding them by the end of 2026."
+  },
+  {
+   "start": 76.9,
+   "duration": 1.8,
+   "text": "What does that mean in plain language?"
+  },
+  {
+   "start": 78.7,
+   "duration": 2.3,
+   "text": "Today, a satellite is mostly a relay."
+  },
+  {
+   "start": 81.0,
+   "duration": 2.3,
+   "text": "Smarter satellites could predict where people are"
+  },
+  {
+   "start": 83.3,
+   "duration": 1.3,
+   "text": "and where traffic will be"
+  },
+  {
+   "start": 84.6,
+   "duration": 2.2,
+   "text": "and shift power and spectrum to match."
+  },
+  {
+   "start": 86.8,
+   "duration": 2.4,
+   "text": "Imagine a satellite crossing a highway at rush hour"
+  },
+  {
+   "start": 89.2,
+   "duration": 1.7,
+   "text": "or an area with a festival"
+  },
+  {
+   "start": 90.9,
+   "duration": 2.7,
+   "text": "and moving capacity there before the demand peaks"
+  },
+  {
+   "start": 93.6,
+   "duration": 2.4,
+   "text": "instead of spreading it evenly over empty ocean."
+  },
+  {
+   "start": 96.0,
+   "duration": 1.3,
+   "text": "Why does that matter?"
+  },
+  {
+   "start": 97.3,
+   "duration": 1.8,
+   "text": "Because capacity is the limit."
+  },
+  {
+   "start": 99.1,
+   "duration": 2.1,
+   "text": "A beam is shared by everyone in it."
+  },
+  {
+   "start": 101.2,
+   "duration": 2.6,
+   "text": "If the network can use the same hardware more efficiently,"
+  },
+  {
+   "start": 103.8,
+   "duration": 1.6,
+   "text": "each satellite serves more people"
+  },
+  {
+   "start": 105.4,
+   "duration": 1.8,
+   "text": "and the cost per user falls."
+  },
+  {
+   "start": 107.2,
+   "duration": 4.3,
+   "text": "In effect, a software upgrade can add capacity without launching anything new."
+  },
+  {
+   "start": 111.5,
+   "duration": 1.8,
+   "text": "Second, more spectrum."
+  },
+  {
+   "start": 113.3,
+   "duration": 4.2,
+   "text": "More spectrum used smartly is the other half of the capacity story."
+  },
+  {
+   "start": 117.5,
+   "duration": 1.5,
+   "text": "Third, standards."
+  },
+  {
+   "start": 119.0,
+   "duration": 2.9,
+   "text": "Satellite access is already written into the 5G standards"
+  },
+  {
+   "start": 121.9,
+   "duration": 1.9,
+   "text": "and the next generation, 6G,"
+  },
+  {
+   "start": 123.8,
+   "duration": 4.0,
+   "text": "is expected to treat satellites as a normal part of the network from the start."
+  },
+  {
+   "start": 127.8,
+   "duration": 2.7,
+   "text": "Fourth, specialized services."
+  },
+  {
+   "start": 130.5,
+   "duration": 3.5,
+   "text": "The company has talked about secure frequency partitions for government users,"
+  },
+  {
+   "start": 134.0,
+   "duration": 2.7,
+   "text": "including alternative positioning and timing data,"
+  },
+  {
+   "start": 136.7,
+   "duration": 2.2,
+   "text": "which we covered in the P&T video."
+  },
+  {
+   "start": 138.9,
+   "duration": 3.9,
+   "text": "Processing in orbit makes these kinds of services easier to add."
+  },
+  {
+   "start": 142.8,
+   "duration": 1.5,
+   "text": "Now, an honest note."
+  },
+  {
+   "start": 144.3,
+   "duration": 2.2,
+   "text": "The company has not published a detailed roadmap"
+  },
+  {
+   "start": 146.5,
+   "duration": 2.1,
+   "text": "for what comes after the current generation,"
+  },
+  {
+   "start": 148.6,
+   "duration": 2.8,
+   "text": "so it is hard to say what a future block will look like."
+  },
+  {
+   "start": 151.4,
+   "duration": 2.1,
+   "text": "What it has said is that the chip is in production"
+  },
+  {
+   "start": 153.5,
+   "duration": 2.1,
+   "text": "and that the AI features are planned."
+  },
+  {
+   "start": 155.6,
+   "duration": 3.6,
+   "text": "Claims about speeds are targets until they are shown in service."
+  },
+  {
+   "start": 159.2,
+   "duration": 1.8,
+   "text": "And competitors are moving too."
+  },
+  {
+   "start": 161.0,
+   "duration": 1.9,
+   "text": "SpaceX designs its own chips too"
+  },
+  {
+   "start": 162.9,
+   "duration": 4.0,
+   "text": "and the race is as much about silicon and software as about satellites."
+  },
+  {
+   "start": 166.9,
+   "duration": 1.1,
+   "text": "What should you watch?"
+  },
+  {
+   "start": 168.0,
+   "duration": 2.3,
+   "text": "Real-world speeds, not just peaks."
+  },
+  {
+   "start": 170.3,
+   "duration": 2.5,
+   "text": "Whether the AI features go live on schedule,"
+  },
+  {
+   "start": 172.8,
+   "duration": 3.0,
+   "text": "how many cells a satellite actually uses in service,"
+  },
+  {
+   "start": 175.8,
+   "duration": 3.5,
+   "text": "and whether those improvements show up in the user experience."
+  },
+  {
+   "start": 179.3,
+   "duration": 3.1,
+   "text": "What would a speed near 200 megabits per second mean?"
+  },
+  {
+   "start": 182.4,
+   "duration": 3.0,
+   "text": "A peak of that size is in the range of a decent home connection,"
+  },
+  {
+   "start": 185.4,
+   "duration": 2.0,
+   "text": "but it is shared by everyone in a cell,"
+  },
+  {
+   "start": 187.4,
+   "duration": 2.0,
+   "text": "so typical speeds will be lower."
+  },
+  {
+   "start": 189.4,
+   "duration": 1.6,
+   "text": "The point is headroom."
+  },
+  {
+   "start": 191.0,
+   "duration": 1.9,
+   "text": "The more capacity each cell has,"
+  },
+  {
+   "start": 192.9,
+   "duration": 3.5,
+   "text": "the more people can use it at once without the service slowing to a crawl."
+  },
+  {
+   "start": 196.4,
+   "duration": 3.5,
+   "text": "And that is what decides whether carriers can sell it widely."
+  },
+  {
+   "start": 200.0,
+   "duration": 1.0,
+   "text": "The takeaway?"
+  },
+  {
+   "start": 201.0,
+   "duration": 3.0,
+   "text": "The first phase was about proving that a big antenna works."
+  },
+  {
+   "start": 204.0,
+   "duration": 3.0,
+   "text": "The next is about making every satellite do more."
+  },
+  {
+   "start": 207.0,
+   "duration": 2.0,
+   "text": "That is where a strong lead could be built."
+  },
+  {
+   "start": 209.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 210.0,
+   "duration": 4.0,
+   "text": "This was episode 29 in the series AST Space Mobile Explained."
+  }
+ ]
+}

@@ -1,0 +1,769 @@
+{
+ "video_id": "QLAOS3LJB8w",
+ "title": "[AST official] AST SpaceMobile interviews American Tower's CTO live at the BlueWalker 3 satellite launch",
+ "url": "https://youtu.be/QLAOS3LJB8w",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 25.4,
+   "text": "I'd like to introduce you to Ed Knapp, the Chief Technology Officer at American Tower."
+  },
+  {
+   "start": 25.4,
+   "duration": 2.0,
+   "text": "Ed, thanks for joining us."
+  },
+  {
+   "start": 27.4,
+   "duration": 1.0,
+   "text": "Thank you, Scott."
+  },
+  {
+   "start": 28.4,
+   "duration": 1.0,
+   "text": "It's great to be here."
+  },
+  {
+   "start": 29.4,
+   "duration": 1.0,
+   "text": "Absolutely."
+  },
+  {
+   "start": 30.4,
+   "duration": 2.6,
+   "text": "So, for those of you not familiar with American Tower, do you mind giving us a little bit"
+  },
+  {
+   "start": 33.0,
+   "duration": 3.8,
+   "text": "of background about American Tower and where you fit into the ecosystem?"
+  },
+  {
+   "start": 36.8,
+   "duration": 1.0,
+   "text": "Sure, absolutely."
+  },
+  {
+   "start": 37.8,
+   "duration": 4.6,
+   "text": "So, first of all, it's fantastic to be here tonight, so thank you, the AST team, for having"
+  },
+  {
+   "start": 42.4,
+   "duration": 2.84,
+   "text": "us join you in this historic evening."
+  },
+  {
+   "start": 45.24,
+   "duration": 5.48,
+   "text": "American Tower is the leading global tower company, and we operate over 225,000 towers"
+  },
+  {
+   "start": 50.72,
+   "duration": 1.44,
+   "text": "around the world."
+  },
+  {
+   "start": 52.16,
+   "duration": 2.36,
+   "text": "We also run a data center business."
+  },
+  {
+   "start": 54.52,
+   "duration": 4.64,
+   "text": "We work in 25 different countries, and I think part of the business is really about"
+  },
+  {
+   "start": 59.16,
+   "duration": 1.0,
+   "text": "connecting everyone."
+  },
+  {
+   "start": 60.16,
+   "duration": 5.08,
+   "text": "So, our stated mission is to connect everyone everywhere, and it fits so, you know, closely"
+  },
+  {
+   "start": 65.24,
+   "duration": 3.24,
+   "text": "to the mission of AST that we just, we're natural partners."
+  },
+  {
+   "start": 68.48,
+   "duration": 1.0,
+   "text": "Great."
+  },
+  {
+   "start": 69.48,
+   "duration": 3.16,
+   "text": "And, you know, as I've gotten to know you over the last couple of years, you're a true"
+  },
+  {
+   "start": 72.64,
+   "duration": 1.24,
+   "text": "veteran of the wireless industry."
+  },
+  {
+   "start": 73.88,
+   "duration": 1.0,
+   "text": "You've got a lot of background."
+  },
+  {
+   "start": 74.88,
+   "duration": 4.44,
+   "text": "Do you mind giving us a little sense of kind of how you've seen the wireless industry change"
+  },
+  {
+   "start": 79.32,
+   "duration": 3.9,
+   "text": "over your career, and maybe ultimately how we've come to a point where satellites might"
+  },
+  {
+   "start": 83.22,
+   "duration": 2.36,
+   "text": "make sense to talk directly to regular folks?"
+  },
+  {
+   "start": 85.58,
+   "duration": 1.0,
+   "text": "Yeah, absolutely."
+  },
+  {
+   "start": 86.58,
+   "duration": 4.2,
+   "text": "So, I've been in this business for a long time, about 35-plus years in wireless."
+  },
+  {
+   "start": 90.78,
+   "duration": 5.32,
+   "text": "I've been in engineering systems over 40 years, and in wireless, I started out working on"
+  },
+  {
+   "start": 96.1,
+   "duration": 1.0,
+   "text": "1G."
+  },
+  {
+   "start": 97.1,
+   "duration": 1.0,
+   "text": "You know, we put in analog systems."
+  },
+  {
+   "start": 98.1,
+   "duration": 4.96,
+   "text": "I worked in the New York metro area, building out cell towers in the suburban communities"
+  },
+  {
+   "start": 103.06,
+   "duration": 3.24,
+   "text": "and rooftops in, frankly, the five boroughs of New York City."
+  },
+  {
+   "start": 106.3,
+   "duration": 4.08,
+   "text": "And analog cellular was a tough business, and it was hard to get sites."
+  },
+  {
+   "start": 110.38,
+   "duration": 5.48,
+   "text": "And fast-forward that, I did 2G, 3G, did a number of startups, worked in a company"
+  },
+  {
+   "start": 115.86,
+   "duration": 4.8,
+   "text": "that invented the technology behind 4G, which ultimately got bought by Qualcomm."
+  },
+  {
+   "start": 120.66,
+   "duration": 4.84,
+   "text": "So I spent a lot of time building networks, looking at the technologies that go behind"
+  },
+  {
+   "start": 125.5,
+   "duration": 4.52,
+   "text": "the networks, including the equipment and infrastructure, and then leading up to 5G,"
+  },
+  {
+   "start": 130.02,
+   "duration": 3.08,
+   "text": "where we did a lot of the research for some of the newer technologies that are coming"
+  },
+  {
+   "start": 133.1,
+   "duration": 2.76,
+   "text": "in today when I was at Qualcomm."
+  },
+  {
+   "start": 135.86,
+   "duration": 5.08,
+   "text": "So I joined American Tower about five years ago because we had an idea about looking at"
+  },
+  {
+   "start": 140.94,
+   "duration": 3.32,
+   "text": "what's the world going to be like beyond towers."
+  },
+  {
+   "start": 144.26,
+   "duration": 4.08,
+   "text": "And frankly, when you think about the satellite community and how that's transforming the"
+  },
+  {
+   "start": 148.34,
+   "duration": 5.64,
+   "text": "way in which coverage can be extended to areas where, frankly, towers just may be uneconomic,"
+  },
+  {
+   "start": 153.98,
+   "duration": 1.48,
+   "text": "that's something that really excited me."
+  },
+  {
+   "start": 155.46,
+   "duration": 4.16,
+   "text": "So in this long career, there's a lot of transformations that occur."
+  },
+  {
+   "start": 159.62,
+   "duration": 1.68,
+   "text": "We've gone from analog to digital."
+  },
+  {
+   "start": 161.3,
+   "duration": 1.96,
+   "text": "We've gone from 1G to 5G."
+  },
+  {
+   "start": 163.26,
+   "duration": 4.04,
+   "text": "But the same fundamental challenges exist, which is how do we get coverage to all parts"
+  },
+  {
+   "start": 167.3,
+   "duration": 5.84,
+   "text": "of the world so everybody can have the pleasure and the opportunity to be connected to basically"
+  },
+  {
+   "start": 173.14,
+   "duration": 3.4,
+   "text": "society in the way we live and operate today."
+  },
+  {
+   "start": 176.54,
+   "duration": 3.0,
+   "text": "So it's just been a long journey."
+  },
+  {
+   "start": 179.54,
+   "duration": 2.0,
+   "text": "And to be here tonight is just super exciting."
+  },
+  {
+   "start": 181.54,
+   "duration": 7.12,
+   "text": "And it's great to see this technology finally find its way into space and hopefully to connect"
+  },
+  {
+   "start": 188.66,
+   "duration": 2.0,
+   "text": "the phone in a few months."
+  },
+  {
+   "start": 190.66,
+   "duration": 1.0,
+   "text": "That's great."
+  },
+  {
+   "start": 192.06,
+   "duration": 3.08,
+   "text": "Yeah, we're so happy to have you with us since 2019."
+  },
+  {
+   "start": 195.14,
+   "duration": 3.32,
+   "text": "Would you mind telling us a little bit, tell the audience a little bit about how we came"
+  },
+  {
+   "start": 198.46,
+   "duration": 2.0,
+   "text": "to be connected and our history?"
+  },
+  {
+   "start": 200.46,
+   "duration": 2.8,
+   "text": "Well, it was really you, Scott, that reached out to us."
+  },
+  {
+   "start": 203.26,
+   "duration": 1.0,
+   "text": "That was a layup."
+  },
+  {
+   "start": 204.26,
+   "duration": 4.12,
+   "text": "It was fortuitous in some sense because I think you had the vision to think that it"
+  },
+  {
+   "start": 208.38,
+   "duration": 5.4,
+   "text": "was natural for tower companies to be excited about what AST and Abel and the team were"
+  },
+  {
+   "start": 213.78,
+   "duration": 1.56,
+   "text": "thinking about doing."
+  },
+  {
+   "start": 215.34,
+   "duration": 5.44,
+   "text": "So I first connected with AST back in 2019, so it was a little over three and a half years"
+  },
+  {
+   "start": 220.9,
+   "duration": 1.0,
+   "text": "ago."
+  },
+  {
+   "start": 221.9,
+   "duration": 4.84,
+   "text": "And the vision and the mission was so clear and the business model also very clear."
+  },
+  {
+   "start": 226.74,
+   "duration": 2.24,
+   "text": "And then the question was, OK, how is it going to get done?"
+  },
+  {
+   "start": 228.98,
+   "duration": 2.12,
+   "text": "How is the technology going to come together?"
+  },
+  {
+   "start": 231.1,
+   "duration": 4.32,
+   "text": "And so whether it's the spectrum aspects of it or whether it's the underlying principles"
+  },
+  {
+   "start": 235.42,
+   "duration": 4.04,
+   "text": "behind building a large array, those were all just fundamental questions."
+  },
+  {
+   "start": 239.46,
+   "duration": 3.72,
+   "text": "And once I started digging through that from a technology perspective, it became clear"
+  },
+  {
+   "start": 243.18,
+   "duration": 5.28,
+   "text": "that the team was really far down that path from a thinking and engineering perspective."
+  },
+  {
+   "start": 248.46,
+   "duration": 4.72,
+   "text": "And then it really became an opportunity to raise the capital to make this a reality."
+  },
+  {
+   "start": 253.18,
+   "duration": 1.48,
+   "text": "So we wanted to be part of that journey."
+  },
+  {
+   "start": 254.66,
+   "duration": 3.56,
+   "text": "I think from the first time we met the team, they visited us in Boston at our headquarters"
+  },
+  {
+   "start": 258.22,
+   "duration": 5.4,
+   "text": "at American Tower and went down to Midland, saw the excitement around putting that facility"
+  },
+  {
+   "start": 263.62,
+   "duration": 1.0,
+   "text": "together."
+  },
+  {
+   "start": 264.62,
+   "duration": 4.12,
+   "text": "And I think you were part of that early journey with us, thinking about how the company is"
+  },
+  {
+   "start": 268.74,
+   "duration": 4.56,
+   "text": "going to raise the capital to bring this to market over the last few years."
+  },
+  {
+   "start": 273.3,
+   "duration": 1.76,
+   "text": "It's been an interesting ride."
+  },
+  {
+   "start": 275.06,
+   "duration": 3.72,
+   "text": "And we've been part of that as an investor."
+  },
+  {
+   "start": 278.78,
+   "duration": 1.8,
+   "text": "I'm a board member of the company."
+  },
+  {
+   "start": 280.58,
+   "duration": 4.72,
+   "text": "So I get to see a lot of the things that really are not only the challenges, but the true"
+  },
+  {
+   "start": 285.3,
+   "duration": 5.36,
+   "text": "opportunities in the business as it's becoming reality."
+  },
+  {
+   "start": 290.66,
+   "duration": 4.84,
+   "text": "And one of the things that really excited me was the fact that the mission fit so well"
+  },
+  {
+   "start": 295.5,
+   "duration": 1.32,
+   "text": "with what we try to do."
+  },
+  {
+   "start": 296.82,
+   "duration": 4.52,
+   "text": "When we're building terrestrial towers, it's really always a challenge to get the right"
+  },
+  {
+   "start": 301.34,
+   "duration": 1.24,
+   "text": "sites and the right locations."
+  },
+  {
+   "start": 302.58,
+   "duration": 2.16,
+   "text": "And you don't always get the perfect coverage."
+  },
+  {
+   "start": 305.42,
+   "duration": 1.72,
+   "text": "And we keep trying to build that frontier further and further."
+  },
+  {
+   "start": 307.14,
+   "duration": 6.52,
+   "text": "But the reality is there's a complementary mission between what an AST and from a satellite"
+  },
+  {
+   "start": 313.66,
+   "duration": 4.4,
+   "text": "perspective can build coverage and what we need to do to build the service capacity."
+  },
+  {
+   "start": 318.06,
+   "duration": 5.0,
+   "text": "There's tremendous demand for these capabilities and for these services."
+  },
+  {
+   "start": 323.06,
+   "duration": 3.24,
+   "text": "And when we looked at that from an American Tower perspective, it seemed natural to get"
+  },
+  {
+   "start": 326.3,
+   "duration": 1.0,
+   "text": "behind that."
+  },
+  {
+   "start": 327.3,
+   "duration": 2.92,
+   "text": "And people might have thought, hey, how does a tower company fit?"
+  },
+  {
+   "start": 330.22,
+   "duration": 4.32,
+   "text": "And it was like, for me, obvious that this is something that we should be supportive"
+  },
+  {
+   "start": 334.54,
+   "duration": 2.68,
+   "text": "of and we should be helping find its way."
+  },
+  {
+   "start": 337.22,
+   "duration": 3.72,
+   "text": "And one of the areas that we thought about strategically was, you know, given our real"
+  },
+  {
+   "start": 340.94,
+   "duration": 4.76,
+   "text": "estate portfolio globally in all the markets, is to take a look at the satellite infrastructure"
+  },
+  {
+   "start": 345.7,
+   "duration": 1.0,
+   "text": "on the ground."
+  },
+  {
+   "start": 346.7,
+   "duration": 4.36,
+   "text": "So there's a satellite, but there's also gateways that one has to connect to and then has to"
+  },
+  {
+   "start": 351.06,
+   "duration": 3.76,
+   "text": "be able to then have those gateways connect to the internet, connect to all the fundamental"
+  },
+  {
+   "start": 354.82,
+   "duration": 2.48,
+   "text": "components of the telecommunications infrastructure."
+  },
+  {
+   "start": 357.3,
+   "duration": 1.08,
+   "text": "And we can help make that happen."
+  },
+  {
+   "start": 358.38,
+   "duration": 3.96,
+   "text": "So that was really where we thought we could add value to it, not just being an investor,"
+  },
+  {
+   "start": 362.34,
+   "duration": 2.0,
+   "text": "but to be strategically aligned with the business."
+  },
+  {
+   "start": 364.34,
+   "duration": 1.64,
+   "text": "Yeah, that's great."
+  },
+  {
+   "start": 365.98,
+   "duration": 1.0,
+   "text": "One more question."
+  },
+  {
+   "start": 366.98,
+   "duration": 1.0,
+   "text": "I'll let you get back to the party."
+  },
+  {
+   "start": 367.98,
+   "duration": 4.4,
+   "text": "You know, in my background as a banker, you know, in telecom, towers is considered the"
+  },
+  {
+   "start": 372.38,
+   "duration": 2.36,
+   "text": "ideal business model."
+  },
+  {
+   "start": 374.74,
+   "duration": 1.0,
+   "text": "Companies do very well."
+  },
+  {
+   "start": 375.74,
+   "duration": 1.8,
+   "text": "You're a leader there."
+  },
+  {
+   "start": 377.54,
+   "duration": 1.0,
+   "text": "It's really attractive."
+  },
+  {
+   "start": 378.54,
+   "duration": 2.88,
+   "text": "So in that backdrop, why do you guys think about new technologies?"
+  },
+  {
+   "start": 381.42,
+   "duration": 2.08,
+   "text": "How do you think about new technologies?"
+  },
+  {
+   "start": 383.5,
+   "duration": 3.32,
+   "text": "Clearly you're thinking about us, but give us a sense of how you think about kind of"
+  },
+  {
+   "start": 386.82,
+   "duration": 1.0,
+   "text": "what comes next."
+  },
+  {
+   "start": 388.26,
+   "duration": 2.84,
+   "text": "So my role when I came to the American Tower is really look at the future, look at the"
+  },
+  {
+   "start": 391.1,
+   "duration": 4.68,
+   "text": "future of technology, think about innovations that are coming to the tower business, but"
+  },
+  {
+   "start": 395.78,
+   "duration": 4.48,
+   "text": "more importantly, how do we extend the tower business into different opportunities related"
+  },
+  {
+   "start": 400.26,
+   "duration": 5.24,
+   "text": "to not only every G of wireless, but the things around the tower, whether it's the infrastructure"
+  },
+  {
+   "start": 405.5,
+   "duration": 4.92,
+   "text": "for the satellite gateways, whether it's fiber networks, whether it's being able to add tower"
+  },
+  {
+   "start": 410.42,
+   "duration": 1.36,
+   "text": "as a service."
+  },
+  {
+   "start": 411.78,
+   "duration": 4.84,
+   "text": "So the broader technology roadmap really is fundamental to wireless and the growth of"
+  },
+  {
+   "start": 416.62,
+   "duration": 1.0,
+   "text": "wireless."
+  },
+  {
+   "start": 418.42,
+   "duration": 1.0,
+   "text": "It's part of society."
+  },
+  {
+   "start": 419.42,
+   "duration": 3.76,
+   "text": "It's so embedded in what everybody does so that we want that connectivity, and when we"
+  },
+  {
+   "start": 423.18,
+   "duration": 4.72,
+   "text": "miss it, it's so hard for folks to even get through their day."
+  },
+  {
+   "start": 427.9,
+   "duration": 3.88,
+   "text": "So when I think about technology and towers, towers are always going to be there."
+  },
+  {
+   "start": 431.78,
+   "duration": 3.96,
+   "text": "They're fundamental, but there's always going to be a need to build around the towers new"
+  },
+  {
+   "start": 435.74,
+   "duration": 4.96,
+   "text": "technologies and innovations that help extend that coverage and capacity because we have"
+  },
+  {
+   "start": 440.7,
+   "duration": 3.48,
+   "text": "a common mission in the sense that we want to support our customers, which are the mobile"
+  },
+  {
+   "start": 444.18,
+   "duration": 1.0,
+   "text": "operators."
+  },
+  {
+   "start": 445.22,
+   "duration": 4.32,
+   "text": "Mobile operators are the ones that really are trying to serve the consumer and the businesses,"
+  },
+  {
+   "start": 449.54,
+   "duration": 5.04,
+   "text": "and when we think about their needs, some of those require common infrastructure, shared"
+  },
+  {
+   "start": 454.58,
+   "duration": 4.32,
+   "text": "infrastructure, what we call neutral host, and the satellite system from AST and the"
+  },
+  {
+   "start": 458.9,
+   "duration": 4.56,
+   "text": "towers are so fundamentally the same when it comes to being a neutral host so that people"
+  },
+  {
+   "start": 463.46,
+   "duration": 3.58,
+   "text": "could share infrastructure that would be hard for them to do on their own."
+  },
+  {
+   "start": 467.04,
+   "duration": 3.54,
+   "text": "So that's kind of where I think a lot of these pieces come together."
+  },
+  {
+   "start": 470.58,
+   "duration": 4.08,
+   "text": "So towers and satellites will cooperate, will work together."
+  },
+  {
+   "start": 474.66,
+   "duration": 4.08,
+   "text": "We can see coverage indicating where capacity needs to be, capacity being filled in with"
+  },
+  {
+   "start": 478.74,
+   "duration": 4.96,
+   "text": "a tower, offloading a satellite, satellites creating more opportunities for demand, and"
+  },
+  {
+   "start": 483.7,
+   "duration": 5.0,
+   "text": "this symbiotic relationship could exist for quite a long time, and I think that's the"
+  },
+  {
+   "start": 488.7,
+   "duration": 3.24,
+   "text": "nature of sort of our relationship and how we view AST."
+  },
+  {
+   "start": 491.94,
+   "duration": 1.4,
+   "text": "We're very excited about the business."
+  },
+  {
+   "start": 493.34,
+   "duration": 4.5,
+   "text": "Abel and the team have done fantastic work on the engineering side, and we look forward"
+  },
+  {
+   "start": 497.84,
+   "duration": 1.3,
+   "text": "to tonight's launch."
+  },
+  {
+   "start": 499.14,
+   "duration": 2.6,
+   "text": "It's super exciting to be here, and thank you for having me."
+  },
+  {
+   "start": 501.74,
+   "duration": 1.0,
+   "text": "Wonderful."
+  },
+  {
+   "start": 502.74,
+   "duration": 0.72,
+   "text": "Well, thank you for joining us, Ed."
+  },
+  {
+   "start": 504.66,
+   "duration": 0.5,
+   "text": "Thank you."
+  }
+ ]
+}

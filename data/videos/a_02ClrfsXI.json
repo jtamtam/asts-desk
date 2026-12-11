@@ -1,0 +1,299 @@
+{
+ "video_id": "a_02ClrfsXI",
+ "title": "[AST SpaceMobile Podcast] Why AT&T and Verizon Both Back AST SpaceMobile | Space Connectivity Explained #12",
+ "url": "https://youtu.be/a_02ClrfsXI",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 3.92,
+   "text": "This is episode 12 in the series Space Connectivity Explained."
+  },
+  {
+   "start": 3.92,
+   "duration": 3.04,
+   "text": "AT&T and Verizon, the U.S. carriers."
+  },
+  {
+   "start": 6.96,
+   "duration": 2.48,
+   "text": "Two rivals, one satellite company."
+  },
+  {
+   "start": 9.44,
+   "duration": 3.92,
+   "text": "That is the odd story of AT&T and Verizon in direct-to-sell."
+  },
+  {
+   "start": 13.36,
+   "duration": 3.48,
+   "text": "These two United States giants fight over every customer on the ground,"
+  },
+  {
+   "start": 16.84,
+   "duration": 2.8,
+   "text": "yet both have signed up with AST SpaceMobile."
+  },
+  {
+   "start": 19.64,
+   "duration": 2.72,
+   "text": "Why? Let's start with AT&T."
+  },
+  {
+   "start": 22.36,
+   "duration": 2.84,
+   "text": "AT&T was one of AST's earliest partners."
+  },
+  {
+   "start": 25.2,
+   "duration": 3.72,
+   "text": "In May 2024, the two signed an agreement running through 2030."
+  },
+  {
+   "start": 28.92,
+   "duration": 3.6,
+   "text": "AT&T has also been the main voice behind early tests in the United States,"
+  },
+  {
+   "start": 32.52,
+   "duration": 2.88,
+   "text": "including work with its public safety network, FirstNet,"
+  },
+  {
+   "start": 35.4,
+   "duration": 2.64,
+   "text": "which serves police, fire, and rescue teams."
+  },
+  {
+   "start": 38.04,
+   "duration": 1.48,
+   "text": "Verizon came next."
+  },
+  {
+   "start": 39.52,
+   "duration": 2.44,
+   "text": "Verizon announced a partnership in May 2024"
+  },
+  {
+   "start": 41.96,
+   "duration": 3.16,
+   "text": "and signed a definitive agreement in October 2025."
+  },
+  {
+   "start": 45.12,
+   "duration": 4.0,
+   "text": "Verizon also works with Skylo for basic satellite messaging on some Android phones,"
+  },
+  {
+   "start": 49.12,
+   "duration": 1.16,
+   "text": "which tells you something."
+  },
+  {
+   "start": 50.28,
+   "duration": 2.68,
+   "text": "Carriers like to keep more than one option."
+  },
+  {
+   "start": 52.96,
+   "duration": 3.16,
+   "text": "Now, why would two competitors back the same supplier?"
+  },
+  {
+   "start": 56.12,
+   "duration": 1.84,
+   "text": "Think about the problem they share."
+  },
+  {
+   "start": 58.0,
+   "duration": 3.76,
+   "text": "Both have rural areas where a tower costs a lot and earns little."
+  },
+  {
+   "start": 61.76,
+   "duration": 3.24,
+   "text": "Both have customers who complain when the signal drops on a road trip."
+  },
+  {
+   "start": 65.0,
+   "duration": 2.88,
+   "text": "The satellite layer that works with ordinary phones helps both,"
+  },
+  {
+   "start": 67.88,
+   "duration": 2.2,
+   "text": "and neither wants to be the one without it."
+  },
+  {
+   "start": 70.08,
+   "duration": 1.52,
+   "text": "There is also a spectrum angle."
+  },
+  {
+   "start": 71.6,
+   "duration": 3.76,
+   "text": "AST uses the operator's own low-band and mid-band frequencies,"
+  },
+  {
+   "start": 75.36,
+   "duration": 2.76,
+   "text": "so the carrier's spectrum becomes part of the deal."
+  },
+  {
+   "start": 78.12,
+   "duration": 4.16,
+   "text": "In May 2026, AT&T, Verizon, and T-Mobile were reported to have announced"
+  },
+  {
+   "start": 82.28,
+   "duration": 3.4,
+   "text": "a joint venture to pool spectrum for satellite-to-phone service."
+  },
+  {
+   "start": 85.72,
+   "duration": 3.68,
+   "text": "If that is accurate, it shows that even fierce competitors will cooperate"
+  },
+  {
+   "start": 89.4,
+   "duration": 1.56,
+   "text": "when the economics demand it."
+  },
+  {
+   "start": 90.96,
+   "duration": 3.08,
+   "text": "This one is worth checking against the company's own announcements."
+  },
+  {
+   "start": 94.04,
+   "duration": 1.44,
+   "text": "What does the carrier get?"
+  },
+  {
+   "start": 95.48,
+   "duration": 3.32,
+   "text": "Better coverage in dead zones, a new reason to keep customers,"
+  },
+  {
+   "start": 98.8,
+   "duration": 3.52,
+   "text": "and possibly lower costs than building thousands of remote towers."
+  },
+  {
+   "start": 102.32,
+   "duration": 1.44,
+   "text": "What does AST get?"
+  },
+  {
+   "start": 103.76,
+   "duration": 3.12,
+   "text": "Customers, spectrum access, and credibility."
+  },
+  {
+   "start": 106.88,
+   "duration": 2.84,
+   "text": "Carriers also give AST something money cannot buy,"
+  },
+  {
+   "start": 109.72,
+   "duration": 2.92,
+   "text": "a billion-relationship with millions of subscribers."
+  },
+  {
+   "start": 112.64,
+   "duration": 1.64,
+   "text": "What are the risks?"
+  },
+  {
+   "start": 114.28,
+   "duration": 2.8,
+   "text": "The agreements say the carriers will work with AST,"
+  },
+  {
+   "start": 117.08,
+   "duration": 2.6,
+   "text": "but they are not a guarantee of service."
+  },
+  {
+   "start": 119.68,
+   "duration": 2.68,
+   "text": "Commercial launch depends on how many satellites are in orbit"
+  },
+  {
+   "start": 122.36,
+   "duration": 2.12,
+   "text": "and how well they perform."
+  },
+  {
+   "start": 124.48,
+   "duration": 2.64,
+   "text": "Both carriers also keep their options open."
+  },
+  {
+   "start": 127.12,
+   "duration": 1.48,
+   "text": "T-Mobile works with Starlink,"
+  },
+  {
+   "start": 128.6,
+   "duration": 3.92,
+   "text": "and any carrier may add a second or third provider."
+  },
+  {
+   "start": 132.52,
+   "duration": 1.44,
+   "text": "How to watch this?"
+  },
+  {
+   "start": 133.96,
+   "duration": 2.8,
+   "text": "Look for beta service announcements, pricing tiers,"
+  },
+  {
+   "start": 136.76,
+   "duration": 2.2,
+   "text": "and which phones get supported."
+  },
+  {
+   "start": 138.96,
+   "duration": 2.92,
+   "text": "Look for details of how spectrum is shared between the carriers,"
+  },
+  {
+   "start": 141.92,
+   "duration": 3.52,
+   "text": "and look at coverage maps once service goes live."
+  },
+  {
+   "start": 145.44,
+   "duration": 3.92,
+   "text": "The takeaway, AT&T and Verizon are not friends."
+  },
+  {
+   "start": 149.36,
+   "duration": 2.56,
+   "text": "They are customers with the same problem."
+  },
+  {
+   "start": 151.92,
+   "duration": 2.52,
+   "text": "If AST delivers, it could serve both."
+  },
+  {
+   "start": 154.44,
+   "duration": 3.04,
+   "text": "If it does not, they will turn to someone else."
+  },
+  {
+   "start": 157.48,
+   "duration": 1.12,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 158.6,
+   "duration": 3.28,
+   "text": "This was episode 12 in the series Space Connectivity Explained."
+  }
+ ]
+}

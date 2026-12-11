@@ -1,0 +1,334 @@
+{
+ "video_id": "bUqxYY0idvM",
+ "title": "[AST SpaceMobile Podcast] Inside the factory | AST SpaceMobile Explained (Episode 28)",
+ "url": "https://youtu.be/bUqxYY0idvM",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 6.2,
+   "text": "This is episode 28 in the series AST SpaceMobile Explained, Inside the Factory."
+  },
+  {
+   "start": 6.2,
+   "duration": 3.84,
+   "text": "Where do you build a satellite with an antenna the size of a big house?"
+  },
+  {
+   "start": 10.04,
+   "duration": 2.6,
+   "text": "Not in California, and not in Florida."
+  },
+  {
+   "start": 12.64,
+   "duration": 3.86,
+   "text": "In Midland, Texas, an oil town in the middle of the Permian Basin,"
+  },
+  {
+   "start": 16.5,
+   "duration": 4.06,
+   "text": "at a place called the Midland International Air and Spaceport."
+  },
+  {
+   "start": 20.56,
+   "duration": 5.3,
+   "text": "This is the factory story, and it may be the most important part of the whole plan."
+  },
+  {
+   "start": 25.86,
+   "duration": 2.3,
+   "text": "Let's start with why the factory matters."
+  },
+  {
+   "start": 28.22,
+   "duration": 3.78,
+   "text": "A satellite company can have the best idea, the best partners, and the best spectrum,"
+  },
+  {
+   "start": 32.0,
+   "duration": 3.52,
+   "text": "and still be stuck if it cannot build satellites fast enough."
+  },
+  {
+   "start": 35.52,
+   "duration": 4.24,
+   "text": "AST has said it wants to launch on a cadence of one to two launches a month."
+  },
+  {
+   "start": 39.76,
+   "duration": 2.96,
+   "text": "For that, the factory has to keep pace."
+  },
+  {
+   "start": 42.72,
+   "duration": 1.74,
+   "text": "Here is what is known."
+  },
+  {
+   "start": 44.46,
+   "duration": 5.1,
+   "text": "The company does research, assembly, testing, and logistics at the Midland Spaceport."
+  },
+  {
+   "start": 49.56,
+   "duration": 4.9,
+   "text": "It is building a new facility of 400,000 square feet at the Spaceport Business Park,"
+  },
+  {
+   "start": 54.46,
+   "duration": 6.3,
+   "text": "backed by a package of up to $66 million in incentives over 30 years from local authorities."
+  },
+  {
+   "start": 60.76,
+   "duration": 4.44,
+   "text": "At full build-out, the facility is expected to support about 1,800 direct jobs,"
+  },
+  {
+   "start": 65.2,
+   "duration": 2.7,
+   "text": "and several thousand more in the region."
+  },
+  {
+   "start": 67.9,
+   "duration": 5.4,
+   "text": "Altogether, the company says it has nearly 500,000 square feet of manufacturing and operations space,"
+  },
+  {
+   "start": 73.3,
+   "duration": 2.86,
+   "text": "and it has expanded in Florida, too."
+  },
+  {
+   "start": 76.16,
+   "duration": 2.94,
+   "text": "Now, how is a Bluebird built?"
+  },
+  {
+   "start": 79.1,
+   "duration": 2.6,
+   "text": "It starts with something called a micron."
+  },
+  {
+   "start": 81.7,
+   "duration": 5.14,
+   "text": "A micron is a modular tile with a group of small antennas and electronics on it."
+  },
+  {
+   "start": 86.84,
+   "duration": 3.36,
+   "text": "The big phased array on a Bluebird is made from thousands of these tiles,"
+  },
+  {
+   "start": 90.2,
+   "duration": 2.36,
+   "text": "joined together into one flat surface."
+  },
+  {
+   "start": 92.56,
+   "duration": 3.44,
+   "text": "Think of a video wall built from identical panels."
+  },
+  {
+   "start": 96.0,
+   "duration": 1.5,
+   "text": "Why is that clever?"
+  },
+  {
+   "start": 97.5,
+   "duration": 2.7,
+   "text": "Because identical modules can be mass produced."
+  },
+  {
+   "start": 100.2,
+   "duration": 3.5,
+   "text": "You do not need to handcraft a 2,400 square foot antenna."
+  },
+  {
+   "start": 103.7,
+   "duration": 3.84,
+   "text": "You build the same tile over and over, test it, and assemble them."
+  },
+  {
+   "start": 107.6,
+   "duration": 4.54,
+   "text": "It is closer to making solar panels or chips than to building a one-off spacecraft."
+  },
+  {
+   "start": 112.14,
+   "duration": 5.74,
+   "text": "The company says its micron production can support more than 10 satellites worth of tiles every month,"
+  },
+  {
+   "start": 117.88,
+   "duration": 4.0,
+   "text": "and it has talked about building arrays for 40 satellites ahead of time."
+  },
+  {
+   "start": 121.88,
+   "duration": 1.66,
+   "text": "Then comes integration."
+  },
+  {
+   "start": 123.54,
+   "duration": 6.46,
+   "text": "The array is joined to the rest of the satellite, the power systems, and the company's own chip, the AST5000."
+  },
+  {
+   "start": 130.0,
+   "duration": 4.5,
+   "text": "The satellite is tested, folded to fit in a rocket, and shipped to the launch site."
+  },
+  {
+   "start": 134.5,
+   "duration": 5.2,
+   "text": "The company says it builds its satellites from raw materials to finished spacecraft in Midland."
+  },
+  {
+   "start": 139.7,
+   "duration": 1.7,
+   "text": "Why build so much in-house?"
+  },
+  {
+   "start": 141.4,
+   "duration": 1.0,
+   "text": "Control."
+  },
+  {
+   "start": 142.4,
+   "duration": 4.9,
+   "text": "If you make the parts, you set the quality and the schedule, and you are not waiting for a supplier."
+  },
+  {
+   "start": 147.3,
+   "duration": 5.04,
+   "text": "It also means keeping know-how and a lot of manufacturing inside the United States."
+  },
+  {
+   "start": 152.34,
+   "duration": 1.16,
+   "text": "There is a catch."
+  },
+  {
+   "start": 153.5,
+   "duration": 4.54,
+   "text": "Doing it yourself means carrying the engineering risk and the cost of mistakes."
+  },
+  {
+   "start": 158.04,
+   "duration": 3.62,
+   "text": "If a tile design has a flaw, it affects every satellite."
+  },
+  {
+   "start": 161.66,
+   "duration": 2.44,
+   "text": "And making the antennas is only half the job."
+  },
+  {
+   "start": 164.14,
+   "duration": 2.3,
+   "text": "The rockets have to be ready, too."
+  },
+  {
+   "start": 166.44,
+   "duration": 1.46,
+   "text": "How do you watch progress?"
+  },
+  {
+   "start": 167.9,
+   "duration": 5.5,
+   "text": "The company numbers its satellites, and it has said production is already planned through Bluebird 46."
+  },
+  {
+   "start": 173.4,
+   "duration": 2.94,
+   "text": "So the number on each satellite is a kind of meter."
+  },
+  {
+   "start": 176.34,
+   "duration": 3.56,
+   "text": "Each launch announcement tells you how far along the production line is."
+  },
+  {
+   "start": 179.9,
+   "duration": 4.84,
+   "text": "The company's target of about six satellites a month is the figure to measure against."
+  },
+  {
+   "start": 184.74,
+   "duration": 2.96,
+   "text": "Quality control is the other half of the factory story."
+  },
+  {
+   "start": 187.7,
+   "duration": 3.96,
+   "text": "For Bluebird 6, the company said the satellite was assembled, integrated,"
+  },
+  {
+   "start": 191.66,
+   "duration": 3.06,
+   "text": "and tested at its Midland facilities before shipping."
+  },
+  {
+   "start": 194.72,
+   "duration": 2.7,
+   "text": "And each satellite goes through the same steps."
+  },
+  {
+   "start": 197.42,
+   "duration": 2.64,
+   "text": "A flaw found on the ground costs days."
+  },
+  {
+   "start": 200.06,
+   "duration": 2.94,
+   "text": "A flaw found in orbit can cost a whole satellite."
+  },
+  {
+   "start": 203.0,
+   "duration": 3.52,
+   "text": "So when you see a ship date slip, it is not always bad news."
+  },
+  {
+   "start": 206.52,
+   "duration": 2.88,
+   "text": "Sometimes it means a problem was caught in time."
+  },
+  {
+   "start": 209.4,
+   "duration": 1.86,
+   "text": "So the factory is the engine room."
+  },
+  {
+   "start": 211.26,
+   "duration": 1.64,
+   "text": "The satellites are what you see."
+  },
+  {
+   "start": 212.9,
+   "duration": 3.76,
+   "text": "But the cadence of that factory decides how fast the network grows."
+  },
+  {
+   "start": 216.66,
+   "duration": 4.14,
+   "text": "If it reaches its target, the bottleneck moves from the factory to the rockets."
+  },
+  {
+   "start": 220.8,
+   "duration": 1.6,
+   "text": "That is the next story."
+  },
+  {
+   "start": 222.4,
+   "duration": 1.14,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 223.54,
+   "duration": 3.92,
+   "text": "This was episode 28 in the series AST Space Mobile Explained."
+  }
+ ]
+}

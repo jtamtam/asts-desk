@@ -1,0 +1,289 @@
+{
+ "video_id": "iAOMpDgpljk",
+ "title": "[AST SpaceMobile Podcast] The moats | AST SpaceMobile Explained (Episode 26)",
+ "url": "https://youtu.be/iAOMpDgpljk",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 5.0,
+   "text": "This is Episode 26 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 5.0,
+   "duration": 1.0,
+   "text": "The moats."
+  },
+  {
+   "start": 6.0,
+   "duration": 5.0,
+   "text": "A moat protects a company from competitors the way a moat protects a castle."
+  },
+  {
+   "start": 11.0,
+   "duration": 4.0,
+   "text": "So what are the moats around AST SpaceMobile and how deep are they?"
+  },
+  {
+   "start": 15.0,
+   "duration": 3.0,
+   "text": "Moat 1, the land grab."
+  },
+  {
+   "start": 18.0,
+   "duration": 7.0,
+   "text": "AST sells to mobile carriers, and it says it has more than 60 as partners, covering over 3 billion subscribers."
+  },
+  {
+   "start": 25.0,
+   "duration": 4.0,
+   "text": "Satellite service of this kind is sold carrier by carrier."
+  },
+  {
+   "start": 29.0,
+   "duration": 7.0,
+   "text": "If the carriers in a market are already integrated with AST, a company thinking of building a competing constellation asks a hard question."
+  },
+  {
+   "start": 36.0,
+   "duration": 2.0,
+   "text": "Who would we sell to?"
+  },
+  {
+   "start": 38.0,
+   "duration": 6.0,
+   "text": "Building a constellation costs billions, and each carrier you can no longer win shrinks the market that pays for it."
+  },
+  {
+   "start": 44.0,
+   "duration": 2.0,
+   "text": "That is the logic of a land grab."
+  },
+  {
+   "start": 46.0,
+   "duration": 4.0,
+   "text": "Sign the buyers first, and the next builder faces a smaller market."
+  },
+  {
+   "start": 50.0,
+   "duration": 3.0,
+   "text": "And the carriers have their own reason to back it."
+  },
+  {
+   "start": 53.0,
+   "duration": 7.0,
+   "text": "Remote sites are costly to run, so if service quality holds, carriers are motivated to promote AST to their customers."
+  },
+  {
+   "start": 60.0,
+   "duration": 4.0,
+   "text": "Signed is not the same as live, and most of these agreements are early stage."
+  },
+  {
+   "start": 64.0,
+   "duration": 4.0,
+   "text": "T-Mobile works with SpaceX, and Verizon also works with Skylo."
+  },
+  {
+   "start": 68.0,
+   "duration": 5.0,
+   "text": "So the land grab is real, but it is a race, and it only holds if service actually launches."
+  },
+  {
+   "start": 73.0,
+   "duration": 2.0,
+   "text": "There is one more wrinkle."
+  },
+  {
+   "start": 75.0,
+   "duration": 4.0,
+   "text": "Arrival does not have to go through the carriers if it can get its own spectrum and customers."
+  },
+  {
+   "start": 79.0,
+   "duration": 5.0,
+   "text": "That is exactly why SpaceX bought EchoStar Spectrum for about $17 billion."
+  },
+  {
+   "start": 84.0,
+   "duration": 8.0,
+   "text": "So the land grab protects AST best against rivals who need the carriers, and protects it less against one who is trying to become a carrier itself."
+  },
+  {
+   "start": 95.0,
+   "duration": 5.0,
+   "text": "AST service plugs into a carrier's core network, with gateways, testing, and certification."
+  },
+  {
+   "start": 100.0,
+   "duration": 8.0,
+   "text": "After that work, and a long agreement like AT&T through 2030 or Vodafone through 2034, changing providers means starting over."
+  },
+  {
+   "start": 109.0,
+   "duration": 2.0,
+   "text": "Moat 3. Spectrum."
+  },
+  {
+   "start": 111.0,
+   "duration": 1.0,
+   "text": "Spectrum is..."
+  },
+  {
+   "start": 112.0,
+   "duration": 8.0,
+   "text": "AST has access to about 1,150 MHz of carrier spectrum through partners, rights to up to 40 MHz of L-band from Legato,"
+  },
+  {
+   "start": 120.0,
+   "duration": 5.0,
+   "text": "and S-band priority rights for 60 MHz, bought for about $64 million."
+  },
+  {
+   "start": 125.0,
+   "duration": 4.0,
+   "text": "But some rights are contested, and every country must approve their use."
+  },
+  {
+   "start": 129.0,
+   "duration": 2.0,
+   "text": "Moat 4. Approvals."
+  },
+  {
+   "start": 131.0,
+   "duration": 5.0,
+   "text": "The FCC authorized up to 248 satellites in April 2026."
+  },
+  {
+   "start": 136.0,
+   "duration": 4.0,
+   "text": "That takes years to replicate, though rivals can win approvals too."
+  },
+  {
+   "start": 140.0,
+   "duration": 3.0,
+   "text": "Moat 5. Intellectual property."
+  },
+  {
+   "start": 143.0,
+   "duration": 4.0,
+   "text": "The company says it holds about 3,900 patent and patent pending claims."
+  },
+  {
+   "start": 147.0,
+   "duration": 9.0,
+   "text": "Its annual report counted about 3,850 at the end of 2025, with roughly 1,900 granted or allowed across 38 patent families."
+  },
+  {
+   "start": 156.0,
+   "duration": 5.0,
+   "text": "They cover large phase arrays, beam forming, and the thermal design of big arrays."
+  },
+  {
+   "start": 161.0,
+   "duration": 5.0,
+   "text": "The rest is protected as trade secrets, like chip design and manufacturing know-how."
+  },
+  {
+   "start": 166.0,
+   "duration": 3.0,
+   "text": "A patent stops a rival simply copying a design."
+  },
+  {
+   "start": 169.0,
+   "duration": 5.0,
+   "text": "But be careful. Claims are not patents, and about half are still pending."
+  },
+  {
+   "start": 174.0,
+   "duration": 4.0,
+   "text": "Patents can be designed around, and must be enforced country by country."
+  },
+  {
+   "start": 178.0,
+   "duration": 4.0,
+   "text": "I found no public patent fight yet, so their strength is untested."
+  },
+  {
+   "start": 182.0,
+   "duration": 2.0,
+   "text": "Moat 6. Scale."
+  },
+  {
+   "start": 184.0,
+   "duration": 4.0,
+   "text": "It flies what it calls the largest commercial array in low-Earth orbit."
+  },
+  {
+   "start": 188.0,
+   "duration": 5.0,
+   "text": "Has over 500,000 square feet of space, and aims for six satellites a month."
+  },
+  {
+   "start": 193.0,
+   "duration": 2.0,
+   "text": "Moat 7. Capital."
+  },
+  {
+   "start": 195.0,
+   "duration": 8.0,
+   "text": "The company had about $2.7 billion in cash at the end of June 2026, and over $3.7 billion pro forma after a July offering."
+  },
+  {
+   "start": 203.0,
+   "duration": 6.0,
+   "text": "SpaceX has its own rockets, hundreds of satellites flying, and a large customer base."
+  },
+  {
+   "start": 209.0,
+   "duration": 6.0,
+   "text": "And the three big United States carriers have formed a Spectrum joint venture, which could make suppliers easier to swap."
+  },
+  {
+   "start": 215.0,
+   "duration": 2.0,
+   "text": "So here is the rating."
+  },
+  {
+   "start": 217.0,
+   "duration": 5.0,
+   "text": "The land grab and switching costs? Potentially the strongest, if service goes live."
+  },
+  {
+   "start": 222.0,
+   "duration": 3.0,
+   "text": "Spectrum and approvals? Real but contested."
+  },
+  {
+   "start": 225.0,
+   "duration": 3.0,
+   "text": "Intellectual property? Useful, not yet tested."
+  },
+  {
+   "start": 228.0,
+   "duration": 3.0,
+   "text": "Scale? The heads start to turn into volume."
+  },
+  {
+   "start": 231.0,
+   "duration": 2.0,
+   "text": "Capital? Strong for now."
+  },
+  {
+   "start": 233.0,
+   "duration": 5.0,
+   "text": "The takeaway? AST does not have one wall. It has layers."
+  },
+  {
+   "start": 238.0,
+   "duration": 3.0,
+   "text": "And the first layer is a race to sign the buyers."
+  },
+  {
+   "start": 241.0,
+   "duration": 5.0,
+   "text": "Thanks for watching. This was episode 26 in the series, AST Space Mobile Explained."
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "video_id": "Rbftgwl5XgA",
+ "title": "[AST SpaceMobile Podcast] What always connected means going forward | AST SpaceMobile Explained (Episode 23)",
+ "url": "https://youtu.be/Rbftgwl5XgA",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.0,
+   "text": "This is episode 23 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 4.0,
+   "duration": 3.0,
+   "text": "What always connected means going forward."
+  },
+  {
+   "start": 7.0,
+   "duration": 3.0,
+   "text": "For a hundred years, communication meant being somewhere."
+  },
+  {
+   "start": 10.0,
+   "duration": 5.0,
+   "text": "A phone on a wall, a signal in a coverage area, a bar on a screen."
+  },
+  {
+   "start": 15.0,
+   "duration": 2.0,
+   "text": "Now, a new idea is arriving."
+  },
+  {
+   "start": 17.0,
+   "duration": 4.0,
+   "text": "Connectivity that is simply there, everywhere, all the time."
+  },
+  {
+   "start": 21.0,
+   "duration": 4.0,
+   "text": "What does always connected mean, and what will it change?"
+  },
+  {
+   "start": 25.0,
+   "duration": 2.0,
+   "text": "Let's start with a shift in expectations."
+  },
+  {
+   "start": 27.0,
+   "duration": 3.0,
+   "text": "Today, we plan around dead zones."
+  },
+  {
+   "start": 30.0,
+   "duration": 2.0,
+   "text": "We download maps before a trip."
+  },
+  {
+   "start": 32.0,
+   "duration": 2.0,
+   "text": "We tell friends we'll be out of reach."
+  },
+  {
+   "start": 34.0,
+   "duration": 4.0,
+   "text": "We assume that a hike or a road crossing a remote country means no signal."
+  },
+  {
+   "start": 38.0,
+   "duration": 2.0,
+   "text": "Always connected flips that assumption."
+  },
+  {
+   "start": 40.0,
+   "duration": 2.0,
+   "text": "The signal is expected."
+  },
+  {
+   "start": 42.0,
+   "duration": 2.0,
+   "text": "Being offline becomes a choice."
+  },
+  {
+   "start": 44.0,
+   "duration": 2.0,
+   "text": "How does this happen technically?"
+  },
+  {
+   "start": 46.0,
+   "duration": 4.0,
+   "text": "Not by replacing the ground network, but by adding a layer on top of it."
+  },
+  {
+   "start": 50.0,
+   "duration": 2.0,
+   "text": "Your phone connects to the best available link."
+  },
+  {
+   "start": 52.0,
+   "duration": 3.0,
+   "text": "A tower when there is one, a satellite when there is not."
+  },
+  {
+   "start": 55.0,
+   "duration": 4.0,
+   "text": "Standards bodies have been writing satellite access into the 5G standards for years"
+  },
+  {
+   "start": 59.0,
+   "duration": 4.0,
+   "text": "so that phones and networks can treat both as part of one system."
+  },
+  {
+   "start": 63.0,
+   "duration": 5.0,
+   "text": "AST's approach, using the same 4G and 5G technology as the ground, fits that idea."
+  },
+  {
+   "start": 68.0,
+   "duration": 2.0,
+   "text": "What changes when this is real?"
+  },
+  {
+   "start": 70.0,
+   "duration": 2.0,
+   "text": "First, safety."
+  },
+  {
+   "start": 72.0,
+   "duration": 2.0,
+   "text": "A person in trouble can reach help from anywhere."
+  },
+  {
+   "start": 74.0,
+   "duration": 3.0,
+   "text": "A parent knows where a child is on a mountain trail."
+  },
+  {
+   "start": 77.0,
+   "duration": 4.0,
+   "text": "Boaters, hikers, drivers, and field workers are never out of touch."
+  },
+  {
+   "start": 81.0,
+   "duration": 2.0,
+   "text": "Second, devices."
+  },
+  {
+   "start": 83.0,
+   "duration": 3.0,
+   "text": "Since connectivity can be assumed, products get built differently."
+  },
+  {
+   "start": 86.0,
+   "duration": 5.0,
+   "text": "A tracker, a camera, or a tool no longer needs a special version for remote use."
+  },
+  {
+   "start": 91.0,
+   "duration": 1.0,
+   "text": "It simply works."
+  },
+  {
+   "start": 92.0,
+   "duration": 2.0,
+   "text": "Third, services."
+  },
+  {
+   "start": 94.0,
+   "duration": 3.0,
+   "text": "Apps and businesses that assumed a connection but failed in the gaps,"
+  },
+  {
+   "start": 97.0,
+   "duration": 4.0,
+   "text": "from navigation to payments to remote diagnostics, can finally rely on it."
+  },
+  {
+   "start": 101.0,
+   "duration": 2.0,
+   "text": "Fourth, resilience."
+  },
+  {
+   "start": 103.0,
+   "duration": 3.0,
+   "text": "When a storm takes down towers, the satellite layer keeps working,"
+  },
+  {
+   "start": 106.0,
+   "duration": 2.0,
+   "text": "so the network is harder to knock out."
+  },
+  {
+   "start": 108.0,
+   "duration": 3.0,
+   "text": "That is part of why governments and public safety agencies care."
+  },
+  {
+   "start": 111.0,
+   "duration": 2.0,
+   "text": "Fifth, the economy."
+  },
+  {
+   "start": 113.0,
+   "duration": 4.0,
+   "text": "Industries such as farming, mining, shipping, and logistics operate far from towers."
+  },
+  {
+   "start": 117.0,
+   "duration": 4.0,
+   "text": "Constant connection can make them more efficient and safer."
+  },
+  {
+   "start": 121.0,
+   "duration": 5.0,
+   "text": "But always connected is not unlimited, and it is worth being honest about that."
+  },
+  {
+   "start": 126.0,
+   "duration": 2.0,
+   "text": "Capacity is shared."
+  },
+  {
+   "start": 128.0,
+   "duration": 3.0,
+   "text": "A satellite beam is spread over a large area,"
+  },
+  {
+   "start": 131.0,
+   "duration": 4.0,
+   "text": "so speeds will be lower than a city 5G network, especially at first."
+  },
+  {
+   "start": 135.0,
+   "duration": 2.0,
+   "text": "Early service will not be continuous."
+  },
+  {
+   "start": 137.0,
+   "duration": 3.0,
+   "text": "Satellite service will likely cost more,"
+  },
+  {
+   "start": 140.0,
+   "duration": 3.0,
+   "text": "and it uses more battery than a tower connection."
+  },
+  {
+   "start": 143.0,
+   "duration": 2.0,
+   "text": "There are social questions, too."
+  },
+  {
+   "start": 145.0,
+   "duration": 5.0,
+   "text": "If everyone can always be reached, what happens to the idea of being truly unreachable?"
+  },
+  {
+   "start": 150.0,
+   "duration": 4.0,
+   "text": "Will employers and families expect an answer from a mountaintop?"
+  },
+  {
+   "start": 154.0,
+   "duration": 4.0,
+   "text": "Technology that removes a limit also removes an excuse."
+  },
+  {
+   "start": 158.0,
+   "duration": 2.0,
+   "text": "And privacy and control matter."
+  },
+  {
+   "start": 160.0,
+   "duration": 2.0,
+   "text": "A connected world is also a tracked one."
+  },
+  {
+   "start": 162.0,
+   "duration": 5.0,
+   "text": "Who runs the network, where the data goes, and who can switch it off are all part of the picture,"
+  },
+  {
+   "start": 167.0,
+   "duration": 4.0,
+   "text": "which is why countries are thinking about sovereignty, which we cover in another video."
+  },
+  {
+   "start": 171.0,
+   "duration": 3.0,
+   "text": "Here is a way to judge how real this is."
+  },
+  {
+   "start": 174.0,
+   "duration": 2.0,
+   "text": "Look for three signals."
+  },
+  {
+   "start": 176.0,
+   "duration": 4.0,
+   "text": "First, whether satellite service becomes a standard part of phone plans,"
+  },
+  {
+   "start": 180.0,
+   "duration": 2.0,
+   "text": "rather than a special add-on."
+  },
+  {
+   "start": 182.0,
+   "duration": 4.0,
+   "text": "Second, whether phone makers build better satellite support into their devices,"
+  },
+  {
+   "start": 186.0,
+   "duration": 3.0,
+   "text": "such as better antennas and more bands."
+  },
+  {
+   "start": 189.0,
+   "duration": 2.0,
+   "text": "And third, whether apps start to rely on it,"
+  },
+  {
+   "start": 191.0,
+   "duration": 4.0,
+   "text": "for example by adapting when a connection is slow instead of failing."
+  },
+  {
+   "start": 195.0,
+   "duration": 5.0,
+   "text": "When all three happen, always connected stops being a slogan and becomes the default."
+  },
+  {
+   "start": 200.0,
+   "duration": 4.0,
+   "text": "Until then, think of it as a safety net that gets wider every year."
+  },
+  {
+   "start": 205.0,
+   "duration": 3.0,
+   "text": "So, going forward, think of it as a new baseline."
+  },
+  {
+   "start": 208.0,
+   "duration": 4.0,
+   "text": "Coverage that follows you, rather than coverage you have to find."
+  },
+  {
+   "start": 212.0,
+   "duration": 4.0,
+   "text": "It will arrive gradually, starting with a text or a call that works where it never did,"
+  },
+  {
+   "start": 216.0,
+   "duration": 2.0,
+   "text": "and growing from there."
+  },
+  {
+   "start": 218.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 219.0,
+   "duration": 4.0,
+   "text": "This was episode 23 in the series AST Space Mobile Explained."
+  }
+ ]
+}

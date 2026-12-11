@@ -1,0 +1,186 @@
+# <youtube id or url> | <title>
+# One video per line. Put the company and event in the title: auto-captions garble names, and the title is indexed.
+# Videos not on YouTube: transcribe with OpenAI whisper-1 and save data/videos/<id>.json with a "link" field.
+# Source tag in [brackets]: [AST official] = the company's YouTube channel (@ASTSpaceMobile);
+# [AST SpaceMobile Podcast] = independent fan/investor channel (UCQ8Fb-tVUJXWzHOwDT1Btxw), NOT the company.
+
+# ---- Earnings / business update calls (company call audio, re-uploaded to YouTube by third parties; transcribed with whisper-1) ----
+YKWkf0SKAsg | [Earnings call] AST SpaceMobile Q2 2024 business update call, 2024-08-14 (re-upload by Business Presentations)
+jYWIsuB_27I | [Earnings call] AST SpaceMobile Q3 2024 business update call, 2024-11-14 (re-upload by AST SpaceMobile Podcast)
+QEQ6DdBuqJU | [Earnings call] AST SpaceMobile Q4 2024 business update call, 2025-03-04 (re-upload by Business Presentations)
+UvkGvoFaZTU | [Earnings call] AST SpaceMobile Q1 2025 business update call, 2025-05-12 (re-upload by AST SpaceMobile Podcast)
+0hKBajp5rSU | [Earnings call] AST SpaceMobile Q2 2025 business update call, 2025-08-11 (re-upload by AST SpaceMobile Podcast)
+LR4_Y_lhn6o | [Earnings call] AST SpaceMobile Q3 2025 business update call, 2025-11-10 (re-upload by AST SpaceMobile Podcast)
+spD50eQgNfY | [Earnings call] AST SpaceMobile Q4 2025 business update call, 2026-03-02 (re-upload by AST SpaceMobile Podcast)
+8I6T0tHlK9w | [Earnings call] AST SpaceMobile Q1 2026 business update call, 2026-05-11 (re-upload by AST SpaceMobile Podcast)
+Lju8akyc-Ag | [Earnings call] AST SpaceMobile Q2 2026 business update call, 2026-08-10 (re-upload by AST SpaceMobile Podcast)
+zduH1M6tfbw | [Earnings call] AST SpaceMobile Q3 2026 business update call, 2026-11-09 (re-upload by AST SpaceMobile Podcast)
+
+# ---- AST SpaceMobile official channel (46) ----
+nGvr22mLaU4 | [AST official] ASTSpaceMobile - Blacklift Official Unveiling Video
+GbystcFPqbE | [AST official] Seamless Handoff AST SpaceMobile + AT&T:  From terrestrial to satellite
+FuWSYtRQ-z0 | [AST official] AST SpaceMobile - Creating a Truly Connected World
+ic19kQeuhrg | [AST official] AST SpaceMobile - Antonov Unloading June 2026
+p1ojBifZgfk | [AST official] AST SpaceMobile - 98.9 mbps speed test
+Jy3-LttvMpw | [AST official] AST SpaceMobile - BlueBird 8 & 10 Shipment
+IQNGhbsII3E | [AST official] AST SpaceMobile - The Mission Continues Ready for Shipment
+QsLgLNYtCpY | [AST official] AST SpaceMobile's 2025 Highlights
+ptwnXYT0A7k | [AST official] AST SpaceMobile - Deutsche Bank Global Space Summit Scott panel
+-WPjqdr2Ee4 | [AST official] AST SpaceMobile Facetime Call
+bYGf-JsT0e8 | [AST official] AST SpaceMobile: How we are building our next 40 satellites
+qZU-UvzLtVs | [AST official] AST SpaceMobile - Facility Tour Visit with Senator Ted Cruz and FCC Chairman Brendan Carr
+DDCHvPS84Vk | [AST official] AST MWC25 - Non Terrestrial Network panel Scott's answers
+pxlRngl-wiM | [AST official] #mwc25 - Fireside Chat at the Rakuten Booth with Abel Avellan and Mickey Mikitani, CEO of Rakuten.
+d7M0sz40MDM | [AST official] AST SpaceMobile at MWC Barcelona 2025 - V-Talk at the Vodafone Booth with Scott Wisniewski
+jN67yfikhZw | [AST official] AST SpaceMobile's Pioneering Year for Space-Based Cellular Broadband
+GO9-SBCq8oY | [AST official] AST SpaceMobile: Connecting Humanity With Space-Based Cellular Broadband
+TZpQaXzugGM | [AST official] AST SpaceMobile's BlueBird 1-5 Satellite Mission Launches from Florida
+TY7Hh7LeigM | [AST official] American Tower CTO Speaks About AST SpaceMobile Ahead of the BlueBird 1-5 Satellite Mission Launch
+LxSUAI7XAGQ | [AST official] How AST SpaceMobile's BlueBird 1-5 Mission Will Work
+hH9SyVcUIy0 | [AST official] Ending Cellular Dead Zones With New Satellite Technology by AST SpaceMobile
+gUoWOo5wuGA | [AST official] Revolutionizing Broadband Connectivity for America's Heroes With AST SpaceMobile
+G5HBu3-I-A4 | [AST official] The First Commercial Ever Streamed to a Cell Phone from Space
+g41ZWeHuWnY | [AST official] AT&T and AST SpaceMobile Explore Pioneering Satellite Connectivity for FirstNet
+WwPm_aaJX2o | [AST official] From Space to Your Smartphone: AST SpaceMobile's Vision for Connecting a Billion Lives
+z8u0hz_9TVs | [AST official] How AST SpaceMobile Plans to Beam Broadband From Space to Your Phone
+jgMEJtFpadw | [AST official] First-Ever 5G Connectivity from Space to Everyday Smartphones Achieved by AST SpaceMobile
+DYwrLvqpnP0 | [AST official] Telefónica explains how AST SpaceMobile's planned network could promote human connectivity
+R5JFH7KyBcA | [AST official] Telefonica Explains How AST SpaceMobile's Planned Network Could Advance Human Connectivity
+PxFtRR1GUlc | [AST official] How AT&T and AST SpaceMobile plan to extend coverage for consumers, businesses & first responders
+5SHEWwYw7EE | [AST official] BlueWalker 3 Satellite's Assembly, Launch, and Deployment
+CrZiLiGZEik | [AST official] 3D model of AST SpaceMobile's BlueWalker 3 satellite unfolding in orbit
+dH319Q4g7yE | [AST official] Nokia explains how AST SpaceMobile is designed to provide 4G/5G cellular broadband from orbit
+wMz0JBHr_dk | [AST official] AST SpaceMobile interviews Nokia Senior Vice President live at the BlueWalker 3 satellite launch
+UIVLAM8XWU8 | [AST official] AST SpaceMobile Founder and CEO Abel Avellan interviewed live at BlueWalker 3 test satellite launch
+QLAOS3LJB8w | [AST official] AST SpaceMobile interviews American Tower's CTO live at the BlueWalker 3 satellite launch
+7CIRwN9SDzo | [AST official] AST SpaceMobile's BlueWalker 3 direct-to-cell test satellite launches to orbit from Cape Canaveral
+-wqLpXpDKhc | [AST official] AST SpaceMobile interviews Vodafone's Head of R&D live at the BlueWalker 3 satellite launch
+uUBiGseRDw4 | [AST official] How AST SpaceMobile's BlueWalker 3 test satellite mission will work
+GRvLA4YMhL8 | [AST official] Why Vodafone, Rakuten & American Tower want space-based cellular broadband from AST SpaceMobile
+8Jt0EUxAy5E | [AST official] Building a more connected world with custom ASICs for space
+MT8AAOSxMuk | [AST official] How Vodafone and AST SpaceMobile plan to connect for a better future
+OF3talrmxiQ | [AST official] AST SpaceMobile: Transforming how the world connects
+5MpxVf_UQSc | [AST official] Targeting 100% cellular broadband coverage in Japan and beyond
+erDOlUoEmnc | [AST official] Why AST SpaceMobile teamed up with American Tower
+ifnIv0Iz_i0 | [AST official] Jason Silva, friend of the #SpaceMobile mission
+
+# ---- AST SpaceMobile Podcast channel (includes playlist "AST SpaceMobile Explained - Cell Tower in the Sky", Episodes 1-30) ----
+HzSbtu9TH-M | [AST SpaceMobile Podcast] AST SpaceMobile: AT&T Takes Aim at SpaceX
+kEkRpAC1ruY | [AST SpaceMobile Podcast] AST SpaceMobile Is a 20 Year Story, Not a Launch Delay Story
+fn3ovfc0kVI | [AST SpaceMobile Podcast] AST SpaceMobile vs SpaceX: Europe's S Band Spectrum Fight
+yHwhjwfVsLc | [AST SpaceMobile Podcast] A Scorecard for Following the Space Sector | Space Connectivity Explained #30
+HjdRk6Eek8g | [AST SpaceMobile Podcast] AST SpaceMobile vs SpaceX - The Falcon 9 Secret
+WEmqI6g05xY | [AST SpaceMobile Podcast] The Nine Risks Every Space Stock Shares | Space Connectivity Explained #29
+5XNfyH6epds | [AST SpaceMobile Podcast] Space SPACs Explained: Why So Many Space Stocks Fell | Space Connectivity Explained #28
+UpZS7XKZMMI | [AST SpaceMobile Podcast] Intuitive Machines Explained: Moon Landers, Backlog and Cash Burn | Space Connectivity Explained #27
+rkjFy2_SwsI | [AST SpaceMobile Podcast] Planet Labs Explained: Earth Observation, Backlog and Pelican | Space Connectivity Explained #26
+ihpzh3BrSKI | [AST SpaceMobile Podcast] SpaceX Slashes GPU Prices 20-35%: What It Means for ASTS
+7PINt1ebFIY | [AST SpaceMobile Podcast] Viasat and EchoStar Explained: Backlog, Debt and the SpaceX Deal | Space Connectivity Explained #25
+W1aYyZ8KCwI | [AST SpaceMobile Podcast] ASTS Stock Selloff - 3 Things You Must Believe to Hold
+CspTfJ7k2uw | [AST SpaceMobile Podcast] Iridium and Globalstar: Rocket Lab and Amazon Deals Explained | Space Connectivity Explained #24
+xMjDWzkZX7c | [AST SpaceMobile Podcast] SpaceX IPO Explained: SPCX, Starlink and the Public Effects | Space Connectivity Explained #23
+JK5fWZbem10 | [AST SpaceMobile Podcast] Rocket Lab Explained: Electron, Neutron and the Iridium Deal | Space Connectivity Explained #22
+7Gh8roPSir4 | [AST SpaceMobile Podcast] How to Read a Space Company: Backlog, Cash and Dilution | Space Connectivity Explained #21
+OwtU5a1ioJc | [AST SpaceMobile Podcast] ASTS Stock Selloff: Ligado, Launches and Survival Plan
+R5RoMS2wngk | [AST SpaceMobile Podcast] What AST SpaceMobile Partnerships Really Mean | Space Connectivity Explained #20
+1Oywpl2EP80 | [AST SpaceMobile Podcast] ASTS - Ligado Approval December or Early 2027
+iaUp1yljqkY | [AST SpaceMobile Podcast] FCC, ITU and Satellite-to-Phone Rules Explained | Space Connectivity Explained #19
+7cXztO3FLIc | [AST SpaceMobile Podcast] AST SpaceMobile Government Contracts: SHIELD, SDA and FirstNet | Space Connectivity Explained #18
+1Gp9P4xDBFU | [AST SpaceMobile Podcast] Who Launches AST SpaceMobile? Falcon 9, New Glenn and India | Space Connectivity Explained #17
+l1rU9N1GlOE | [AST SpaceMobile Podcast] Inside AST SpaceMobile's Satellite Factory in Midland | Space Connectivity Explained #16
+d3GpwJILTK4 | [AST SpaceMobile Podcast] ASTS Management Knows Something the Market Doesn't
+WsywGDi1DLY | [AST SpaceMobile Podcast] S-Band, MSS and Satellite Spectrum Bets Explained | Space Connectivity Explained #15
+E5nYV-H8BYo | [AST SpaceMobile Podcast] Ligado L-Band Spectrum Explained: AST SpaceMobile and the FCC | Space Connectivity Explained #14
+0yfi1gO8gLA | [AST SpaceMobile Podcast] Rakuten, Rast and Japan's Satellite-to-Phone Plan | Space Connectivity Explained #13
+Wf3oQInYH8I | [AST SpaceMobile Podcast] Thoughts on Blacklift and $ASTS's future
+AI0d6PKWweM | [AST SpaceMobile Podcast] AST SpaceMobile - Blacklift unveiling event
+a_02ClrfsXI | [AST SpaceMobile Podcast] Why AT&T and Verizon Both Back AST SpaceMobile | Space Connectivity Explained #12
+T8-py5Q9RsU | [AST SpaceMobile Podcast] Vodafone, SatCo and Europe's Satellite-to-Phone Network | Space Connectivity Explained #11
+Ihs7NaJaJkw | [AST SpaceMobile Podcast] Who Wins Direct to Cell? Starlink vs AST SpaceMobile vs Apple | Space Connectivity Explained #10
+W83g1Zddii4 | [AST SpaceMobile Podcast] AST SpaceMobile 6 Satellites a Month by December 2026
+Ogvnl8RZmtE | [AST SpaceMobile Podcast] AST SpaceMobile: Japan J-LEO $1B Sovereign Satellite Deal
+-L9nE1vUGqA | [AST SpaceMobile Podcast] Why Spectrum Decides Who Wins Direct to Cell Satellites | Space Connectivity Explained #9
+zUdcHPSP9pk | [AST SpaceMobile Podcast] Is AST SpaceMobile's Firefly Rocket Deal a Mistake
+ji253BivNpQ | [AST SpaceMobile Podcast] Lynk, Omnispace and Elveo Mobile: Small Satellites for Phones | Space Connectivity Explained #8
+pHEqTBN19M4 | [AST SpaceMobile Podcast] Skylo Satellite Messaging Explained: Pixel, Galaxy and Verizon | Space Connectivity Explained #7
+zrGP2fumdbw | [AST SpaceMobile Podcast] AST SpaceMobile: Blacklift Rocket With Firefly Explained
+y_yjiiKm6_0 | [AST SpaceMobile Podcast] The Future of Direct-to-Device: Al, Technology Evolution and Unified Networks
+fZLtwc-6fvY | [AST SpaceMobile Podcast] Apple Satellite SOS Explained: Globalstar and Amazon | Space Connectivity Explained #6
+Uw1dC6vnrPo | [AST SpaceMobile Podcast] ASTS Stock Democratic Sweep Is Bullish for AST SpaceMobile
+Amj7wrTLdqc | [AST SpaceMobile Podcast] LEO vs MEO vs GEO Satellites: Why Orbit Matters for Phones | Space Connectivity Explained #3
+vIVKgDHX4OU | [AST SpaceMobile Podcast] AST SpaceMobile AT&T Satellite Handoff Test Succeeds
+_LnbYMJJTnU | [AST SpaceMobile Podcast] AST SpaceMobile Could Jump SpaceX's Launch Line
+XQYAEMkc4_I | [AST SpaceMobile Podcast] Why Your Phone Still Loses Signal: Dead Zones Explained | Space Connectivity Explained #1
+Aya9Qz5jCdE | [AST SpaceMobile Podcast] The scorecard: what to watch | AST SpaceMobile Explained (Episode 30)
+E5EphJEvtCk | [AST SpaceMobile Podcast] ASTS Stock: SpaceX Falcon 9 Pause Delays Bluebirds 14-16
+HHFGMCjdffA | [AST SpaceMobile Podcast] What comes next: smarter satellites | AST SpaceMobile Explained (Episode 29)
+Ue_PjrW31ew | [AST SpaceMobile Podcast] Starlink Direct to Cell Explained: T-Mobile, Speeds and Limits | Space Connectivity Explained #5
+auIW1VUQbDk | [AST SpaceMobile Podcast] Direct to Cell vs Satellite Broadband: What Is the Difference? | Space Connectivity Explained #4
+QYpbBxbWvp4 | [AST SpaceMobile Podcast] How a Phone Talks to a Satellite: Direct to Cell Explained | Space Connectivity Explained #2
+bUqxYY0idvM | [AST SpaceMobile Podcast] Inside the factory | AST SpaceMobile Explained (Episode 28)
+2vgb0pa1chU | [AST SpaceMobile Podcast] SpaceMob: the investor community | AST SpaceMobile Explained (Episode 27)
+StlQ3B1Wd5Y | [AST SpaceMobile Podcast] ASTS Stock Down 70%: SpaceX Spectrum Deal Explained
+iAOMpDgpljk | [AST SpaceMobile Podcast] The moats | AST SpaceMobile Explained (Episode 26)
+fm_-ytZr7Kc | [AST SpaceMobile Podcast] Why sovereignty matters | AST SpaceMobile Explained (Episode 25)
+G2jBofkQ7eU | [AST SpaceMobile Podcast] A world without dead zones: what changes | AST SpaceMobile Explained (Episode 24)
+n5c-Bah3WM0 | [AST SpaceMobile Podcast] Is AST SpaceMobile the Only Counter to Starlink?
+Rbftgwl5XgA | [AST SpaceMobile Podcast] What always connected means going forward | AST SpaceMobile Explained (Episode 23)
+ugsV8Qlx9Zc | [AST SpaceMobile Podcast] Why ASTS Stock and Space Stocks Keep Falling
+XuOjR8m5Nvc | [AST SpaceMobile Podcast] Beyond phones: IoT, vehicles, ships and aircraft | AST SpaceMobile Explained (Episode 22)
+LDbspg3yKMs | [AST SpaceMobile Podcast] What it means for developing countries | AST SpaceMobile Explained (Episode 21)
+CgprsojXMJU | [AST SpaceMobile Podcast] AST SpaceMobile Intermittent Service Starts in 2026
+oXYLNAJ3uQ8 | [AST SpaceMobile Podcast] The first responder opportunity | AST SpaceMobile Explained (Episode 20)
+2qKYgXoRCJI | [AST SpaceMobile Podcast] Will Starlink Be Shut Out of Europe? What It Means for ASTS
+iydVKzC4YcU | [AST SpaceMobile Podcast] PNT: positioning, navigation and timing | AST SpaceMobile Explained (Episode 19)
+GgW7tlzw5h8 | [AST SpaceMobile Podcast] The defence opportunity | AST SpaceMobile Explained (Episode 18)
+cMI7JWqSugo | [AST SpaceMobile Podcast] The launch plan | AST SpaceMobile Explained (Episode 17)
+T8IKonjHcu0 | [AST SpaceMobile Podcast] The spectrum story | AST SpaceMobile Explained (Episode 16)
+G_hgLaf69KY | [AST SpaceMobile Podcast] ASTS Under $40: Margin Calls, $3B Cash and 100 Satellites
+0TI3Tjrs9WQ | [AST SpaceMobile Podcast] The ground side: gateways and the carrier core | AST SpaceMobile Explained (Episode 15)
+AXjC-euaDGk | [AST SpaceMobile Podcast] The business model | AST SpaceMobile Explained (Episode 14)
+nsgkR8MydOI | [AST SpaceMobile Podcast] Myths and misunderstandings | AST SpaceMobile Explained (Episode 13)
+4im7G_-U21E | [AST SpaceMobile Podcast] AST vs SpaceX direct-to-cell | AST SpaceMobile Explained (Episode 12)
+vmWrBi9EJlg | [AST SpaceMobile Podcast] AST SpaceMobile vs SpaceX Spectrum
+HDF6C1G0_6o | [AST SpaceMobile Podcast] Why direct-to-cell is not Starlink broadband | AST SpaceMobile Explained (Episode 11)
+IZCEvA1kXPQ | [AST SpaceMobile Podcast] What makes AST different | AST SpaceMobile Explained (Episode 10)
+vofE0LyLftQ | [AST SpaceMobile Podcast] Going global | AST SpaceMobile Explained (Episode 9)
+dQ_tJVfYvwc | [AST SpaceMobile Podcast] SpaceX Buys Grain Management Spectrum Explained
+aIAccpaCVMQ | [AST SpaceMobile Podcast] Who are the partners | AST SpaceMobile Explained (Episode 8)
+TUq7cU-_v_w | [AST SpaceMobile Podcast] The BlueWalker 3 test satellite | AST SpaceMobile Explained (Episode 7)
+2l1Tl0UxMz8 | [AST SpaceMobile Podcast] AST SpaceMobile Just Got US State Department Backing
+-7H62WgCU2s | [AST SpaceMobile Podcast] Why the satellites are so big | AST SpaceMobile Explained (Episode 6)
+4fV_ypW0NR4 | [AST SpaceMobile Podcast] Why T-Mobile Is Scrubbing Starlink Before an ASTS Deal
+WbfgfhEy22U | [AST SpaceMobile Podcast] What it will feel like to use | AST SpaceMobile Explained (Episode 5)
+xXVzq8H7q7k | [AST SpaceMobile Podcast] How it works | AST SpaceMobile Explained (Episode 4)
+mk-Dl4ZOBag | [AST SpaceMobile Podcast] The problem: dead zones | AST SpaceMobile Explained (Episode 3)
+y4OPY3HttIE | [AST SpaceMobile Podcast] $ASTS: Why the Telco JV Is Really Aimed at Starlink
+trHQZIb8yUY | [AST SpaceMobile Podcast] The founding story | AST SpaceMobile Explained (Episode 2)
+GK1TK6dVUCA | [AST SpaceMobile Podcast] What is AST SpaceMobile? | AST SpaceMobile Explained (Episode 1)
+RTqY5Fz1xns | [AST SpaceMobile Podcast] AST SpaceMobile: BlueBirds 14-16 Shipped, BlueBird 11 Unfolds
+KH_cnx-Zdsw | [AST SpaceMobile Podcast] Is AST SpaceMobile Being Acquired? The 8-K Clue
+6H8SH23ouj8 | [AST SpaceMobile Podcast] AST SpaceMobile - The Space Industry's Next Mag 7 Moment
+Q8a45ntHGtM | [AST SpaceMobile Podcast] The Setup Before AST SpaceMobile's Next Big Rerating
+WBxKdFLBtC4 | [AST SpaceMobile Podcast] Why Was $ASTS Dead Silent at the Paris Conference?
+dRoXVzzDY_Q | [AST SpaceMobile Podcast] Why Hasn't AST SpaceMobile Shipped Satellites Yet?
+MF7ORnt-cwo | [AST SpaceMobile Podcast] $ASTS Space Based Sensing and Targeting Confirmed
+JZfk-md-H3A | [AST SpaceMobile Podcast] AST SpaceMobile Japan Files 136 Satellite Constellation at ITU
+fV2yDLXgXZs | [AST SpaceMobile Podcast] Is AST SpaceMobile Becoming Space's Next Hyperscaler?
+ZWvDQrgNbBA | [AST SpaceMobile Podcast] Why AST SpaceMobile Could Hit $242 (Read by AI)
+RKYM3k3BJoA | [AST SpaceMobile Podcast] $ASTS Could Rip 10-20X From Here
+ZsLc4BgPWSk | [AST SpaceMobile Podcast] The Antonov Just Landed - Here's What It Means for $ASTS
+-8TiqFWA1CQ | [AST SpaceMobile Podcast] Why SpaceX Secretly Fears $ASTS (Insider Call Leaked)
+Q4xMCOTDK5M | [AST SpaceMobile Podcast] AST SpaceMobile: AT&T COO's Bullish Grain Spectrum Post
+-7cycJIOjxc | [AST SpaceMobile Podcast] AST SpaceMobile - The $6 Billion Spectrum War With SpaceX
+TgxLnfSqYUE | [AST SpaceMobile Podcast] Is T-Mobile About to Sign With AST SpaceMobile?
+MZ1U2IRcyI0 | [AST SpaceMobile Podcast] Why AST SpaceMobile's Grain Spectrum Deal Is Huge
+oHT4xTacPho | [AST SpaceMobile Podcast] AST SpaceMobile - J-LEO Confirmed, T-Mobile Next?
+Uwfu4XmgkJY | [AST SpaceMobile Podcast] AST SpaceMobile Q2 2026 Earnings: Anpanman's Bullish Take
+oQCvsUoZt9Q | [AST SpaceMobile Podcast] Starlink Mobile Just Made AST SpaceMobile the Winner
+V2TDeVECARc | [AST SpaceMobile Podcast] Is SpaceX Bluffing About Its T-Mobile Phone War? What It Means for ASTS
+-CR7WtavLGw | [AST SpaceMobile Podcast] The Kook Report - The $ASTS DD
+VWiVed4gh_c | [AST SpaceMobile Podcast] AST SpaceMobile x Deutsche Telekom: Europe Conquered
+KHi8Dtl5mCs | [AST SpaceMobile Podcast] AST SpaceMobile: SpaceX Just Handed Us T-Mobile
+MrUAvXGLYiA | [AST SpaceMobile Podcast] AST SpaceMobile - SpaceX Just Declared War
+GxZLhzmrKOQ | [AST SpaceMobile Podcast] AST SpaceMobile: BlueBird 11-13 Launch This Week
+8dntFMJhYmI | [AST SpaceMobile Podcast] 248 Satellites vs 650 - Why $ASTS Beats Starlink on Efficiency
+6j2L7_Ryxek | [AST SpaceMobile Podcast] Why Is Citadel Suddenly Trading AST SpaceMobile

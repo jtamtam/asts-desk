@@ -1,0 +1,164 @@
+{
+ "video_id": "uUBiGseRDw4",
+ "title": "[AST official] How AST SpaceMobile's BlueWalker 3 test satellite mission will work",
+ "url": "https://youtu.be/uUBiGseRDw4",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 9.6,
+   "text": "What if your phone could stay connected almost anywhere?"
+  },
+  {
+   "start": 9.6,
+   "duration": 9.2,
+   "text": "At AST SpaceMobile, we're building a space-based cellular broadband network designed to work with the more than 5 billion phones in use today."
+  },
+  {
+   "start": 18.8,
+   "duration": 9.4,
+   "text": "We want to significantly expand coverage, connect the unconnected, and help people stay online where, when, and how it matters most."
+  },
+  {
+   "start": 28.4,
+   "duration": 5.8,
+   "text": "To get to a new era of connectivity, we built a test satellite called BlueWalker 3."
+  },
+  {
+   "start": 34.2,
+   "duration": 4.5,
+   "text": "BlueWalker 3 has an area of 64 square meters."
+  },
+  {
+   "start": 38.7,
+   "duration": 6.3,
+   "text": "We designed its mission to create and test the technologies we'd need for our planned commercial service."
+  },
+  {
+   "start": 45.0,
+   "duration": 7.1,
+   "text": "The satellite is comprised of a large, flat, thin array built from identical components called microns."
+  },
+  {
+   "start": 52.1,
+   "duration": 6.9,
+   "text": "Solar cells collect energy on one side, and on the other side, many small antennas form a phased array."
+  },
+  {
+   "start": 59.0,
+   "duration": 4.1,
+   "text": "These antennas work together to form tight communications beams,"
+  },
+  {
+   "start": 63.1,
+   "duration": 7.0,
+   "text": "and these beams are an efficient way to push a strong signal far away, such as from space to Earth."
+  },
+  {
+   "start": 70.1,
+   "duration": 8.0,
+   "text": "BlueWalker 3 is designed to beam cells of coverage onto the ground, like those created by a terrestrial cell tower."
+  },
+  {
+   "start": 78.1,
+   "duration": 5.0,
+   "text": "This should help ordinary phones see BlueWalker 3 without any modifications."
+  },
+  {
+   "start": 83.1,
+   "duration": 6.0,
+   "text": "Its large array can also hear feeble cell phone signals hundreds of kilometers away."
+  },
+  {
+   "start": 89.1,
+   "duration": 4.0,
+   "text": "BlueWalker 3 won't launch flat like this, though."
+  },
+  {
+   "start": 93.1,
+   "duration": 5.0,
+   "text": "We've designed BlueWalker 3 to fold into a cube and sit on top of a rocket."
+  },
+  {
+   "start": 98.1,
+   "duration": 8.0,
+   "text": "The rocket's job is to put BlueWalker 3 into orbit by accelerating the satellite to about 28,000 kilometers per hour,"
+  },
+  {
+   "start": 106.1,
+   "duration": 3.0,
+   "text": "hundreds of kilometers above the planet."
+  },
+  {
+   "start": 109.1,
+   "duration": 6.0,
+   "text": "After liftoff, it takes about an hour for the satellite to reach its new home in low Earth orbit."
+  },
+  {
+   "start": 115.1,
+   "duration": 4.0,
+   "text": "At this point, the rocket releases BlueWalker 3."
+  },
+  {
+   "start": 119.1,
+   "duration": 4.0,
+   "text": "The next step is for our engineers to contact the spacecraft,"
+  },
+  {
+   "start": 123.1,
+   "duration": 5.0,
+   "text": "orient it to regulate power and temperature, and give its systems a checkup."
+  },
+  {
+   "start": 128.1,
+   "duration": 5.0,
+   "text": "At the right moment, we plan to direct the satellite to automatically unfold."
+  },
+  {
+   "start": 133.1,
+   "duration": 6.0,
+   "text": "The unfolding process is powered by energy stored in hinges that connect the microns together."
+  },
+  {
+   "start": 139.1,
+   "duration": 5.0,
+   "text": "BlueWalker 3's orbit allows it to circle Earth about every 90 minutes."
+  },
+  {
+   "start": 144.1,
+   "duration": 7.0,
+   "text": "Our engineers will take things slow and steady with this unprecedented mission to learn as much as we can."
+  },
+  {
+   "start": 151.1,
+   "duration": 6.0,
+   "text": "We've scheduled a rigorous test program to ensure our satellite is doing everything it needs to do."
+  },
+  {
+   "start": 157.1,
+   "duration": 7.0,
+   "text": "Following that, we aim to work with mobile network operators to fine-tune ground equipment, software, and operations."
+  },
+  {
+   "start": 164.1,
+   "duration": 8.0,
+   "text": "An experimental license from the Federal Communications Commission in the United States allows us to test in Texas and Hawaii."
+  },
+  {
+   "start": 172.1,
+   "duration": 5.0,
+   "text": "We have testing planned globally, too, across all six inhabited continents."
+  },
+  {
+   "start": 177.1,
+   "duration": 8.0,
+   "text": "And if all goes well, we'll make the first cellular broadband connections from a satellite directly to ordinary mobile phones."
+  },
+  {
+   "start": 185.1,
+   "duration": 6.0,
+   "text": "A major step towards building the world's first space-based cellular broadband network."
+  }
+ ]
+}

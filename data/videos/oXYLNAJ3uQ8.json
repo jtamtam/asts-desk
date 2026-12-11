@@ -1,0 +1,259 @@
+{
+ "video_id": "oXYLNAJ3uQ8",
+ "title": "[AST SpaceMobile Podcast] The first responder opportunity | AST SpaceMobile Explained (Episode 20)",
+ "url": "https://youtu.be/oXYLNAJ3uQ8",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 6.0,
+   "text": "This is episode 20 in the series AST SpaceMobile Explained, the First Responder Opportunity."
+  },
+  {
+   "start": 6.0,
+   "duration": 8.0,
+   "text": "When a wildfire, a hurricane, or a flood hits, the first thing to fail is often the thing everyone depends on, the phone network."
+  },
+  {
+   "start": 14.0,
+   "duration": 9.0,
+   "text": "Towers burn, power goes out, backhaul fiber is cut, and that is exactly when firefighters, paramedics, and police need to talk most."
+  },
+  {
+   "start": 23.0,
+   "duration": 4.0,
+   "text": "This is the opportunity AST SpaceMobile is chasing with first responders."
+  },
+  {
+   "start": 27.0,
+   "duration": 2.0,
+   "text": "Let's start with a system that already exists."
+  },
+  {
+   "start": 29.0,
+   "duration": 5.0,
+   "text": "In the United States, FirstNet is the dedicated public safety network, run by AT&T."
+  },
+  {
+   "start": 34.0,
+   "duration": 5.0,
+   "text": "It gives first responders priority access to the network, and it comes with a fleet of deployable assets,"
+  },
+  {
+   "start": 39.0,
+   "duration": 5.0,
+   "text": "including more than 190 portable cell sites that can be sent to a disaster zone."
+  },
+  {
+   "start": 44.0,
+   "duration": 7.0,
+   "text": "Those assets are impressive, but they take time to reach a site, and in remote areas such as forests, mountains, and rural roads,"
+  },
+  {
+   "start": 51.0,
+   "duration": 5.0,
+   "text": "there may be no tower to restore at all. That gap is what satellite is meant to fill."
+  },
+  {
+   "start": 56.0,
+   "duration": 5.0,
+   "text": "FirstNet has said it is working with AST to add direct-to-cell satellite connectivity to its network,"
+  },
+  {
+   "start": 61.0,
+   "duration": 4.0,
+   "text": "targeting what it calls white space, the areas where its ground network cannot reach."
+  },
+  {
+   "start": 65.0,
+   "duration": 5.0,
+   "text": "FirstNet's president put the idea in a short line. Emergencies do not have a zip code."
+  },
+  {
+   "start": 70.0,
+   "duration": 3.0,
+   "text": "Why does satellite help? Three reasons."
+  },
+  {
+   "start": 73.0,
+   "duration": 5.0,
+   "text": "First, it is already there. A satellite overhead does not need to be driven to a disaster."
+  },
+  {
+   "start": 78.0,
+   "duration": 5.0,
+   "text": "It covers a huge area from the moment it is in place, including places that were never covered before."
+  },
+  {
+   "start": 83.0,
+   "duration": 3.0,
+   "text": "Second, it is independent of the ground."
+  },
+  {
+   "start": 86.0,
+   "duration": 4.0,
+   "text": "If a fire destroys a tower or the power grid fails, the satellite is unaffected."
+  },
+  {
+   "start": 90.0,
+   "duration": 4.0,
+   "text": "A responder with an ordinary phone still has a path to the network."
+  },
+  {
+   "start": 94.0,
+   "duration": 5.0,
+   "text": "Third, it uses standard equipment. First responders do not need to buy and carry new devices."
+  },
+  {
+   "start": 99.0,
+   "duration": 4.0,
+   "text": "The phones they already have can connect, which is critical for budgets and for training."
+  },
+  {
+   "start": 103.0,
+   "duration": 2.0,
+   "text": "What has been tested so far?"
+  },
+  {
+   "start": 105.0,
+   "duration": 5.0,
+   "text": "According to reports, the Texas Department of Public Safety, United States Customs and Border Protection,"
+  },
+  {
+   "start": 110.0,
+   "duration": 5.0,
+   "text": "and a sheriff's office in Boulder County, Colorado, have been testing the service with FirstNet."
+  },
+  {
+   "start": 115.0,
+   "duration": 8.0,
+   "text": "In December 2025, public safety organizations in West Texas connected to the FirstNet network through AST satellites."
+  },
+  {
+   "start": 123.0,
+   "duration": 6.0,
+   "text": "AT&T has planned a beta for select customers and FirstNet users, with a commercial service to follow."
+  },
+  {
+   "start": 129.0,
+   "duration": 5.0,
+   "text": "There is a precedent, too. During the wildfires in Los Angeles in January 2025,"
+  },
+  {
+   "start": 134.0,
+   "duration": 4.0,
+   "text": "T-Mobile and Starlink turned on satellite texting for people in the area,"
+  },
+  {
+   "start": 138.0,
+   "duration": 3.0,
+   "text": "showing how basic messaging can matter in a crisis."
+  },
+  {
+   "start": 141.0,
+   "duration": 4.0,
+   "text": "What are the limits? Early service is expected to be non-continuous,"
+  },
+  {
+   "start": 145.0,
+   "duration": 3.0,
+   "text": "so a connection may come and go as satellites pass."
+  },
+  {
+   "start": 148.0,
+   "duration": 5.0,
+   "text": "Satellite is described by FirstNet as a supplement, not a replacement for the ground network,"
+  },
+  {
+   "start": 153.0,
+   "duration": 2.0,
+   "text": "and indoor performance is a question."
+  },
+  {
+   "start": 155.0,
+   "duration": 2.0,
+   "text": "What comes next?"
+  },
+  {
+   "start": 157.0,
+   "duration": 3.0,
+   "text": "As the constellation grows, coverage becomes more continuous,"
+  },
+  {
+   "start": 160.0,
+   "duration": 5.0,
+   "text": "and the same service can reach beyond fire and police, search and rescue, forestry crews,"
+  },
+  {
+   "start": 165.0,
+   "duration": 4.0,
+   "text": "utilities restoring power, and humanitarian teams working abroad."
+  },
+  {
+   "start": 169.0,
+   "duration": 3.0,
+   "text": "Training and cost matter more than they seem."
+  },
+  {
+   "start": 172.0,
+   "duration": 5.0,
+   "text": "Public safety agencies spend years standardizing on equipment, and they operate on tight budgets."
+  },
+  {
+   "start": 177.0,
+   "duration": 5.0,
+   "text": "A service that works on the phones their staff already carry avoids new purchases and new training."
+  },
+  {
+   "start": 182.0,
+   "duration": 5.0,
+   "text": "It also means volunteers and mutual aid crews, who arrive from other areas with their own phones,"
+  },
+  {
+   "start": 187.0,
+   "duration": 2.0,
+   "text": "are more likely to be covered."
+  },
+  {
+   "start": 189.0,
+   "duration": 3.0,
+   "text": "And FirstNet has described satellite as an addition to what exists today,"
+  },
+  {
+   "start": 192.0,
+   "duration": 4.0,
+   "text": "such as its trucks and portable cell sites, rather than a replacement."
+  },
+  {
+   "start": 196.0,
+   "duration": 3.0,
+   "text": "Think of it as a first layer that is always on,"
+  },
+  {
+   "start": 199.0,
+   "duration": 4.0,
+   "text": "with the deployable assets arriving as a second layer when more capacity is needed."
+  },
+  {
+   "start": 203.0,
+   "duration": 3.0,
+   "text": "This may become the most compelling use of the whole technology,"
+  },
+  {
+   "start": 206.0,
+   "duration": 5.0,
+   "text": "because if a signal is worth one thing, it is worth it when someone's life depends on it."
+  },
+  {
+   "start": 211.0,
+   "duration": 2.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 213.0,
+   "duration": 4.0,
+   "text": "This was Episode 20 in the series, AST Space Mobile Explained."
+  }
+ ]
+}

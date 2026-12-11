@@ -1,0 +1,314 @@
+{
+ "video_id": "nsgkR8MydOI",
+ "title": "[AST SpaceMobile Podcast] Myths and misunderstandings | AST SpaceMobile Explained (Episode 13)",
+ "url": "https://youtu.be/nsgkR8MydOI",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 5.0,
+   "text": "This is episode 13 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 5.0,
+   "duration": 2.0,
+   "text": "Myths and Misunderstandings"
+  },
+  {
+   "start": 7.0,
+   "duration": 5.0,
+   "text": "When people first hear about AST SpaceMobile, the same misunderstandings come up."
+  },
+  {
+   "start": 12.0,
+   "duration": 2.0,
+   "text": "Let's clear up the most common ones."
+  },
+  {
+   "start": 14.0,
+   "duration": 6.0,
+   "text": "Myth 1. It is just Starlink. It is not. Starlink broadband needs a dish."
+  },
+  {
+   "start": 20.0,
+   "duration": 5.0,
+   "text": "AST is built to connect to the phone in your pocket. Different product, different design."
+  },
+  {
+   "start": 25.0,
+   "duration": 5.0,
+   "text": "SpaceX also has its own direct-to-sell service, and that is a competitor, not the same company."
+  },
+  {
+   "start": 30.0,
+   "duration": 5.0,
+   "text": "Myth 2. You need a special phone. The whole point of the design is that you do not."
+  },
+  {
+   "start": 35.0,
+   "duration": 4.0,
+   "text": "The company says the service works with standard, unmodified smartphones,"
+  },
+  {
+   "start": 39.0,
+   "duration": 4.0,
+   "text": "using the same 4G and 5G technology your phone already supports."
+  },
+  {
+   "start": 43.0,
+   "duration": 3.0,
+   "text": "Compatibility will still depend on your carrier and phone model,"
+  },
+  {
+   "start": 46.0,
+   "duration": 3.0,
+   "text": "so check your carrier's list once service launches."
+  },
+  {
+   "start": 49.0,
+   "duration": 5.0,
+   "text": "Myth 3. It replaces cell towers. No. It fills the gaps between them."
+  },
+  {
+   "start": 54.0,
+   "duration": 4.0,
+   "text": "Towers are far more efficient in cities where lots of people are close together."
+  },
+  {
+   "start": 58.0,
+   "duration": 3.0,
+   "text": "Satellites are for the places towers do not reach."
+  },
+  {
+   "start": 61.0,
+   "duration": 5.0,
+   "text": "Both FirstNet and the carriers describe satellite as a supplement, not a replacement."
+  },
+  {
+   "start": 66.0,
+   "duration": 3.0,
+   "text": "Myth 4. It is only for emergencies."
+  },
+  {
+   "start": 69.0,
+   "duration": 4.0,
+   "text": "Emergencies are an important use, but the plan is regular service."
+  },
+  {
+   "start": 73.0,
+   "duration": 3.0,
+   "text": "Voice, text, and data in places with no signal."
+  },
+  {
+   "start": 76.0,
+   "duration": 3.0,
+   "text": "Many phones can already send an emergency text by satellite."
+  },
+  {
+   "start": 79.0,
+   "duration": 3.0,
+   "text": "This aims to be a normal connection."
+  },
+  {
+   "start": 82.0,
+   "duration": 4.0,
+   "text": "Myth 5. You will have continuous coverage on day one. Not exactly."
+  },
+  {
+   "start": 86.0,
+   "duration": 4.0,
+   "text": "The first service with AT&T and Verizon is expected to be non-continuous."
+  },
+  {
+   "start": 90.0,
+   "duration": 3.0,
+   "text": "Connections will come and go as satellites pass overhead,"
+  },
+  {
+   "start": 93.0,
+   "duration": 3.0,
+   "text": "and the gaps shrink as more satellites launch."
+  },
+  {
+   "start": 96.0,
+   "duration": 3.0,
+   "text": "The company talks about around 90 satellites for continuous service."
+  },
+  {
+   "start": 99.0,
+   "duration": 4.0,
+   "text": "Myth 6. It will be as fast as 5G in the city. No."
+  },
+  {
+   "start": 103.0,
+   "duration": 3.0,
+   "text": "Satellite beams are shared across large areas."
+  },
+  {
+   "start": 106.0,
+   "duration": 5.0,
+   "text": "The company has reported peak speeds near 100 megabits per second, but peak is not typical."
+  },
+  {
+   "start": 111.0,
+   "duration": 3.0,
+   "text": "For heavy streaming in a crowded area, terrestrial networks win."
+  },
+  {
+   "start": 114.0,
+   "duration": 4.0,
+   "text": "Myth 7. It works everywhere, including indoors."
+  },
+  {
+   "start": 118.0,
+   "duration": 5.0,
+   "text": "Like most satellite signals, performance is best outdoors with a clear view of the sky."
+  },
+  {
+   "start": 123.0,
+   "duration": 5.0,
+   "text": "How well it will work inside a car or building is something to watch as service rolls out."
+  },
+  {
+   "start": 128.0,
+   "duration": 5.0,
+   "text": "Myth 8. You will sign up with AST. You will not."
+  },
+  {
+   "start": 133.0,
+   "duration": 4.0,
+   "text": "AST sells to carriers. You would use it through your existing mobile plan."
+  },
+  {
+   "start": 137.0,
+   "duration": 3.0,
+   "text": "Each carrier decides price and packaging."
+  },
+  {
+   "start": 140.0,
+   "duration": 4.0,
+   "text": "Myth 9. The technology is proven, so the business is."
+  },
+  {
+   "start": 144.0,
+   "duration": 2.0,
+   "text": "These are different things."
+  },
+  {
+   "start": 146.0,
+   "duration": 5.0,
+   "text": "The company has shown calls, video, and data from space to standard phones."
+  },
+  {
+   "start": 151.0,
+   "duration": 6.0,
+   "text": "But building dozens of satellites, launching them on time, and serving millions of users is a separate challenge."
+  },
+  {
+   "start": 157.0,
+   "duration": 2.0,
+   "text": "So here is the short version."
+  },
+  {
+   "start": 159.0,
+   "duration": 5.0,
+   "text": "It is a real phone service, from space, for ordinary phones, through your carrier."
+  },
+  {
+   "start": 164.0,
+   "duration": 3.0,
+   "text": "It starts limited, and it grows."
+  },
+  {
+   "start": 167.0,
+   "duration": 2.0,
+   "text": "A few more questions come up often."
+  },
+  {
+   "start": 169.0,
+   "duration": 2.0,
+   "text": "Will it drain my battery?"
+  },
+  {
+   "start": 171.0,
+   "duration": 3.0,
+   "text": "A satellite link generally needs more power than a nearby tower,"
+  },
+  {
+   "start": 174.0,
+   "duration": 4.0,
+   "text": "so expect some extra drain, especially when the signal is weak."
+  },
+  {
+   "start": 178.0,
+   "duration": 2.0,
+   "text": "Will it work on any carrier?"
+  },
+  {
+   "start": 180.0,
+   "duration": 3.0,
+   "text": "Only on carriers that have an agreement with a satellite provider,"
+  },
+  {
+   "start": 183.0,
+   "duration": 3.0,
+   "text": "and in countries where service has been approved."
+  },
+  {
+   "start": 186.0,
+   "duration": 2.0,
+   "text": "Is it available now?"
+  },
+  {
+   "start": 188.0,
+   "duration": 2.0,
+   "text": "Not as a full commercial service."
+  },
+  {
+   "start": 190.0,
+   "duration": 6.0,
+   "text": "Testing and beta programs are underway, and the first service is expected to have limited coverage."
+  },
+  {
+   "start": 196.0,
+   "duration": 2.0,
+   "text": "Is it regulated?"
+  },
+  {
+   "start": 198.0,
+   "duration": 6.0,
+   "text": "Yes. Like any cellular service, it needs licenses and approvals, country by country."
+  },
+  {
+   "start": 204.0,
+   "duration": 2.0,
+   "text": "And will it make towers obsolete?"
+  },
+  {
+   "start": 206.0,
+   "duration": 5.0,
+   "text": "No. The ground network remains the backbone, and satellite fills in around it."
+  },
+  {
+   "start": 211.0,
+   "duration": 5.0,
+   "text": "If you keep these points in mind, most of the hype and the skepticism will make more sense."
+  },
+  {
+   "start": 216.0,
+   "duration": 4.0,
+   "text": "If you hear a claim that sounds like magic, ask what it means in practice."
+  },
+  {
+   "start": 220.0,
+   "duration": 3.0,
+   "text": "That habit will serve you well in this field."
+  },
+  {
+   "start": 223.0,
+   "duration": 5.0,
+   "text": "Thanks for watching. This was Episode 13 in the series AST Space Mobile Explained."
+  }
+ ]
+}

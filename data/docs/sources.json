@@ -1,0 +1,442 @@
+{
+  "_about": "One entry per file in data/docs/. 'published' is the date the document became public (filing, release or signature date; for FCC orders, the release date). docs_index.py copies these onto every chunk, so answers can say when a fact was published.",
+  "_example.htm": {
+    "title": "<document title>",
+    "published": "YYYY-MM-DD",
+    "url": "<source URL>"
+  },
+  "kook_report_code_red_1_asts.pdf": {
+    "title": "The Kook Report - Code Red 1: ASTS (The DD), public edition",
+    "published": "2026-04-08",
+    "url": "",
+    "author": "The Kook Report (independent investor research; bullish on ASTS)",
+    "_note": "PDF dated by its last-modified date (created 2026-01-16). No public URL: cite the file name. Republished with the publisher's authorization."
+  },
+  "asts_q3_2026_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q3 2026 Quarterly Business Update (slides shown on the 2026-11-09 call)",
+    "published": "2026-11-09",
+    "url": "https://irp.cdn-website.com/bbb776b9/files/uploaded/AST+SpaceMobile+Q3+2026+Business+Update_vF.pdf"
+  },
+  "asts_q2_2026_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q2 2026 Quarterly Business Update (slides shown on the 2026-08-10 call)",
+    "published": "2026-08-10",
+    "url": "https://irp.cdn-website.com/bbb776b9/files/uploaded/AST+SpaceMobile+Q2+2026+Business+Update_vF.pdf"
+  },
+  "asts_q1_2026_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q1 2026 Quarterly Business Update (slides shown on the 2026-05-11 call)",
+    "published": "2026-05-11",
+    "url": "https://irp.cdn-website.com/bbb776b9/files/uploaded/AST+SpaceMobile+Q1+2026+Quarterly+Business+Update_vFF.pdf"
+  },
+  "asts_q4_2025_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q4 2025 Quarterly Business Update (slides shown on the 2026-03-02 call)",
+    "published": "2026-03-02",
+    "url": "https://irp.cdn-website.com/bbb776b9/files/uploaded/AST+SpaceMobile+Q4+2025+Quarterly+Business+Update_vF_.pdf"
+  },
+  "asts_q3_2025_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q3 2025 Quarterly Business Update (slides shown on the 2025-11-10 call)",
+    "published": "2025-11-10",
+    "url": "https://irp.cdn-website.com/bbb776b9/files/uploaded/AST-SpaceMobile-Q3-2025-Quarterly-Business-Update_vF-b3e99857.pdf"
+  },
+  "asts_q2_2025_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q2 2025 Quarterly Business Update (slides shown on the 2025-08-11 call)",
+    "published": "2025-08-11",
+    "url": "https://irp.cdn-website.com/1fadf91c/files/uploaded/AST+SpaceMobile+Q2+2025+Quarterly+Business+Update_vF.pdf"
+  },
+  "asts_q1_2025_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q1 2025 Quarterly Business Update (slides shown on the 2025-05-12 call)",
+    "published": "2025-05-12",
+    "url": "https://irp.cdn-website.com/1fadf91c/files/uploaded/AST_SpaceMobile_Q1_2025_Quarterly_Business_Update_vF.pdf"
+  },
+  "asts_q4_2024_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q4 2024 Quarterly Business Update (slides shown on the 2025-03-04 call)",
+    "published": "2025-03-04",
+    "url": "https://irp.cdn-website.com/1fadf91c/files/uploaded/AST_SpaceMobile_Q4_2024_Quarterly_Business_Update_vF.pdf"
+  },
+  "asts_q3_2024_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q3 2024 Quarterly Business Update (slides shown on the 2024-11-14 call)",
+    "published": "2024-11-14",
+    "url": "https://irp.cdn-website.com/1fadf91c/files/uploaded/AST_SpaceMobile_Q3_2024_Quarterly_Business_Update_vF_.pdf"
+  },
+  "asts_q2_2024_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q2 2024 Quarterly Business Update (slides shown on the 2024-08-14 call)",
+    "published": "2024-08-14",
+    "url": "https://irp.cdn-website.com/1fadf91c/files/uploaded/AST_SpaceMobile_Q2_2024_Quarterly_Business_Update_8.14.pdf"
+  },
+  "asts_q1_2024_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q1 2024 Quarterly Business Update (slides shown on the 2024-05-15 call)",
+    "published": "2024-05-15",
+    "url": "https://irp.cdn-website.com/1fadf91c/files/uploaded/AST_SpaceMobile_Q1_2024_Quarterly_Business_Update_vF_(1).pdf"
+  },
+  "asts_q4_2023_business_update_slides.pdf": {
+    "title": "AST SpaceMobile Q4 2023 Quarterly Business Update (slides shown on the 2024-04-01 call)",
+    "published": "2024-04-01",
+    "url": "https://irp.cdn-website.com/1fadf91c/files/uploaded/AST%20SpaceMobile%20Q4%202023%20Quarterly%20Business%20Update%20vF.pdf"
+  },
+  "fcc_2019_els_0047_ex_cn_2019_bluewalker1_ttc_license.pdf": {
+    "title": "Experimental Radio Station Construction Permit and License, Call Sign WK2XCX (File No. 0047-EX-CN-2019)",
+    "published": "2019-06-28",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=233167",
+    "issued_by": "FCC",
+    "doc_id": "ELS 0047-EX-CN-2019"
+  },
+  "fcc_2020_sat_01501_pn_ast_pdr_accepted.pdf": {
+    "title": "Space Station Applications Accepted for Filing, Report No. SAT-01501",
+    "published": "2020-10-02",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-367287A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-367287A1 (Report SAT-01501)"
+  },
+  "fcc_2020_sat_01509_pn_ast_amendment_accepted.pdf": {
+    "title": "Space Station Applications Accepted for Filing, Report No. SAT-01509",
+    "published": "2020-11-06",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-368002A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-368002A1 (Report SAT-01509)"
+  },
+  "ast_2021_els_1059_ex_cn_2020_bluewalker3_narrative.pdf": {
+    "title": "AST&Science LLC 1059-EX-CN-2020 Application for Conventional Experimental License, August 2021 Update",
+    "published": "2021-08",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=281536",
+    "issued_by": "AST",
+    "doc_id": "ELS 1059-EX-CN-2020"
+  },
+  "fcc_2024_els_2053_ex_st_2024_att_scs_test_sta.pdf": {
+    "title": "Experimental Special Temporary Authorization, Call Sign WY9XOX (File No. 2053-EX-ST-2024)",
+    "published": "2024-01-23",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=367035",
+    "issued_by": "FCC",
+    "doc_id": "ELS 2053-EX-ST-2024"
+  },
+  "fcc_2024_sat_01812_pn_ast_248_sat_request_accepted.pdf": {
+    "title": "Space Station Applications Accepted for Filing, Report No. SAT-01812",
+    "published": "2024-04-05",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-401693A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-401693A1 (Report SAT-01812)"
+  },
+  "fcc_2024_da_24_756_order_bluebirds_1_5.pdf": {
+    "title": "Order and Authorization, AST&Science LLC Application to Launch and Operate a Non-Geostationary Orbit V-band System (DA 24-756)",
+    "published": "2024-08-02",
+    "url": "https://docs.fcc.gov/public/attachments/DA-24-756A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 24-756"
+  },
+  "fcc_2025_els_2173_ex_st_2024_vodafone_test_sta.pdf": {
+    "title": "Experimental Special Temporary Authorization, Call Sign WY9XMJ (File No. 2173-EX-ST-2024)",
+    "published": "2025-01-03",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=365987",
+    "issued_by": "FCC",
+    "doc_id": "ELS 2173-EX-ST-2024"
+  },
+  "fcc_2025_els_0369_ex_st_2025_rakuten_japan_sta.pdf": {
+    "title": "Experimental Special Temporary Authorization, Call Sign WY9XZW (File No. 0369-EX-ST-2025)",
+    "published": "2025-04-07",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=372773",
+    "issued_by": "FCC",
+    "doc_id": "ELS 0369-EX-ST-2025"
+  },
+  "fcc_2025_els_0285_ex_st_2025_firstnet_band14_sta.pdf": {
+    "title": "Experimental Special Temporary Authorization, Call Sign WY9XQW (File No. 0285-EX-ST-2025)",
+    "published": "2025-04-15",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=373361",
+    "issued_by": "FCC",
+    "doc_id": "ELS 0285-EX-ST-2025"
+  },
+  "ast_2025_els_0284_ex_cn_2025_fm1_application_narrative.pdf": {
+    "title": "Application for Experimental Authority to Launch and Operate the FM1 NGSO Satellite (File No. 0284-EX-CN-2025)",
+    "published": "2025-04-21",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=371448",
+    "issued_by": "AST",
+    "doc_id": "ELS 0284-EX-CN-2025"
+  },
+  "ast_2025_sat_mod_20250612_00145_scs_248_sat_application.pdf": {
+    "title": "Application for Modification of License to Launch and Operate the SpaceMobile Non-Geostationary Satellite System (ICFS SAT-MOD-20250612-00145), as posted in SB Docket 25-201 (redacted Annex B)",
+    "published": "2025-06-12",
+    "url": "https://www.fcc.gov/ecfs/documents/106201991509823/1",
+    "issued_by": "AST",
+    "doc_id": "ICFS SAT-MOD-20250612-00145"
+  },
+  "fcc_2025_da_25_532_pn_ast_mod_accepted.pdf": {
+    "title": "Space Bureau Accepts for Filing AST & Science, LLC Modification Application (DA 25-532)",
+    "published": "2025-06-20",
+    "url": "https://docs.fcc.gov/public/attachments/DA-25-532A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 25-532"
+  },
+  "fcc_2025_sat_01931_pn_clarifies_da_25_532.pdf": {
+    "title": "Applications Accepted for Filing, Report No. SAT-01931",
+    "published": "2025-07-03",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-412671A2.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-412671A2 (Report SAT-01931)"
+  },
+  "fcc_2025_els_0284_ex_cn_2025_fm1_license.pdf": {
+    "title": "Experimental Radio Station Construction Permit and License, Call Sign WP2XRX (File No. 0284-EX-CN-2025)",
+    "published": "2025-07-11",
+    "url": "https://apps.fcc.gov/els/GetAtt.html?id=380200",
+    "issued_by": "FCC",
+    "doc_id": "ELS 0284-EX-CN-2025"
+  },
+  "fcc_2025_da_25_815_pn_scs_applications_accepted.pdf": {
+    "title": "SB, WTB and PSHSB Accept for Filing Applications of AST & Science, LLC and AT&T, Verizon, and FirstNet Requesting Supplemental Coverage from Space Authorization and Seek Comment on Waiver Requests (DA 25-815)",
+    "published": "2025-09-05",
+    "url": "https://docs.fcc.gov/public/attachments/DA-25-815A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 25-815"
+  },
+  "fcc_2025_sat_01960_pn_fm2_mod_accepted.pdf": {
+    "title": "Applications Accepted for Filing, Report No. SAT-01960",
+    "published": "2025-12-19",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-416521A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-416521A1 (Report SAT-01960)"
+  },
+  "fcc_2026_sat_01970_pn_ligado_skyterra_next_on_ast.pdf": {
+    "title": "Applications Accepted for Filing, Report No. SAT-01970",
+    "published": "2026-01-30",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-418355A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-418355A1 (Report SAT-01970)"
+  },
+  "fcc_2026_da_26_130_actions_taken_ast_stas.pdf": {
+    "title": "Actions Taken, Report No. SAT-01973 (DA 26-130)",
+    "published": "2026-02-06",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-130A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 26-130 (Report SAT-01973)"
+  },
+  "fcc_2026_sat_01974_pn_ast_2ghz_mods_accepted.pdf": {
+    "title": "Applications Accepted for Filing, Report No. SAT-01974",
+    "published": "2026-02-13",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-418650A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-418650A1 (Report SAT-01974)"
+  },
+  "fcc_2026_da_26_391_order_scs_248_sats.pdf": {
+    "title": "Authorization and Order, AST & Science, LLC (SB Docket 25-201, Call Sign S3065) (DA 26-391)",
+    "published": "2026-04-21",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-391A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 26-391"
+  },
+  "fcc_2026_da_26_398_order_2ghz_mss_ast_dismissed.pdf": {
+    "title": "Order, Space Exploration Holdings et al.; AST & Science LLC; EchoStar 2 GHz MSS (DA 26-398)",
+    "published": "2026-04-23",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-398A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 26-398"
+  },
+  "fcc_2026_da_26_402_actions_taken_ast_grants.pdf": {
+    "title": "Actions Taken, Report No. SAT-01995 (DA 26-402)",
+    "published": "2026-04-24",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-402A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 26-402 (Report SAT-01995)"
+  },
+  "fcc_2026_da_26_398_erratum.pdf": {
+    "title": "Erratum to DA 26-398",
+    "published": "2026-04-27",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-421067A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DOC-421067A1 (Erratum, DA 26-398)"
+  },
+  "fcc_2026_da_26_488_actions_taken_ast_stas.pdf": {
+    "title": "Actions Taken, Report No. SAT-02000 (DA 26-488)",
+    "published": "2026-05-15",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-488A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 26-488 (Report SAT-02000)"
+  },
+  "fcc_2026_da_26_552_pn_ast_imt_vband_mod_accepted.pdf": {
+    "title": "Applications Accepted for Filing, Report No. SAT-02038 (DA 26-552)",
+    "published": "2026-09-18",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-425160A1.pdf",
+    "issued_by": "FCC",
+    "doc_id": "DA 26-552 (Report SAT-02038)"
+  },
+  "asts_10k_fy2023.htm": {
+    "title": "AST SpaceMobile Form 10-K, fiscal year ended 2023-12-31",
+    "published": "2024-04-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024039342/asts-20231231.htm"
+  },
+  "asts_10k_fy2024.htm": {
+    "title": "AST SpaceMobile Form 10-K, fiscal year ended 2024-12-31",
+    "published": "2025-03-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm"
+  },
+  "asts_10k_fy2025.htm": {
+    "title": "AST SpaceMobile Form 10-K, fiscal year ended 2025-12-31",
+    "published": "2026-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm"
+  },
+  "asts_10q_q1_2024.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2024-03-31",
+    "published": "2024-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024060499/asts-20240331.htm"
+  },
+  "asts_10q_q1_2025.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2025-03-31",
+    "published": "2025-05-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025069403/asts-20250331.htm"
+  },
+  "asts_10q_q1_2026.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2026-03-31",
+    "published": "2026-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526216950/asts-20260331.htm"
+  },
+  "asts_10q_q2_2024.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2024-06-30",
+    "published": "2024-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024097099/asts-20240630.htm"
+  },
+  "asts_10q_q2_2025.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2025-06-30",
+    "published": "2025-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025106627/asts-20250630.htm"
+  },
+  "asts_10q_q2_2025_amendment.htm": {
+    "title": "AST SpaceMobile Form 10-Q/A (amendment), quarter ended 2025-06-30",
+    "published": "2025-09-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025114605/asts-20250630.htm"
+  },
+  "asts_10q_q2_2026.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2026-06-30",
+    "published": "2026-08-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526342550/asts-20260630.htm"
+  },
+  "asts_10q_q3_2024.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2024-09-30",
+    "published": "2024-11-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024127101/asts-20240930.htm"
+  },
+  "asts_10q_q3_2025.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2025-09-30",
+    "published": "2025-11-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312525274391/asts-20250930.htm"
+  },
+  "asts_10q_q3_2026.htm": {
+    "title": "AST SpaceMobile Form 10-Q, quarter ended 2026-09-30",
+    "published": "2026-11-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm"
+  },
+  "asts_8k_2024-01-18_financing_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Secures Strategic Investment From AT&T, Google and Vodafone Investment and strategic agreements accelerate AST SpaceMobile’s mission to close th",
+    "published": "2024-01-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315224002914/ex99-1.htm"
+  },
+  "asts_8k_2024-04-01_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Fourth Quarter and Full Year 2023 Results",
+    "published": "2024-04-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024039386/asts-ex99_1.htm"
+  },
+  "asts_8k_2024-05-15_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and First Quarter 2024 Results",
+    "published": "2024-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024060494/asts-ex99_1.htm"
+  },
+  "asts_8k_2024-08-14_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Second Quarter 2024 Results",
+    "published": "2024-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024097095/asts-ex99_1.htm"
+  },
+  "asts_8k_2024-11-14_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Third Quarter 2024 Results",
+    "published": "2024-11-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024127096/asts-ex99_1.htm"
+  },
+  "asts_8k_2025-01-22_financing_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: Recent Developments Preliminary Estimated Results for the Three Months and Year Ended",
+    "published": "2025-01-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315225003231/ex99-1.htm"
+  },
+  "asts_8k_2025-01-22_financing_ex99_2.htm": {
+    "title": "8-K exhibit 99.2: AST SpaceMobile Announces Proposed Private Offering of $400.0 Million of Convertible Senior Notes Due 2032",
+    "published": "2025-01-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315225003231/ex99-2.htm"
+  },
+  "asts_8k_2025-03-04_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Fourth Quarter and Full Year 2024 Results",
+    "published": "2025-03-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025031954/asts-ex99_1.htm"
+  },
+  "asts_8k_2025-05-12_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and First Quarter 2025 Results",
+    "published": "2025-05-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025069317/asts-ex99_1.htm"
+  },
+  "asts_8k_2025-07-24_financing_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Announces Proposed Private Offering of $500.0 Million of Convertible Senior Notes Due 2032",
+    "published": "2025-07-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315225011384/ex99-1.htm"
+  },
+  "asts_8k_2025-07-24_financing_ex99_2.htm": {
+    "title": "8-K exhibit 99.2: AST SpaceMobile Announces Proposed Repurchase of up to $135.0 Million Convertible Senior Notes to be Funded By Concurrent Registered Direct Offering of Class A",
+    "published": "2025-07-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315225011384/ex99-2.htm"
+  },
+  "asts_8k_2025-08-11_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Second Quarter 2025 Results",
+    "published": "2025-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025106610/asts-ex99_1.htm"
+  },
+  "asts_8k_2025-10-21_financing_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Announces Proposed Private Offering of $850.0 Million of Convertible Senior Notes Due 2036",
+    "published": "2025-10-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315225018802/ex99-1.htm"
+  },
+  "asts_8k_2025-10-21_financing_ex99_2.htm": {
+    "title": "8-K exhibit 99.2: AST SpaceMobile Announces Proposed Repurchase of up to $50.0 Million Convertible Senior Notes to be Funded By Concurrent Registered Direct Offering of Class A C",
+    "published": "2025-10-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315225018802/ex99-2.htm"
+  },
+  "asts_8k_2025-11-10_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Third Quarter 2025 Results Over $1 billion in aggregate contracted revenue commitments from partners reflect robust",
+    "published": "2025-11-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312525274360/asts-ex99_1.htm"
+  },
+  "asts_8k_2026-02-11_financing_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: Supplemental risk factors filed with the convertible notes offering",
+    "published": "2026-02-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226006223/ex99-1.htm"
+  },
+  "asts_8k_2026-02-11_financing_ex99_2.htm": {
+    "title": "8-K exhibit 99.2: AST SpaceMobile Announces Proposed Private Offering of $1.0 Billion of Convertible Senior Notes Due 2036",
+    "published": "2026-02-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226006223/ex99-2.htm"
+  },
+  "asts_8k_2026-02-11_financing_ex99_3.htm": {
+    "title": "8-K exhibit 99.3: AST SpaceMobile Announces Proposed Repurchases of up to $300.0 Million Convertible Senior Notes to be Funded By Concurrent Registered Direct Offerings of Class",
+    "published": "2026-02-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226006223/ex99-3.htm"
+  },
+  "asts_8k_2026-03-02_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Fourth Quarter and Full Year 2025 Results Reported revenue of $70.9 million for the full year 2025, driven by mobil",
+    "published": "2026-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000005/asts-ex99_1.htm"
+  },
+  "asts_8k_2026-05-11_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and First Quarter 2026 Results Network deployment continues with next orbital launch in mid-June with BlueBird 8, BlueB",
+    "published": "2026-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526216946/asts-ex99_1.htm"
+  },
+  "asts_8k_2026-07-15_financing_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Announces Proposed Private Offering of $1.0 Billion of Convertible Senior Notes Due 2034",
+    "published": "2026-07-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226033365/ex99-1.htm"
+  },
+  "asts_8k_2026-08-10_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Second Quarter 2026 Results Signed partnerships with over 60 MNO partners globally who collectively cover over 3 bi",
+    "published": "2026-08-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526342540/asts-ex99_1.htm"
+  },
+  "asts_8k_2026-11-09_results_ex99_1.htm": {
+    "title": "8-K exhibit 99.1: AST SpaceMobile Provides Business Update and Third Quarter 2026 Results Nationwide intermittent service activation in the United States and other key markets be",
+    "published": "2026-11-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453758/asts-ex99_1.htm"
+  },
+  "d2d_regulatory_brief_2026-05-04.md": {
+    "title": "Direct-to-Device Regulatory Brief: AST SpaceMobile after the FCC's April 2026 order",
+    "published": "2026-05-04",
+    "url": ""
+  }
+}

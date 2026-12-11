@@ -1,0 +1,389 @@
+{
+ "video_id": "vofE0LyLftQ",
+ "title": "[AST SpaceMobile Podcast] Going global | AST SpaceMobile Explained (Episode 9)",
+ "url": "https://youtu.be/vofE0LyLftQ",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 5.5,
+   "text": "This is Episode 9 in the series AST SpaceMobile Explained, Going Global."
+  },
+  {
+   "start": 5.5,
+   "duration": 2.22,
+   "text": "A satellite does not care about borders."
+  },
+  {
+   "start": 7.72,
+   "duration": 2.14,
+   "text": "Governments and regulators do."
+  },
+  {
+   "start": 9.86,
+   "duration": 6.0,
+   "text": "That is the central challenge and the central opportunity of AST SpaceMobile Going Global."
+  },
+  {
+   "start": 15.86,
+   "duration": 1.76,
+   "text": "Here is the idea."
+  },
+  {
+   "start": 17.62,
+   "duration": 3.24,
+   "text": "A constellation in low-Earth orbit passes over every country."
+  },
+  {
+   "start": 20.86,
+   "duration": 2.94,
+   "text": "If the same satellites can serve many carriers in many places,"
+  },
+  {
+   "start": 23.8,
+   "duration": 3.52,
+   "text": "each additional partner adds revenue without adding hardware."
+  },
+  {
+   "start": 27.34,
+   "duration": 3.5,
+   "text": "That is the logic behind the company's list of more than 60 operator partners,"
+  },
+  {
+   "start": 30.84,
+   "duration": 2.34,
+   "text": "covering over 3 billion subscribers."
+  },
+  {
+   "start": 33.18,
+   "duration": 2.34,
+   "text": "But every country has its own approvals."
+  },
+  {
+   "start": 35.52,
+   "duration": 4.46,
+   "text": "The service needs spectrum permission, a license, and a ground station."
+  },
+  {
+   "start": 39.98,
+   "duration": 3.06,
+   "text": "The company says it has been scaling ground integration across a set of markets"
+  },
+  {
+   "start": 43.04,
+   "duration": 2.98,
+   "text": "that together hold about 2.9 billion people."
+  },
+  {
+   "start": 46.02,
+   "duration": 6.36,
+   "text": "The list includes the United States, Canada, the United Kingdom, India, Brazil, Spain,"
+  },
+  {
+   "start": 52.38,
+   "duration": 6.66,
+   "text": "Germany, France, Romania, Saudi Arabia, Japan, New Zealand, the Philippines,"
+  },
+  {
+   "start": 59.04,
+   "duration": 4.06,
+   "text": "Cote d'Ivoire, Kenya, Nigeria, and Senegal."
+  },
+  {
+   "start": 63.1,
+   "duration": 1.78,
+   "text": "Let's look at the main regions."
+  },
+  {
+   "start": 64.88,
+   "duration": 1.3,
+   "text": "Europe."
+  },
+  {
+   "start": 66.18,
+   "duration": 4.26,
+   "text": "Vodafone and AST created a joint venture called Satco, headquartered in Luxembourg,"
+  },
+  {
+   "start": 70.44,
+   "duration": 3.16,
+   "text": "to distribute the service to mobile operators across Europe."
+  },
+  {
+   "start": 73.6,
+   "duration": 2.74,
+   "text": "The companies call it a sovereign integrated satellite service"
+  },
+  {
+   "start": 76.34,
+   "duration": 2.6,
+   "text": "with an operations center planned in Germany."
+  },
+  {
+   "start": 78.94,
+   "duration": 5.3,
+   "text": "Orange, Telefonica, Deutsche Telekom, and Vodafone Ukraine are part of the integration work,"
+  },
+  {
+   "start": 84.24,
+   "duration": 4.16,
+   "text": "and the companies say operators in 21 EU countries have expressed interest."
+  },
+  {
+   "start": 88.4,
+   "duration": 1.24,
+   "text": "Japan."
+  },
+  {
+   "start": 89.64,
+   "duration": 2.16,
+   "text": "Rakuten is a longtime partner."
+  },
+  {
+   "start": 91.8,
+   "duration": 2.3,
+   "text": "The two companies formed a 50-50 joint venture,"
+  },
+  {
+   "start": 94.1,
+   "duration": 2.34,
+   "text": "and Japan's Ministry of Internal Affairs and Communications"
+  },
+  {
+   "start": 96.44,
+   "duration": 3.3,
+   "text": "selected it for a national satellite direct-to-sell program."
+  },
+  {
+   "start": 99.74,
+   "duration": 3.22,
+   "text": "The Japanese government has committed around 150 billion yen,"
+  },
+  {
+   "start": 102.96,
+   "duration": 3.68,
+   "text": "about $922 million over three years."
+  },
+  {
+   "start": 106.64,
+   "duration": 1.46,
+   "text": "The Middle East."
+  },
+  {
+   "start": 108.16,
+   "duration": 2.74,
+   "text": "STC Group, Saudi Arabia's largest operator,"
+  },
+  {
+   "start": 110.9,
+   "duration": 4.66,
+   "text": "signed a 10-year agreement covering Saudi Arabia and select markets across the region."
+  },
+  {
+   "start": 115.56,
+   "duration": 1.1,
+   "text": "Africa."
+  },
+  {
+   "start": 116.66,
+   "duration": 2.34,
+   "text": "Vodafone's agreement extends to Africa,"
+  },
+  {
+   "start": 119.0,
+   "duration": 3.7,
+   "text": "and Axian Telecom announced a partnership in March 2026"
+  },
+  {
+   "start": 122.7,
+   "duration": 3.2,
+   "text": "to bring direct-to-device service across its markets."
+  },
+  {
+   "start": 125.9,
+   "duration": 4.06,
+   "text": "Vodacom, MTN, and Orange are also on the partner list."
+  },
+  {
+   "start": 129.96,
+   "duration": 1.24,
+   "text": "North America."
+  },
+  {
+   "start": 131.2,
+   "duration": 4.66,
+   "text": "Beyond AT&T and Verizon, Telus and Bell in Canada are partners."
+  },
+  {
+   "start": 135.88,
+   "duration": 3.08,
+   "text": "Why does a global footprint matter beyond revenue?"
+  },
+  {
+   "start": 138.96,
+   "duration": 1.52,
+   "text": "There is a network effect."
+  },
+  {
+   "start": 140.48,
+   "duration": 3.1,
+   "text": "A traveler could keep working coverage across borders."
+  },
+  {
+   "start": 143.58,
+   "duration": 3.64,
+   "text": "A global shipping or logistics firm could rely on one network."
+  },
+  {
+   "start": 147.22,
+   "duration": 2.2,
+   "text": "And the more countries that adopt the same system,"
+  },
+  {
+   "start": 149.42,
+   "duration": 2.9,
+   "text": "the cheaper each satellite becomes per user."
+  },
+  {
+   "start": 152.32,
+   "duration": 1.46,
+   "text": "There is a tension, though."
+  },
+  {
+   "start": 153.78,
+   "duration": 3.78,
+   "text": "Countries increasingly want local control over critical infrastructure."
+  },
+  {
+   "start": 157.56,
+   "duration": 2.52,
+   "text": "That is why sovereign structures, like SACCO in Europe"
+  },
+  {
+   "start": 160.08,
+   "duration": 2.94,
+   "text": "and the joint venture in Japan, are becoming part of the model,"
+  },
+  {
+   "start": 163.02,
+   "duration": 2.0,
+   "text": "and we cover that in a later video."
+  },
+  {
+   "start": 165.08,
+   "duration": 2.66,
+   "text": "What does the traveler's experience look like?"
+  },
+  {
+   "start": 167.74,
+   "duration": 3.24,
+   "text": "Imagine flying from London to Nairobi to Riyadh."
+  },
+  {
+   "start": 170.98,
+   "duration": 2.5,
+   "text": "Today, each country means a different roaming agreement,"
+  },
+  {
+   "start": 173.48,
+   "duration": 2.14,
+   "text": "different coverage, and different prices."
+  },
+  {
+   "start": 175.62,
+   "duration": 1.86,
+   "text": "In the world AST is aiming for,"
+  },
+  {
+   "start": 177.48,
+   "duration": 3.2,
+   "text": "partner operators in these countries all use the same satellites,"
+  },
+  {
+   "start": 180.68,
+   "duration": 1.74,
+   "text": "which makes roaming between them simpler"
+  },
+  {
+   "start": 182.42,
+   "duration": 1.7,
+   "text": "and opens the possibility of coverage"
+  },
+  {
+   "start": 184.12,
+   "duration": 2.96,
+   "text": "that follows you across borders and over oceans."
+  },
+  {
+   "start": 187.08,
+   "duration": 1.96,
+   "text": "The same applies to shipping and aviation,"
+  },
+  {
+   "start": 189.04,
+   "duration": 2.84,
+   "text": "where a vessel or aircraft passes through many jurisdictions"
+  },
+  {
+   "start": 191.88,
+   "duration": 1.5,
+   "text": "in a single trip."
+  },
+  {
+   "start": 193.38,
+   "duration": 2.7,
+   "text": "Of course, regulators still have the final say in each country,"
+  },
+  {
+   "start": 196.08,
+   "duration": 2.22,
+   "text": "and each operator sets its own prices."
+  },
+  {
+   "start": 198.3,
+   "duration": 2.08,
+   "text": "But the more countries adopt the same system,"
+  },
+  {
+   "start": 200.38,
+   "duration": 2.22,
+   "text": "the stronger the case for a unified service"
+  },
+  {
+   "start": 202.6,
+   "duration": 1.8,
+   "text": "and the lower the cost per user."
+  },
+  {
+   "start": 204.4,
+   "duration": 2.9,
+   "text": "That is the scale logic behind the global strategy."
+  },
+  {
+   "start": 207.3,
+   "duration": 1.98,
+   "text": "For now, the takeaway is simple."
+  },
+  {
+   "start": 209.28,
+   "duration": 2.5,
+   "text": "AST's plan is not to win one country."
+  },
+  {
+   "start": 211.78,
+   "duration": 3.9,
+   "text": "It is to build one system that dozens of national carriers can share."
+  },
+  {
+   "start": 215.68,
+   "duration": 1.1,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 216.78,
+   "duration": 3.5,
+   "text": "This was episode 9 in the series AST Space Mobile Explained."
+  }
+ ]
+}

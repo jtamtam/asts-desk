@@ -1,0 +1,1344 @@
+{
+ "video_id": "HzSbtu9TH-M",
+ "title": "[AST SpaceMobile Podcast] AST SpaceMobile: AT&T Takes Aim at SpaceX",
+ "url": "https://youtu.be/HzSbtu9TH-M",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.8,
+   "duration": 6.56,
+   "text": "All right, thanks for joining. Just a warning, my voice is totally shot. I've kind of fought the"
+  },
+  {
+   "start": 7.36,
+   "duration": 5.44,
+   "text": "good fight coming back from my trip, but then ultimately got sick on Thursday with a sinus"
+  },
+  {
+   "start": 12.8,
+   "duration": 5.12,
+   "text": "infection and a bunch of holiday parties means kind of screaming for four hours straight, which"
+  },
+  {
+   "start": 17.92,
+   "duration": 6.24,
+   "text": "turns out to not be good for your voice. But we'll try. Otherwise, I'll do the rest of this in braille"
+  },
+  {
+   "start": 25.04,
+   "duration": 5.76,
+   "text": "and really give people a unique experience of learning about ASTS with a bunch of dots."
+  },
+  {
+   "start": 31.52,
+   "duration": 7.04,
+   "text": "So at the beginning of this week, we had Bluebird 17 hit the road. And so I view it as a technical"
+  },
+  {
+   "start": 39.28,
+   "duration": 6.4,
+   "text": "success of guidance, but obviously 18 and 19 haven't hit the road. I thought I had a good"
+  },
+  {
+   "start": 45.68,
+   "duration": 7.36,
+   "text": "read on that from my boy. And I guess we'll see if that flips tomorrow. But right now,"
+  },
+  {
+   "start": 53.04,
+   "duration": 5.12,
+   "text": "I don't have any update. I hope they ship tomorrow and I have a fleeting suspicion that"
+  },
+  {
+   "start": 58.16,
+   "duration": 4.96,
+   "text": "they will, not that it really matters. But it does matter for the stock price, because"
+  },
+  {
+   "start": 63.68,
+   "duration": 5.68,
+   "text": "if we go back to that initial framework I talked about, which I myself sadly didn't"
+  },
+  {
+   "start": 70.48,
+   "duration": 8.08,
+   "text": "adhere to, of observe versus predict. In this market, and especially with AST space mobile,"
+  },
+  {
+   "start": 79.52,
+   "duration": 6.48,
+   "text": "the investors that are going to cause the share price to move need to observe our thesis being"
+  },
+  {
+   "start": 86.0,
+   "duration": 7.76,
+   "text": "true. They are no longer willing to predict our thesis being true. And so part of our thesis"
+  },
+  {
+   "start": 93.76,
+   "duration": 7.04,
+   "text": "is very obviously the production of satellites. And so the stock did well on Monday when there"
+  },
+  {
+   "start": 100.8,
+   "duration": 4.88,
+   "text": "was yet again proof that the company was de-bottlenecking its production facility."
+  },
+  {
+   "start": 105.92,
+   "duration": 3.52,
+   "text": "I do believe that even though they said 18 and 19 are complete,"
+  },
+  {
+   "start": 110.4,
+   "duration": 8.0,
+   "text": "it can't possibly be that difficult to book a truck. And so the market might well say,"
+  },
+  {
+   "start": 118.96,
+   "duration": 7.76,
+   "text": "let's see those two satellites roll. And I do believe that they might. We have really good"
+  },
+  {
+   "start": 126.72,
+   "duration": 6.88,
+   "text": "intelligence and visuals on that freeway. But until I'm not totally sure though, is really the"
+  },
+  {
+   "start": 133.92,
+   "duration": 6.0,
+   "text": "point. And so I do believe that 18 and 19 hitting the road will again be a positive event. And that"
+  },
+  {
+   "start": 139.92,
+   "duration": 6.24,
+   "text": "will be another observation. Another observation will be when we get a firm launch date for our"
+  },
+  {
+   "start": 146.16,
+   "duration": 8.08,
+   "text": "Falcon. I don't have one yet. And God is my witness. I'm pulling all strings to try to figure"
+  },
+  {
+   "start": 154.24,
+   "duration": 6.72,
+   "text": "that out. I do believe that we are likely stacked at Astrotech. That's from some prior reasonable"
+  },
+  {
+   "start": 161.68,
+   "duration": 6.4,
+   "text": "diligence. But the next thing that you'd want to see, which I do not know, is whether the"
+  },
+  {
+   "start": 168.08,
+   "duration": 7.36,
+   "text": "fairing has been delivered to Astrotech and then whether those satellites are encapsulated. So I"
+  },
+  {
+   "start": 175.44,
+   "duration": 5.2,
+   "text": "do not know that that's happened. And I'm not going to speculate because I do not know. But"
+  },
+  {
+   "start": 180.64,
+   "duration": 6.56,
+   "text": "that would be probably a nuance that only we would appreciate. But then a firm launch date on the"
+  },
+  {
+   "start": 187.2,
+   "duration": 5.76,
+   "text": "Falcon would be another observation. Market participants would observe that in fact, we do"
+  },
+  {
+   "start": 192.96,
+   "duration": 6.48,
+   "text": "have access to launch. Shipping the next two Falcon batches, which are the rated cargoes,"
+  },
+  {
+   "start": 200.0,
+   "duration": 6.0,
+   "text": "I think is going to be significantly more important than batch three, because that's"
+  },
+  {
+   "start": 206.0,
+   "duration": 5.36,
+   "text": "going to start to show a trend of timely delivery and a pattern that then you would expect to"
+  },
+  {
+   "start": 211.36,
+   "duration": 6.8,
+   "text": "continue. And it will again be an observation that we have access to Falcon 9 launch."
+  },
+  {
+   "start": 219.68,
+   "duration": 6.72,
+   "text": "So that's something that we could reasonably expect an update this week. The other thing we had"
+  },
+  {
+   "start": 227.12,
+   "duration": 6.8,
+   "text": "going our way is developments in the EU regarding the two gigahertz spectrum."
+  },
+  {
+   "start": 234.64,
+   "duration": 7.2,
+   "text": "And so we have some really good diligence on this. And the diligence is shared by others."
+  },
+  {
+   "start": 242.64,
+   "duration": 8.0,
+   "text": "And it relates to how the EU is drafting the rules to give the three slices of spectrum away."
+  },
+  {
+   "start": 251.2,
+   "duration": 6.4,
+   "text": "And so we believe that one of the three slices is going to go to the European JV, which we're"
+  },
+  {
+   "start": 257.6,
+   "duration": 11.92,
+   "text": "powering. We believe that a second tranche will be split with ASTS directly as a beneficiary."
+  },
+  {
+   "start": 270.88,
+   "duration": 4.32,
+   "text": "This should be a big wake up call. This is the S band that's going to be"
+  },
+  {
+   "start": 275.2,
+   "duration": 8.48,
+   "text": "taken from EchoStar and Viasat. And if the market liked Starlink buying grain,"
+  },
+  {
+   "start": 284.48,
+   "duration": 10.48,
+   "text": "they should love ASTS getting a lot of good spectrum in one of the most populated telecom"
+  },
+  {
+   "start": 294.96,
+   "duration": 3.84,
+   "text": "markets. Not to say the most valuable, because the ARPUs are different in Europe"
+  },
+  {
+   "start": 298.8,
+   "duration": 5.52,
+   "text": "than in the US, which is a different matter. But I think there's 800 million Europeans,"
+  },
+  {
+   "start": 304.32,
+   "duration": 6.24,
+   "text": "God bless their hearts. And to be given a big chunk of spectrum to serve that market"
+  },
+  {
+   "start": 311.2,
+   "duration": 7.36,
+   "text": "should be a big wake up for everyone. A really interesting hint,"
+  },
+  {
+   "start": 318.56,
+   "duration": 7.44,
+   "text": "which was picked up by quite a few space mongers. One guy is at Captain Scuzzy does incredible work,"
+  },
+  {
+   "start": 326.0,
+   "duration": 5.52,
+   "text": "very detailed, obviously very technical, because some of the things he's doing clearly rely on a"
+  },
+  {
+   "start": 331.52,
+   "duration": 6.96,
+   "text": "lot of programming. But he pointed out that Deutsche Telekom quietly updated its October"
+  },
+  {
+   "start": 338.48,
+   "duration": 10.4,
+   "text": "MSS article with the headlines changing from explore a joint bid to instead plan to jointly"
+  },
+  {
+   "start": 348.88,
+   "duration": 10.16,
+   "text": "bid. Subtle, but those headlines don't change randomly. Words have meaning. Clearly something"
+  },
+  {
+   "start": 359.68,
+   "duration": 8.08,
+   "text": "got a little bit more firm. That's exciting. Next, let's move on to Legato."
+  },
+  {
+   "start": 368.72,
+   "duration": 4.96,
+   "text": "And so my belief is, as my voice cracks like a 15 year old,"
+  },
+  {
+   "start": 375.84,
+   "duration": 6.88,
+   "text": "my belief is that Legato is potentially in the final stretch. And so the letter that"
+  },
+  {
+   "start": 383.36,
+   "duration": 6.72,
+   "text": "ASTS put out to the FCC, I believe it was last week, showed that the FCC was done"
+  },
+  {
+   "start": 390.8,
+   "duration": 5.52,
+   "text": "and it was being handed off to the NTIA, which is for government coordination. As we've talked about,"
+  },
+  {
+   "start": 397.04,
+   "duration": 6.4,
+   "text": "the FCC has the ability to approve it now, but they should not. They previously approved it"
+  },
+  {
+   "start": 404.08,
+   "duration": 4.8,
+   "text": "and then had a conflict with government coordination later, which created a huge"
+  },
+  {
+   "start": 408.88,
+   "duration": 9.84,
+   "text": "mess. Why in the world would the FCC want to repeat that dynamic and then have the NTIA"
+  },
+  {
+   "start": 418.72,
+   "duration": 4.4,
+   "text": "not only continuing as an overhang because that issue hadn't been resolved from the original"
+  },
+  {
+   "start": 423.68,
+   "duration": 6.8,
+   "text": "application, but then potentially cloud ASTS's own path forward with more uncertainty."
+  },
+  {
+   "start": 431.2,
+   "duration": 6.4,
+   "text": "What we would all want, and certainly what ASTS would want and is doing, is to resolve"
+  },
+  {
+   "start": 437.6,
+   "duration": 11.92,
+   "text": "any NTIA coordination issues right now before an FCC grant. And so Jennifer put out an essay on"
+  },
+  {
+   "start": 449.52,
+   "duration": 9.44,
+   "text": "LinkedIn. And truthfully, I'm not sure if I view this essay as positive, neutral, or confusing."
+  },
+  {
+   "start": 459.68,
+   "duration": 10.88,
+   "text": "It is a lobbying essay. Her audience is seemingly the NTIA. Did a lot of forensic on this,"
+  },
+  {
+   "start": 471.12,
+   "duration": 4.0,
+   "text": "seeing where edits were made and things like that. Clearly there've been a lot of legal review."
+  },
+  {
+   "start": 475.52,
+   "duration": 9.28,
+   "text": "And it's very diplomatic toward the government, as it should be. And"
+  },
+  {
+   "start": 486.4,
+   "duration": 5.12,
+   "text": "let's say it's very interesting. And so what I'm hopeful of is this is really just a puff piece"
+  },
+  {
+   "start": 492.32,
+   "duration": 5.84,
+   "text": "that everyone's going to feel good about. If someone were to ask me what my downside cases"
+  },
+  {
+   "start": 499.12,
+   "duration": 6.8,
+   "text": "are for Legato, it's that it somehow gets wrapped into this ongoing takings lawsuit"
+  },
+  {
+   "start": 505.92,
+   "duration": 4.64,
+   "text": "with the Legato estate against the US government where they're suing for $40 billion."
+  },
+  {
+   "start": 512.0,
+   "duration": 3.04,
+   "text": "I don't know if I'd believe that these two things are intertwined."
+  },
+  {
+   "start": 516.0,
+   "duration": 5.36,
+   "text": "The government is a big thing to assume coordination over something like this,"
+  },
+  {
+   "start": 522.08,
+   "duration": 6.32,
+   "text": "which then if subsequently discovered would be yet another lawsuit. Strikes me as a little bit"
+  },
+  {
+   "start": 528.4,
+   "duration": 6.32,
+   "text": "too deep state, but I'm humble to the views that that might be true. Nevertheless, I believe it's"
+  },
+  {
+   "start": 534.72,
+   "duration": 5.12,
+   "text": "tomorrow, although it might be the ninth, I forget, is when Legato's response to the US government's"
+  },
+  {
+   "start": 539.84,
+   "duration": 5.92,
+   "text": "motion to dismiss is due. I don't really have a view on the takings lawsuit. When I read the US"
+  },
+  {
+   "start": 545.76,
+   "duration": 6.8,
+   "text": "government's motion to dismiss it, honestly, it was pretty compelling to me. However, the US"
+  },
+  {
+   "start": 552.56,
+   "duration": 8.48,
+   "text": "government's actions toward Legato were extreme and coercive and seemed to go far beyond the pale."
+  },
+  {
+   "start": 561.92,
+   "duration": 10.56,
+   "text": "And we'll find out. But I do believe that that latest letter by Jennifer Manor"
+  },
+  {
+   "start": 573.44,
+   "duration": 6.88,
+   "text": "about the FCC meeting and the handoff to the NTIA, my initial read was that it was very positive"
+  },
+  {
+   "start": 581.2,
+   "duration": 7.44,
+   "text": "and leading toward an encompassing global approval with the NTIA and FCC, which will then make this"
+  },
+  {
+   "start": 588.64,
+   "duration": 5.44,
+   "text": "asset totally unencumbered. Not to say it won't have conditions, I believe it will have conditions."
+  },
+  {
+   "start": 595.04,
+   "duration": 4.24,
+   "text": "Her article on LinkedIn all but admits it will have some conditions, which is fine,"
+  },
+  {
+   "start": 599.28,
+   "duration": 6.72,
+   "text": "but it will be free and clear from the overhang, which is good news because then NAV bros who like"
+  },
+  {
+   "start": 606.0,
+   "duration": 4.48,
+   "text": "to value things like VSAT based on spectrum value, they're going to have an easy time."
+  },
+  {
+   "start": 611.2,
+   "duration": 6.0,
+   "text": "They will no longer have that tail risk that hit Legato and the Cerberus guys."
+  },
+  {
+   "start": 618.4,
+   "duration": 4.72,
+   "text": "That will be old news. And I'm glad because we really don't want to have that overhang either."
+  },
+  {
+   "start": 623.2,
+   "duration": 9.36,
+   "text": "Not unrelated is this FCC renewal to continue testing and demonstrate the radio location"
+  },
+  {
+   "start": 632.56,
+   "duration": 7.52,
+   "text": "capabilities with the US Space Force. One thing Manor makes very clear in her LinkedIn article"
+  },
+  {
+   "start": 640.88,
+   "duration": 7.2,
+   "text": "is that unlike Legato, which previously was at odds with the US government for use of this spectrum,"
+  },
+  {
+   "start": 648.24,
+   "duration": 8.32,
+   "text": "a new day has come where ASCS is going hand in hand with the government to use this spectrum"
+  },
+  {
+   "start": 656.56,
+   "duration": 9.84,
+   "text": "together and is using other spectrum together as partners. I believe this matters. This radar"
+  },
+  {
+   "start": 666.4,
+   "duration": 6.96,
+   "text": "renewal also has significance as we think about D-PASS and rated cargoes. I personally believe"
+  },
+  {
+   "start": 673.68,
+   "duration": 4.88,
+   "text": "D-PASS and rated cargoes. I personally believe that program is going to expand."
+  },
+  {
+   "start": 679.2,
+   "duration": 7.36,
+   "text": "When you look at the US launch market, it's tight because you had two big buyers come in,"
+  },
+  {
+   "start": 687.12,
+   "duration": 7.44,
+   "text": "the US government and Amazon and in reality, AST Space Bubble. That's kind of it."
+  },
+  {
+   "start": 695.76,
+   "duration": 4.56,
+   "text": "And so what if in fact, the US government and preemptively bought demand,"
+  },
+  {
+   "start": 700.88,
+   "duration": 6.88,
+   "text": "created demand that is subsequently demand that is fulfilled by slotting in AST Space"
+  },
+  {
+   "start": 707.76,
+   "duration": 6.08,
+   "text": "Mobile cargoes. I believe that that is a very realistic prospect. And so think of the irony,"
+  },
+  {
+   "start": 713.84,
+   "duration": 7.28,
+   "text": "the people selling down AST Space Mobile for fear that there is no launch when the perception"
+  },
+  {
+   "start": 721.12,
+   "duration": 6.56,
+   "text": "of there being no launch is because that launch was proactively purchased ahead of time"
+  },
+  {
+   "start": 727.68,
+   "duration": 9.28,
+   "text": "ahead of time for projects like ours. That will be quite a flip and one that couldn't happen too"
+  },
+  {
+   "start": 736.96,
+   "duration": 11.2,
+   "text": "soon enough. Meanwhile, the space race is real. China has fired a satellite weapon at a missile."
+  },
+  {
+   "start": 750.24,
+   "duration": 4.64,
+   "text": "Golden Dome is coming. So I got to say about that."
+  },
+  {
+   "start": 754.88,
+   "duration": 6.16,
+   "text": "They were part of AMTI and SpaceX is now excluded from it effectively in terms of new awards."
+  },
+  {
+   "start": 761.76,
+   "duration": 7.36,
+   "text": "And so I do believe, you know, I tweet things sort of responding to Anpanman. I do believe"
+  },
+  {
+   "start": 769.12,
+   "duration": 8.96,
+   "text": "2027 is going to be a shocking year where in hindsight, it will be so obvious that ASTS is"
+  },
+  {
+   "start": 778.08,
+   "duration": 7.6,
+   "text": "going to receive a one or two plus billion dollar deal from the US government for military satellites,"
+  },
+  {
+   "start": 785.68,
+   "duration": 5.36,
+   "text": "which is then also going to reveal quite an elegant addition to launch capacity for them."
+  },
+  {
+   "start": 792.08,
+   "duration": 4.96,
+   "text": "Is that obvious to the whole market? No, you've got to be spending hours and hours per day"
+  },
+  {
+   "start": 797.04,
+   "duration": 4.96,
+   "text": "obsessing over the stock to be able to understand these nuances. But if you're a bag holder like"
+  },
+  {
+   "start": 802.0,
+   "duration": 5.2,
+   "text": "myself, what else would you be doing with your time? And so these little details that I pick up"
+  },
+  {
+   "start": 807.2,
+   "duration": 6.88,
+   "text": "on are things that I feel like are only known by a pretty limited audience. And to anyone that,"
+  },
+  {
+   "start": 814.64,
+   "duration": 6.16,
+   "text": "you know, I can scream out on the sidewalk, they wouldn't listen anyway. Just like I'm sure there's"
+  },
+  {
+   "start": 820.8,
+   "duration": 5.68,
+   "text": "a lot of things that other investors know about their favorite stocks that I don't listen to"
+  },
+  {
+   "start": 826.48,
+   "duration": 5.92,
+   "text": "because I'm not really in the matrix on that. That's just sort of how it works. The question is,"
+  },
+  {
+   "start": 832.4,
+   "duration": 6.88,
+   "text": "do the secrets, if you will, the things you and I know about AST Space Mobile, since every stock"
+  },
+  {
+   "start": 839.28,
+   "duration": 7.12,
+   "text": "has secrets, is it impactful enough? Is the magnitude of that secret enough to shock the"
+  },
+  {
+   "start": 846.4,
+   "duration": 6.8,
+   "text": "rest of the world into acknowledging those events when they happen? And I do believe, I think most"
+  },
+  {
+   "start": 853.2,
+   "duration": 5.12,
+   "text": "people would agree, that getting a multi-billion dollar deal with the U.S. government to be the"
+  },
+  {
+   "start": 858.32,
+   "duration": 5.92,
+   "text": "backbone of a key defense system is pretty impactful. I believe people will care."
+  },
+  {
+   "start": 866.72,
+   "duration": 4.96,
+   "text": "Moving away from defense, we have meta. And this is just another trend that we're seeing."
+  },
+  {
+   "start": 872.32,
+   "duration": 4.48,
+   "text": "The AI companies are going to roll out AI devices, and I think they're going to be awesome."
+  },
+  {
+   "start": 876.8,
+   "duration": 5.36,
+   "text": "I personally use Muse quite a lot. It's what I use for my personal stuff. It's sort of"
+  },
+  {
+   "start": 883.6,
+   "duration": 7.44,
+   "text": "my EA for my personal calendar and things like that. I use Grotbot for my"
+  },
+  {
+   "start": 892.56,
+   "duration": 3.28,
+   "text": "work stuff, and that, you know, to keep these things a little bit separate."
+  },
+  {
+   "start": 896.8,
+   "duration": 3.84,
+   "text": "And, you know, these devices, I'm sure they're going to come out with really cool things that"
+  },
+  {
+   "start": 900.64,
+   "duration": 5.28,
+   "text": "we're going to use. These things have to be connected. Presumably they're going to connect"
+  },
+  {
+   "start": 905.92,
+   "duration": 6.08,
+   "text": "through the MNS networks. That's my default assumption. However, these new applications"
+  },
+  {
+   "start": 912.88,
+   "duration": 6.96,
+   "text": "and devices are going to want to have a lot of application and device level integration"
+  },
+  {
+   "start": 920.4,
+   "duration": 5.44,
+   "text": "with the networks, including ASP Space Mobile. That's where some of these partnerships that we"
+  },
+  {
+   "start": 925.84,
+   "duration": 5.6,
+   "text": "see being disclosed are likely to head. That can also be supplemental in terms of contract value."
+  },
+  {
+   "start": 931.44,
+   "duration": 5.36,
+   "text": "Well, I'll find out. But obviously, going back to if you scream at someone on the side of the"
+  },
+  {
+   "start": 937.76,
+   "duration": 8.72,
+   "text": "sidewalk, saying that Meta is supporting this constellation should get people's attention,"
+  },
+  {
+   "start": 946.48,
+   "duration": 8.32,
+   "text": "and I think it will. Meanwhile, we're starting to have the lawfare pickup as it relates to SpaceX's"
+  },
+  {
+   "start": 954.8,
+   "duration": 8.0,
+   "text": "purchase of grain. So I don't want to get too biased in this, because when lawfare is thrown"
+  },
+  {
+   "start": 962.8,
+   "duration": 5.12,
+   "text": "at ASP Space Mobile, I obviously usually have a bias of, well, yeah, we're going to get by this."
+  },
+  {
+   "start": 968.48,
+   "duration": 6.24,
+   "text": "And so it would be pretty unfair for me to think that AT&T is going to be able to throw the arrow"
+  },
+  {
+   "start": 974.72,
+   "duration": 6.8,
+   "text": "right at the heel of SpaceX and nuke their grain purchase. However, like most lawfare"
+  },
+  {
+   "start": 982.32,
+   "duration": 6.48,
+   "text": "tactics, they're trying to force additional disclosure. They're trying to force the issue"
+  },
+  {
+   "start": 988.8,
+   "duration": 6.24,
+   "text": "of whether SpaceX actually has a plan. And in that instance, I think it's actually a fair attack."
+  },
+  {
+   "start": 995.04,
+   "duration": 9.12,
+   "text": "When people were throwing mud at ASTS, we always knew what ASTS's plan was. And in fact,"
+  },
+  {
+   "start": 1004.16,
+   "duration": 5.6,
+   "text": "the dockets actually helped us learn a lot more about ASTS, because then interference,"
+  },
+  {
+   "start": 1010.0,
+   "duration": 5.84,
+   "text": "interference studies or lack thereof would come out. And we'd realize, wow, this technology is"
+  },
+  {
+   "start": 1015.84,
+   "duration": 6.16,
+   "text": "so amazing. And in contrast, in the SpaceX dockets, we got the same disclosures from"
+  },
+  {
+   "start": 1022.0,
+   "duration": 5.04,
+   "text": "them where Cat C would go through them all and we'd go, oh, my God, the technology actually sucks."
+  },
+  {
+   "start": 1027.92,
+   "duration": 9.04,
+   "text": "So now it's very possible that we find out that SpaceX doesn't really have a plan"
+  },
+  {
+   "start": 1036.96,
+   "duration": 7.2,
+   "text": "for terrestrial deployment or doesn't really have a timely plan for terrestrial"
+  },
+  {
+   "start": 1045.04,
+   "duration": 5.36,
+   "text": "deployment. These are some of the things we're going to learn. And that might very quickly start"
+  },
+  {
+   "start": 1050.4,
+   "duration": 10.56,
+   "text": "to lessen the anxiety from standards buys on how imminent and how proximate a threat Starlink is"
+  },
+  {
+   "start": 1061.52,
+   "duration": 8.08,
+   "text": "to not just AST Space Mobile, but to the MNOs themselves. I still struggle to believe that Elon"
+  },
+  {
+   "start": 1069.6,
+   "duration": 6.48,
+   "text": "is going to go after this because he's aiming for the moon. He's aiming for AI data centers in space."
+  },
+  {
+   "start": 1076.88,
+   "duration": 7.6,
+   "text": "I just find it unlikely that engaging in a market share fight as a distant fourth player"
+  },
+  {
+   "start": 1085.28,
+   "duration": 8.4,
+   "text": "in a no growth market that doesn't have good returns, that's unbelievably capital intense."
+  },
+  {
+   "start": 1094.8,
+   "duration": 5.36,
+   "text": "I just really struggle to understand how the guy who invented electronic payments,"
+  },
+  {
+   "start": 1101.04,
+   "duration": 8.48,
+   "text": "who invented brain machine interfaces, who invented the electric car at scale,"
+  },
+  {
+   "start": 1110.32,
+   "duration": 7.2,
+   "text": "who invented reusable rockets, is going to do something where he literally is not reinventing"
+  },
+  {
+   "start": 1117.52,
+   "duration": 6.72,
+   "text": "anything. It's just it's not his MO. So we will see a little bit more as to whether I'm right"
+  },
+  {
+   "start": 1124.24,
+   "duration": 9.6,
+   "text": "through this docket. Meanwhile, the MNOs are getting reminded every day on the plausibility"
+  },
+  {
+   "start": 1134.4,
+   "duration": 5.28,
+   "text": "of that threat, really the impact of that threat, if real. And so while I think it's"
+  },
+  {
+   "start": 1139.68,
+   "duration": 5.84,
+   "text": "not that real of a threat, we'll see. Who am I? The MNOs can't take that chance."
+  },
+  {
+   "start": 1146.16,
+   "duration": 6.56,
+   "text": "So Wells Fargo cut T-Mobile to underweight specifically on the threat of Starlink Mobile."
+  },
+  {
+   "start": 1152.72,
+   "duration": 6.4,
+   "text": "Now, how dumb does T-Mobile feel each and every day? The little animal they adopted"
+  },
+  {
+   "start": 1159.68,
+   "duration": 6.4,
+   "text": "grew into a tiger and attacked it. Pretty stupid. Don't adopt feral animals that are"
+  },
+  {
+   "start": 1166.08,
+   "duration": 5.76,
+   "text": "apex predators. They will grow up. They will kill you. But then Bloomberg calls AST, quote,"
+  },
+  {
+   "start": 1171.84,
+   "duration": 5.84,
+   "text": "a viable long term defense against SpaceX. Yes, they are. And that's why we should expect,"
+  },
+  {
+   "start": 1177.68,
+   "duration": 7.76,
+   "text": "who knows tomorrow, MNOs from MNODAs from the likes of Deutsche Telekom, for example."
+  },
+  {
+   "start": 1189.12,
+   "duration": 4.96,
+   "text": "Just drinking something so I can save my voice. I got to hang on for eight more tweets."
+  },
+  {
+   "start": 1197.6,
+   "duration": 5.84,
+   "text": "Ookla is about to release real world D2D measurements, including what they're"
+  },
+  {
+   "start": 1203.44,
+   "duration": 4.64,
+   "text": "picking up on AST Space Mobile. That's going to be pretty exciting for us"
+  },
+  {
+   "start": 1208.08,
+   "duration": 6.96,
+   "text": "to get more third party validation of our results. Meanwhile, when you step back,"
+  },
+  {
+   "start": 1215.84,
+   "duration": 6.96,
+   "text": "Tennessee has been a great investor in this stock. Very long term thinking. They found this quite a"
+  },
+  {
+   "start": 1222.8,
+   "duration": 7.28,
+   "text": "while ago as a result of their investment in American Tower and shows the type of diligence"
+  },
+  {
+   "start": 1230.08,
+   "duration": 5.44,
+   "text": "they do. As they were looking at the whole value chain of their investment in AMT, they said,"
+  },
+  {
+   "start": 1235.52,
+   "duration": 5.44,
+   "text": "what is this? And they dug a little deeper and they liked what they found. And so the highlight,"
+  },
+  {
+   "start": 1240.96,
+   "duration": 7.2,
+   "text": "of course, is that they see a $300 to $600 per share value, which puts them in the kookasphere"
+  },
+  {
+   "start": 1248.72,
+   "duration": 8.32,
+   "text": "of expectations. I still personally have some of those views. I've talked forever about why I think"
+  },
+  {
+   "start": 1257.04,
+   "duration": 4.16,
+   "text": "that. Doesn't mean I think it's going there tomorrow. So if people ask me for a target"
+  },
+  {
+   "start": 1261.2,
+   "duration": 6.4,
+   "text": "price, I will never say I have one. For one, I'm not a sell side analyst. I'm not licensed to give"
+  },
+  {
+   "start": 1267.6,
+   "duration": 3.2,
+   "text": "target prices. I believe that has regulatory requirements. I don't have those."
+  },
+  {
+   "start": 1272.72,
+   "duration": 5.92,
+   "text": "But it's also not how I think. I think in terms of winning platforms that are in a position to"
+  },
+  {
+   "start": 1278.64,
+   "duration": 6.0,
+   "text": "dominate their market and then have an evolving and growing product roadmap to continue compounding."
+  },
+  {
+   "start": 1284.64,
+   "duration": 7.2,
+   "text": "Anyone in 2002 that understood Jeff Bezos could never have had a price target. They could have"
+  },
+  {
+   "start": 1291.84,
+   "duration": 7.44,
+   "text": "had a recognition of a platform and the humble respect of a founder. Those are the two things"
+  },
+  {
+   "start": 1299.28,
+   "duration": 7.84,
+   "text": "that create a time-based investment target, which is own the thing until those things are no longer"
+  },
+  {
+   "start": 1307.12,
+   "duration": 4.32,
+   "text": "true. And when you look at all the great investments, they usually are going to have"
+  },
+  {
+   "start": 1311.44,
+   "duration": 6.24,
+   "text": "those characteristics. Something that's defining and creating a market and then a founder who can"
+  },
+  {
+   "start": 1317.68,
+   "duration": 4.4,
+   "text": "be described with incredible capital allocation, ability to innovate, and the ability to take"
+  },
+  {
+   "start": 1322.08,
+   "duration": 5.52,
+   "text": "really tough decisions. So people who are not afraid of the innovator's dilemma, those are the"
+  },
+  {
+   "start": 1327.6,
+   "duration": 10.32,
+   "text": "guys who can create limitless upside. And so the $300 to $600 is to me more of a statement of belief"
+  },
+  {
+   "start": 1337.92,
+   "duration": 7.36,
+   "text": "around those two things, as opposed to a target price in itself. Now down at $30, would I be"
+  },
+  {
+   "start": 1345.28,
+   "duration": 7.92,
+   "text": "really excited to have $100 takeout tomorrow? Hell yeah, I would. But if that doesn't happen,"
+  },
+  {
+   "start": 1354.56,
+   "duration": 6.8,
+   "text": "then I just know that I'm owning something for which I'll be handsomely compensated along the way."
+  },
+  {
+   "start": 1362.16,
+   "duration": 5.68,
+   "text": "And even if I trim, which I tell myself this time I will, doesn't mean I don't believe in those"
+  },
+  {
+   "start": 1367.84,
+   "duration": 4.32,
+   "text": "upside targets. It just means that I have to make sure my wife doesn't stab me in the neck"
+  },
+  {
+   "start": 1372.16,
+   "duration": 7.36,
+   "text": "with a dull spoon. And so it's always important to think about the platform value. And I think"
+  },
+  {
+   "start": 1379.52,
+   "duration": 5.36,
+   "text": "we got a real taste of that in November. When I saw Blacklist, which I know a lot of people hate,"
+  },
+  {
+   "start": 1385.76,
+   "duration": 6.32,
+   "text": "I think it's genius. What I saw is the exact type of strategic thinking of that type of founder"
+  },
+  {
+   "start": 1392.08,
+   "duration": 4.48,
+   "text": "who's going to keep innovating, creating value, and expanding his degrees of control"
+  },
+  {
+   "start": 1397.28,
+   "duration": 7.2,
+   "text": "over his ability to deliver an ambitious product roadmap that expands far beyond what many people"
+  },
+  {
+   "start": 1404.48,
+   "duration": 5.6,
+   "text": "would see today as the baseline thesis. This is what a great entrepreneur is thinking of. They're"
+  },
+  {
+   "start": 1410.08,
+   "duration": 7.28,
+   "text": "thinking big. They're thinking about their empire. They're breaking down walls. When you see these"
+  },
+  {
+   "start": 1417.36,
+   "duration": 6.24,
+   "text": "people, this is from my experience, professional experience, when you see these people, you"
+  },
+  {
+   "start": 1424.56,
+   "duration": 7.28,
+   "text": "will learn to throw your money at them because they're very hard to find. I think generally when"
+  },
+  {
+   "start": 1431.84,
+   "duration": 6.24,
+   "text": "you see people like that, there can then really be an emperor wears no clothes mentality. I think"
+  },
+  {
+   "start": 1438.08,
+   "duration": 7.28,
+   "text": "of one guy named Ryan Breslin. He's the founder of Bolt. It was like a $14 billion VC backed"
+  },
+  {
+   "start": 1445.36,
+   "duration": 4.4,
+   "text": "company. I met this guy and I thought he was just like the most full of shit human being I've ever"
+  },
+  {
+   "start": 1449.84,
+   "duration": 4.64,
+   "text": "met. Everyone loves this guy. I just thought this guy is absolutely totally full of shit."
+  },
+  {
+   "start": 1455.68,
+   "duration": 5.92,
+   "text": "Started a meeting by being in namaste pose and being like, oh brother, I love your energy. It's"
+  },
+  {
+   "start": 1461.6,
+   "duration": 7.28,
+   "text": "just like, get out of here. It just would make up grandiose projections without any substance."
+  },
+  {
+   "start": 1469.6,
+   "duration": 5.2,
+   "text": "Those guys, you got to be careful of. Frankly, I was very skeptical of Sam Beckman Freed who I also"
+  },
+  {
+   "start": 1474.8,
+   "duration": 6.08,
+   "text": "met. I think in hindsight, other than the catastrophic criminal fraud, he was a big"
+  },
+  {
+   "start": 1480.88,
+   "duration": 4.96,
+   "text": "thinker. It's just the problem is he was a psychopath that committed criminal fraud."
+  },
+  {
+   "start": 1486.72,
+   "duration": 5.92,
+   "text": "Luckily for me, figuring out the psychopathic criminal fraud was very valuable since then I"
+  },
+  {
+   "start": 1493.2,
+   "duration": 5.92,
+   "text": "made sure we didn't give that guy money. That said, the guy had the other component of being"
+  },
+  {
+   "start": 1499.12,
+   "duration": 4.0,
+   "text": "a huge thinker, FTX notwithstanding because that seems like that was actually a pretty bad business,"
+  },
+  {
+   "start": 1503.12,
+   "duration": 5.04,
+   "text": "but he really understood where the other big ideas were. It's very hard because on one hand,"
+  },
+  {
+   "start": 1508.16,
+   "duration": 5.04,
+   "text": "you got to avoid the Ryan Breslins. The Sam Beckman Freeds are like, hmm, what do we do"
+  },
+  {
+   "start": 1513.2,
+   "duration": 7.84,
+   "text": "about this guy? Then you have the Elons, the Bezoses. It seems like Dario, although I can't"
+  },
+  {
+   "start": 1521.04,
+   "duration": 7.84,
+   "text": "really stand that guy when I listen to him talk. Then I think Bell is in there. He's a huge thinker"
+  },
+  {
+   "start": 1529.84,
+   "duration": 5.12,
+   "text": "and that's what I believe Hennessy has really picked up on. Speaking of big ideas, they keep"
+  },
+  {
+   "start": 1534.96,
+   "duration": 8.64,
+   "text": "building big in Texas. Our boy, Dante, who's not to be confused with Walker, Dante is our eyes on"
+  },
+  {
+   "start": 1543.6,
+   "duration": 7.6,
+   "text": "the ground, other eyes on the ground. We've got more activity in Midland, more facilities,"
+  },
+  {
+   "start": 1551.36,
+   "duration": 10.0,
+   "text": "more ground leveling. ASTS keeps expanding at a shocking pace, a pace far beyond what is needed"
+  },
+  {
+   "start": 1563.68,
+   "duration": 6.4,
+   "text": "for what Wall Street thinks is the ambition. They are building something"
+  },
+  {
+   "start": 1570.16,
+   "duration": 9.2,
+   "text": "that is not valued by the market. What are they building? I think I know,"
+  },
+  {
+   "start": 1580.72,
+   "duration": 5.44,
+   "text": "ask yourself, why do these guys keep adding hundreds of thousands of square feet?"
+  },
+  {
+   "start": 1588.64,
+   "duration": 10.16,
+   "text": "They're not doing it randomly. Then in the near term, the real relief will be getting some proof"
+  },
+  {
+   "start": 1598.8,
+   "duration": 9.04,
+   "text": "from what we have built. It's a reminder that we're actually pretty close to the first of a few"
+  },
+  {
+   "start": 1607.84,
+   "duration": 9.76,
+   "text": "magic numbers, which is 25 satellites in the air. That gets us the beta service. First of all, it'll"
+  },
+  {
+   "start": 1617.6,
+   "duration": 5.84,
+   "text": "wet the whistle of the MNOs, but it will start to really show people what this technology is capable"
+  },
+  {
+   "start": 1623.52,
+   "duration": 6.0,
+   "text": "of. It will start to have cash flow. I believe it will truly be a train has left the station type"
+  },
+  {
+   "start": 1629.52,
+   "duration": 7.28,
+   "text": "moment, but also it will force the imperative of all of the forces, government, commercial, etc."
+  },
+  {
+   "start": 1637.84,
+   "duration": 5.76,
+   "text": "to make sure this constellation happens on a timely basis. Once people get a taste of it,"
+  },
+  {
+   "start": 1643.6,
+   "duration": 5.52,
+   "text": "then the rated cargoes pick up, the sovereign launch access, things like"
+  },
+  {
+   "start": 1650.0,
+   "duration": 6.0,
+   "text": "Mitsubishi availability coming to us, etc. I believe that all goes in our drive."
+  },
+  {
+   "start": 1657.2,
+   "duration": 6.24,
+   "text": "We also have Bezos remind him that the scale of New Glenn is not to be dismissed. He came out and"
+  },
+  {
+   "start": 1663.44,
+   "duration": 7.28,
+   "text": "booked 120 more New Glenn launches. I don't know exactly what the terms are, but I believe that's"
+  },
+  {
+   "start": 1670.72,
+   "duration": 5.6,
+   "text": "going to be over a five-year term or something like that. Our best information coming from some"
+  },
+  {
+   "start": 1676.32,
+   "duration": 6.4,
+   "text": "pretty well-placed sources are that New Glenn is aiming for over 20 launches just in 2027."
+  },
+  {
+   "start": 1682.72,
+   "duration": 4.72,
+   "text": "We'll see. Let's get the first one up in the air first. Some people were thrown by that"
+  },
+  {
+   "start": 1688.64,
+   "duration": 6.88,
+   "text": "FCC filing that showed eight launches in 2027. We believe to be that simply just not true. That's"
+  },
+  {
+   "start": 1695.52,
+   "duration": 6.48,
+   "text": "just the bare minimum stuff you throw from the FCC. That is basically it for this week."
+  },
+  {
+   "start": 1702.64,
+   "duration": 6.88,
+   "text": "I am still working on my launch analysis. I just sent it out for some peer review,"
+  },
+  {
+   "start": 1710.32,
+   "duration": 9.2,
+   "text": "see if anyone can really convince me as to why I shouldn't believe my work, and then separately,"
+  },
+  {
+   "start": 1719.52,
+   "duration": 4.0,
+   "text": "why I shouldn't share it, which are potentially the same, but potentially different answers."
+  },
+  {
+   "start": 1724.32,
+   "duration": 3.36,
+   "text": "Then my plan is basically just wait until we have some good news and there's more of a"
+  },
+  {
+   "start": 1728.48,
+   "duration": 5.12,
+   "text": "receptive audience and then do special launch analysis spaces. I already have my cool"
+  },
+  {
+   "start": 1734.48,
+   "duration": 4.48,
+   "text": "meme video made, which I spent $20 in AI credits on, so something to look forward to."
+  },
+  {
+   "start": 1740.32,
+   "duration": 8.0,
+   "text": "Other than that, I'm actually pretty excited for this upcoming week. We're really getting to"
+  },
+  {
+   "start": 1749.04,
+   "duration": 10.8,
+   "text": "the pick a point of a lot of action. We really might see just a flurry of activity in January"
+  },
+  {
+   "start": 1759.84,
+   "duration": 5.6,
+   "text": "and February, which is they get it set up for people positioning into a really exciting remainder"
+  },
+  {
+   "start": 1765.44,
+   "duration": 6.96,
+   "text": "of 2027. I really just can't wait for this current nightmare to be over and always remember just how"
+  },
+  {
+   "start": 1772.4,
+   "duration": 8.72,
+   "text": "quickly ASTS can re-rate. I cling to that hope, but also that prior experience of trying not to"
+  },
+  {
+   "start": 1781.12,
+   "duration": 7.76,
+   "text": "get too bummed out at the current stock price, which is certainly very bumming out. Not a day"
+  },
+  {
+   "start": 1788.88,
+   "duration": 6.88,
+   "text": "goes by that I learn another tragic story of people that were forced to sell. It's heartbreaking,"
+  },
+  {
+   "start": 1795.76,
+   "duration": 5.52,
+   "text": "especially because if tomorrow the company were to press release a lot of things that we think"
+  },
+  {
+   "start": 1801.28,
+   "duration": 6.8,
+   "text": "are reasonably predictable, you can find the stock price back up $50 or $60. A lot of the"
+  },
+  {
+   "start": 1808.08,
+   "duration": 6.48,
+   "text": "heartache that now might be somewhat permanent for quite a lot of people was just an issue of timing,"
+  },
+  {
+   "start": 1814.56,
+   "duration": 6.56,
+   "text": "which is certainly a hard-learned lesson for everyone of really trying to make sure you don't"
+  },
+  {
+   "start": 1821.12,
+   "duration": 8.72,
+   "text": "put yourself in that position. Anpanman has always been very loud and vocal on some of his views and"
+  },
+  {
+   "start": 1829.84,
+   "duration": 7.76,
+   "text": "advice on how to be more conservative of your portfolio, and I hope anyone that can take some"
+  },
+  {
+   "start": 1837.6,
+   "duration": 5.52,
+   "text": "action against that can certainly heed that advice. It's better sooner rather than later."
+  },
+  {
+   "start": 1844.16,
+   "duration": 6.24,
+   "text": "So I'm going to give my voice a rest. I hope this was useful, and I hope we have a great week."
+  },
+  {
+   "start": 1850.4,
+   "duration": 5.6,
+   "text": "I see two comments. Hold on. All right. That's it. See ya."
+  },
+  {
+   "start": 1880.4,
+   "duration": 1.6,
+   "text": "I'll see you next time."
+  }
+ ]
+}

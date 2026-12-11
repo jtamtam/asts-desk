@@ -1,0 +1,274 @@
+{
+ "video_id": "trHQZIb8yUY",
+ "title": "[AST SpaceMobile Podcast] The founding story | AST SpaceMobile Explained (Episode 2)",
+ "url": "https://youtu.be/trHQZIb8yUY",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 5.0,
+   "text": "This is Episode 2 in the series AST SpaceMobile Explained, The Founding Story."
+  },
+  {
+   "start": 5.0,
+   "duration": 4.0,
+   "text": "Most big ideas in space start in places like California or Florida."
+  },
+  {
+   "start": 9.0,
+   "duration": 7.0,
+   "text": "This one started in Midland, Texas, oil country, with a satellite entrepreneur who thought the phone in your pocket was the wrong thing to blame."
+  },
+  {
+   "start": 16.0,
+   "duration": 2.0,
+   "text": "His name is Abel Avellan."
+  },
+  {
+   "start": 18.0,
+   "duration": 6.0,
+   "text": "He grew up in Venezuela, worked early in his career at Ericsson, the telecom equipment company, and then moved into satellites."
+  },
+  {
+   "start": 25.0,
+   "duration": 7.0,
+   "text": "In 1999, he founded Emerging Markets Communications, which provided satellite connectivity to ships and other mobile customers."
+  },
+  {
+   "start": 32.0,
+   "duration": 2.0,
+   "text": "It was acquired in 2016."
+  },
+  {
+   "start": 34.0,
+   "duration": 6.0,
+   "text": "Ships at sea were the original dead zone, so he spent years selling connectivity to people far from any tower,"
+  },
+  {
+   "start": 40.0,
+   "duration": 5.0,
+   "text": "and he saw how much they paid for it, and how clumsy the equipment was."
+  },
+  {
+   "start": 45.0,
+   "duration": 5.0,
+   "text": "In May 2017, he founded AST, which today is AST SpaceMobile."
+  },
+  {
+   "start": 50.0,
+   "duration": 2.0,
+   "text": "The question he asked was simple."
+  },
+  {
+   "start": 52.0,
+   "duration": 3.0,
+   "text": "Why do you need special equipment to reach a satellite?"
+  },
+  {
+   "start": 55.0,
+   "duration": 3.0,
+   "text": "Why can't the satellite just talk to the phone you already have?"
+  },
+  {
+   "start": 58.0,
+   "duration": 2.0,
+   "text": "The usual answer was physics."
+  },
+  {
+   "start": 60.0,
+   "duration": 5.0,
+   "text": "A phone has a tiny antenna and transmits with very little power, less than a quarter of a watt."
+  },
+  {
+   "start": 65.0,
+   "duration": 4.0,
+   "text": "A satellite hundreds of kilometers away has to hear that whisper."
+  },
+  {
+   "start": 69.0,
+   "duration": 5.0,
+   "text": "Most designs put the burden on you, a bigger antenna, a dish, a dedicated phone."
+  },
+  {
+   "start": 74.0,
+   "duration": 3.0,
+   "text": "Avellan's answer was to flip it, put the burden in space."
+  },
+  {
+   "start": 77.0,
+   "duration": 4.0,
+   "text": "Build a satellite with an enormous antenna, big enough to hear an ordinary phone,"
+  },
+  {
+   "start": 81.0,
+   "duration": 4.0,
+   "text": "a big enough ear, and the phone does not have to change."
+  },
+  {
+   "start": 85.0,
+   "duration": 5.0,
+   "text": "But a good idea is not proof, and you cannot find out if it works by building a giant satellite first."
+  },
+  {
+   "start": 90.0,
+   "duration": 3.0,
+   "text": "So they did something clever and cheap."
+  },
+  {
+   "start": 93.0,
+   "duration": 2.0,
+   "text": "In 2019, they sent a phone into space."
+  },
+  {
+   "start": 95.0,
+   "duration": 2.0,
+   "text": "Well, almost."
+  },
+  {
+   "start": 97.0,
+   "duration": 6.0,
+   "text": "They built a small satellite called Blue Walker 1, which the company describes as working like a 4G phone in space."
+  },
+  {
+   "start": 103.0,
+   "duration": 3.0,
+   "text": "It launched on April 1, 2019, on an Indian rocket."
+  },
+  {
+   "start": 106.0,
+   "duration": 2.0,
+   "text": "Then came the test."
+  },
+  {
+   "start": 108.0,
+   "duration": 2.0,
+   "text": "Could antennas on the ground connect to it?"
+  },
+  {
+   "start": 110.0,
+   "duration": 4.0,
+   "text": "A weak, phone-strength signal from hundreds of miles up."
+  },
+  {
+   "start": 114.0,
+   "duration": 1.0,
+   "text": "It could."
+  },
+  {
+   "start": 115.0,
+   "duration": 6.0,
+   "text": "According to the company, the mission proved that even weak cellular signals can travel hundreds of miles from orbit"
+  },
+  {
+   "start": 121.0,
+   "duration": 2.0,
+   "text": "and still connect to antennas on the ground."
+  },
+  {
+   "start": 123.0,
+   "duration": 6.0,
+   "text": "That was the scariest question in the whole idea, answered early and cheaply before the big money was spent."
+  },
+  {
+   "start": 129.0,
+   "duration": 3.0,
+   "text": "I love this story because of how it was tested."
+  },
+  {
+   "start": 132.0,
+   "duration": 4.0,
+   "text": "Take the scariest out, find the smallest experiment that answers it, and do that first."
+  },
+  {
+   "start": 136.0,
+   "duration": 2.0,
+   "text": "Then the pieces came together."
+  },
+  {
+   "start": 138.0,
+   "duration": 5.0,
+   "text": "Vodafone, Rakuten, and AT&T became partners in 2020 and 2021."
+  },
+  {
+   "start": 143.0,
+   "duration": 5.0,
+   "text": "And in April 2021, the company went public on NASDAQ to raise the money to build the real thing."
+  },
+  {
+   "start": 148.0,
+   "duration": 6.0,
+   "text": "Next came Blue Walker 3, launched in September 2022 with a 693-square-foot array."
+  },
+  {
+   "start": 154.0,
+   "duration": 7.0,
+   "text": "In 2023, it carried what the company calls the first space-based voice call and video call to standard smartphones."
+  },
+  {
+   "start": 161.0,
+   "duration": 6.0,
+   "text": "Five commercial satellites followed in September 2024, and a larger design after that."
+  },
+  {
+   "start": 167.0,
+   "duration": 2.0,
+   "text": "The Blue Walker 3 story has its own video."
+  },
+  {
+   "start": 169.0,
+   "duration": 2.0,
+   "text": "What does the founding story tell us?"
+  },
+  {
+   "start": 171.0,
+   "duration": 3.0,
+   "text": "First, this is a bet on one big idea."
+  },
+  {
+   "start": 174.0,
+   "duration": 3.0,
+   "text": "Bigger antennas in space, ordinary phones on the ground."
+  },
+  {
+   "start": 177.0,
+   "duration": 4.0,
+   "text": "Second, the founder comes from satellite communications, not the phone industry."
+  },
+  {
+   "start": 181.0,
+   "duration": 2.0,
+   "text": "So the company thinks in satellites and spectrum."
+  },
+  {
+   "start": 183.0,
+   "duration": 4.0,
+   "text": "Third, it is built to scale through partners, not by selling directly."
+  },
+  {
+   "start": 187.0,
+   "duration": 3.0,
+   "text": "And fourth, it tests its ideas in steps."
+  },
+  {
+   "start": 190.0,
+   "duration": 3.0,
+   "text": "Every video in this series sits on top of that one idea."
+  },
+  {
+   "start": 193.0,
+   "duration": 5.0,
+   "text": "If you remember only one thing, the satellite adapts to your phone, not the other way around."
+  },
+  {
+   "start": 198.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 199.0,
+   "duration": 4.0,
+   "text": "This was Episode 2 in the series AST Space Mobile Explained."
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "video_id": "z8u0hz_9TVs",
+ "title": "[AST official] How AST SpaceMobile Plans to Beam Broadband From Space to Your Phone",
+ "url": "https://youtu.be/z8u0hz_9TVs",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 15.0,
+   "text": "Music"
+  },
+  {
+   "start": 15.0,
+   "duration": 4.0,
+   "text": "So, Abel, first tell me, when did you get interested in space?"
+  },
+  {
+   "start": 19.0,
+   "duration": 6.0,
+   "text": "Very early, very early in my childhood. I mean, maybe 9, 10."
+  },
+  {
+   "start": 25.0,
+   "duration": 3.0,
+   "text": "When you were born, you probably didn't have a personal phone line in your home."
+  },
+  {
+   "start": 28.0,
+   "duration": 5.0,
+   "text": "No, I do remember the first time that I got a phone in my house."
+  },
+  {
+   "start": 33.0,
+   "duration": 2.0,
+   "text": "Music"
+  },
+  {
+   "start": 35.0,
+   "duration": 4.0,
+   "text": "That was a rotary phone. There was a huge wait list."
+  },
+  {
+   "start": 39.0,
+   "duration": 5.0,
+   "text": "My mother, I don't know how she did it, but, you know, she got into the list,"
+  },
+  {
+   "start": 44.0,
+   "duration": 3.0,
+   "text": "called thousands of times to make sure that we get the phone."
+  },
+  {
+   "start": 47.0,
+   "duration": 7.0,
+   "text": "And when we got it finally, I was amazed."
+  },
+  {
+   "start": 54.0,
+   "duration": 4.0,
+   "text": "I can call here and I can connect with somebody, you know, in another country, in another city."
+  },
+  {
+   "start": 58.0,
+   "duration": 7.0,
+   "text": "I always was curious of how this works and why are all these steps to allow that phone to work."
+  },
+  {
+   "start": 65.0,
+   "duration": 3.0,
+   "text": "You get out of college. What do you do?"
+  },
+  {
+   "start": 68.0,
+   "duration": 5.0,
+   "text": "Immediately out of college, I got a job, installed satellite dishes in Africa."
+  },
+  {
+   "start": 73.0,
+   "duration": 5.0,
+   "text": "I saw at that time, we're talking about early 90s, the infrastructure was not there."
+  },
+  {
+   "start": 78.0,
+   "duration": 3.0,
+   "text": "Music"
+  },
+  {
+   "start": 81.0,
+   "duration": 7.0,
+   "text": "How did you even then begin to think to yourself, can I disintermediate, can I eliminate some of these steps?"
+  },
+  {
+   "start": 88.0,
+   "duration": 3.0,
+   "text": "How did you get it financed? How did you bootstrap it?"
+  },
+  {
+   "start": 91.0,
+   "duration": 5.0,
+   "text": "I always say, if you're an entrepreneur, you need to know how to create things."
+  },
+  {
+   "start": 96.0,
+   "duration": 6.0,
+   "text": "And I called the UN out of the blue. I said, listen, I had a solution for you."
+  },
+  {
+   "start": 102.0,
+   "duration": 4.0,
+   "text": "Just give me the offices that you cannot connect that will provide connectivity for you."
+  },
+  {
+   "start": 106.0,
+   "duration": 8.0,
+   "text": "So they gave me five countries where the regulator didn't allow it, where there was no infrastructure to put it in."
+  },
+  {
+   "start": 114.0,
+   "duration": 1.0,
+   "text": "Wait, so how did you do it?"
+  },
+  {
+   "start": 115.0,
+   "duration": 3.0,
+   "text": "I'm a serial entrepreneur. I do one thing at a time."
+  },
+  {
+   "start": 118.0,
+   "duration": 5.0,
+   "text": "And when I get into it, I put all my soul and life into it."
+  },
+  {
+   "start": 123.0,
+   "duration": 2.0,
+   "text": "Music"
+  },
+  {
+   "start": 125.0,
+   "duration": 4.0,
+   "text": "After the IMF, you got the World Bank, then you got the whole United Nations."
+  },
+  {
+   "start": 129.0,
+   "duration": 6.0,
+   "text": "I then bought a large facility in Germany and we were number one in many sectors."
+  },
+  {
+   "start": 135.0,
+   "duration": 2.0,
+   "text": "Where was it based out of?"
+  },
+  {
+   "start": 137.0,
+   "duration": 4.0,
+   "text": "It was an American company. We served the military in all our wars."
+  },
+  {
+   "start": 141.0,
+   "duration": 3.0,
+   "text": "Music"
+  },
+  {
+   "start": 144.0,
+   "duration": 5.0,
+   "text": "We connect our troops in Iraq, in Afghanistan, special forces around the globe."
+  },
+  {
+   "start": 149.0,
+   "duration": 6.0,
+   "text": "We basically were in every application for remote connectivity, we were part of that."
+  },
+  {
+   "start": 156.0,
+   "duration": 9.0,
+   "text": "And I grew up that company to a point where I thought, this is time for me to sell it."
+  },
+  {
+   "start": 165.0,
+   "duration": 2.0,
+   "text": "We sold it for $550 million."
+  },
+  {
+   "start": 167.0,
+   "duration": 2.0,
+   "text": "What led you to AST?"
+  },
+  {
+   "start": 169.0,
+   "duration": 3.0,
+   "text": "Well, I was installing ditches, thousands."
+  },
+  {
+   "start": 172.0,
+   "duration": 3.0,
+   "text": "This was very expensive and complicated."
+  },
+  {
+   "start": 175.0,
+   "duration": 6.0,
+   "text": "I started thinking, what needs to be done just to enable the phone to connect to space?"
+  },
+  {
+   "start": 181.0,
+   "duration": 1.0,
+   "text": "How do I get rid of the ditch?"
+  },
+  {
+   "start": 182.0,
+   "duration": 5.0,
+   "text": "What happens if we flip it and put an app in space and connect directly to phones?"
+  },
+  {
+   "start": 187.0,
+   "duration": 6.0,
+   "text": "We anticipate hundreds of millions of people in developing countries to be connected this way."
+  },
+  {
+   "start": 193.0,
+   "duration": 5.0,
+   "text": "Just simply because otherwise it's not cost effective."
+  },
+  {
+   "start": 198.0,
+   "duration": 3.0,
+   "text": "You're not going to lay broadband through all of Africa."
+  },
+  {
+   "start": 201.0,
+   "duration": 1.0,
+   "text": "That's right."
+  },
+  {
+   "start": 202.0,
+   "duration": 3.0,
+   "text": "Music"
+  },
+  {
+   "start": 205.0,
+   "duration": 6.0,
+   "text": "Explain the planes, because they use a version of this, right?"
+  },
+  {
+   "start": 211.0,
+   "duration": 3.0,
+   "text": "If you're on a plane and you're watching Netflix, how are you doing it right now?"
+  },
+  {
+   "start": 214.0,
+   "duration": 6.0,
+   "text": "People turn on their phones while on flight for the WiFi connectivity when there's an antenna on the plane."
+  },
+  {
+   "start": 220.0,
+   "duration": 5.0,
+   "text": "We anticipate that people will just basically turn their phone and be seamless."
+  },
+  {
+   "start": 225.0,
+   "duration": 5.0,
+   "text": "We want to promise customers, regardless of where you are, regardless of what phone you have in your hand,"
+  },
+  {
+   "start": 230.0,
+   "duration": 2.0,
+   "text": "you will have broadband in your phone."
+  },
+  {
+   "start": 232.0,
+   "duration": 4.0,
+   "text": "You're making the phone a computer by basically connecting it to broadband."
+  },
+  {
+   "start": 236.0,
+   "duration": 8.0,
+   "text": "That's where you enable productivity, society, democratizing access to knowledge and information."
+  },
+  {
+   "start": 244.0,
+   "duration": 4.0,
+   "text": "That's really, really important, that what you provide is broadband."
+  },
+  {
+   "start": 248.0,
+   "duration": 1.0,
+   "text": "Music"
+  },
+  {
+   "start": 249.0,
+   "duration": 6.0,
+   "text": "When you think about the potential, you know, it really does seem vast."
+  },
+  {
+   "start": 255.0,
+   "duration": 3.0,
+   "text": "It seems like it's the whole globe at some level."
+  },
+  {
+   "start": 258.0,
+   "duration": 4.0,
+   "text": "Everybody wants as much connectivity as wherever they can go."
+  },
+  {
+   "start": 262.0,
+   "duration": 2.0,
+   "text": "Let's go back in history a little bit."
+  },
+  {
+   "start": 264.0,
+   "duration": 9.0,
+   "text": "The approach that the companies took at the time is, let's make a big phone with a big antenna that can connect to a small satellite."
+  },
+  {
+   "start": 273.0,
+   "duration": 4.0,
+   "text": "Okay, so what we did is, okay, well, we don't flip the thing around."
+  },
+  {
+   "start": 277.0,
+   "duration": 5.0,
+   "text": "Well, we don't put a large satellite and keep a phone the way it is."
+  },
+  {
+   "start": 282.0,
+   "duration": 6.0,
+   "text": "We have two fundamentals in our engineering, in our thought processes."
+  },
+  {
+   "start": 288.0,
+   "duration": 1.0,
+   "text": "This has to be broadband."
+  },
+  {
+   "start": 290.0,
+   "duration": 6.0,
+   "text": "It has to be scalable to hundreds of millions of users, which is only possible by very, very large satellites,"
+  },
+  {
+   "start": 296.0,
+   "duration": 4.0,
+   "text": "with a very unique capability of connecting directly to cell phones."
+  },
+  {
+   "start": 300.0,
+   "duration": 6.0,
+   "text": "Music"
+  },
+  {
+   "start": 306.0,
+   "duration": 2.0,
+   "text": "We are located in Midland, Texas."
+  },
+  {
+   "start": 308.0,
+   "duration": 5.0,
+   "text": "We have 185,000 square feet facility of manufacturing, one of the largest in the nation."
+  },
+  {
+   "start": 313.0,
+   "duration": 8.0,
+   "text": "In order to make it cost effective, in order to make it at the pace that we want to make it, we really need to make it ourselves."
+  },
+  {
+   "start": 321.0,
+   "duration": 6.0,
+   "text": "Music"
+  },
+  {
+   "start": 327.0,
+   "duration": 7.0,
+   "text": "Where is the company now in the trajectory between what you're hoping to, you know, this vision of anywhere, everywhere?"
+  },
+  {
+   "start": 334.0,
+   "duration": 4.0,
+   "text": "Farid, when we started this, people thought it was actually impossible to be done."
+  },
+  {
+   "start": 338.0,
+   "duration": 7.0,
+   "text": "We launched the largest phase array, the largest vehicle of this kind ever launched into LEO."
+  },
+  {
+   "start": 345.0,
+   "duration": 2.0,
+   "text": "That's Blue Walker 3."
+  },
+  {
+   "start": 347.0,
+   "duration": 3.0,
+   "text": "It was a successful launch from the Cape in September."
+  },
+  {
+   "start": 350.0,
+   "duration": 2.0,
+   "text": "So we achieved that."
+  },
+  {
+   "start": 352.0,
+   "duration": 7.0,
+   "text": "We demonstrated that you can compact it and structure like this and deploy up into space."
+  },
+  {
+   "start": 359.0,
+   "duration": 2.0,
+   "text": "I mean, when I was in the first space call ever done,"
+  },
+  {
+   "start": 362.0,
+   "duration": 6.0,
+   "text": "I was very humbled to see AT&T put it on their earnings call,"
+  },
+  {
+   "start": 368.0,
+   "duration": 4.0,
+   "text": "put it in their history of things that they had achieved as a company."
+  },
+  {
+   "start": 372.0,
+   "duration": 2.0,
+   "text": "You know, AT&T invented the telephone."
+  },
+  {
+   "start": 374.0,
+   "duration": 5.0,
+   "text": "When they recapped their history, they described the first fiber connection that they did,"
+  },
+  {
+   "start": 379.0,
+   "duration": 4.0,
+   "text": "the first video connection from space, which they did,"
+  },
+  {
+   "start": 383.0,
+   "duration": 4.0,
+   "text": "and then the first space connection from a regular phone from space."
+  },
+  {
+   "start": 387.0,
+   "duration": 1.0,
+   "text": "And that's you."
+  },
+  {
+   "start": 388.0,
+   "duration": 1.0,
+   "text": "That's us."
+  },
+  {
+   "start": 389.0,
+   "duration": 6.0,
+   "text": "We are the only company really designed to do broadband directly to the phone from space."
+  },
+  {
+   "start": 397.0,
+   "duration": 5.0,
+   "text": "So you can use the phone as a computer, which, as you say, is the key transformation."
+  },
+  {
+   "start": 402.0,
+   "duration": 3.0,
+   "text": "If you can use the phone as a computer, you can then transact commerce,"
+  },
+  {
+   "start": 405.0,
+   "duration": 5.0,
+   "text": "you can engage in all kinds of, you can begin to generate economic activity."
+  },
+  {
+   "start": 410.0,
+   "duration": 1.0,
+   "text": "That's right."
+  },
+  {
+   "start": 411.0,
+   "duration": 3.0,
+   "text": "Basically, what we have seen with the transformation of Internet"
+  },
+  {
+   "start": 414.0,
+   "duration": 3.0,
+   "text": "and the democratization of access to knowledge and information,"
+  },
+  {
+   "start": 417.0,
+   "duration": 5.0,
+   "text": "that really gets started with making a phone a computer."
+  },
+  {
+   "start": 422.0,
+   "duration": 6.0,
+   "text": "And that is the trillion-dollar market that exists today with 5 billion phones in circulation."
+  },
+  {
+   "start": 428.0,
+   "duration": 5.0,
+   "text": "You know, when you talk about it, your passion, of course, you want a profitable company."
+  },
+  {
+   "start": 433.0,
+   "duration": 3.0,
+   "text": "And of course, because that's the only way it will be successful."
+  },
+  {
+   "start": 436.0,
+   "duration": 4.0,
+   "text": "But it's really the transformation that you can see in the lives of people."
+  },
+  {
+   "start": 440.0,
+   "duration": 4.0,
+   "text": "I mean, in a way, what you're saying about the potential is that imagine a world"
+  },
+  {
+   "start": 444.0,
+   "duration": 7.0,
+   "text": "in which everybody, everywhere, has a computer that is always connected to broadband."
+  },
+  {
+   "start": 451.0,
+   "duration": 5.0,
+   "text": "And then ask yourself, what can you do? What opportunities does that provide?"
+  },
+  {
+   "start": 456.0,
+   "duration": 4.0,
+   "text": "And that computer is just your phone. It's in your pocket."
+  },
+  {
+   "start": 460.0,
+   "duration": 6.0,
+   "text": "I have seen personally how unfair it is when you had a child in Africa"
+  },
+  {
+   "start": 466.0,
+   "duration": 6.0,
+   "text": "without being able to do his homework because he had no access to the Internet."
+  },
+  {
+   "start": 472.0,
+   "duration": 6.0,
+   "text": "And I do believe that space has a major role to do that."
+  },
+  {
+   "start": 478.0,
+   "duration": 5.0,
+   "text": "You said you're a serial entrepreneur, but it does feel like this is the big one."
+  },
+  {
+   "start": 483.0,
+   "duration": 4.0,
+   "text": "This is by very, very far. We're doing something very, very big."
+  },
+  {
+   "start": 487.0,
+   "duration": 5.0,
+   "text": "And I think with this technology, we can. We can really affect a billion lives."
+  },
+  {
+   "start": 492.0,
+   "duration": 9.0,
+   "text": "I see space as an enabler of new applications to make life in this planet better."
+  },
+  {
+   "start": 501.0,
+   "duration": 9.0,
+   "text": "I'm very proud of what we're doing because it's in the center of making this society a little bit more fair."
+  },
+  {
+   "start": 522.0,
+   "duration": 1.0,
+   "text": "Transcription by CastingWords"
+  }
+ ]
+}

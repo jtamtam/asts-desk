@@ -1,0 +1,539 @@
+{
+ "video_id": "OF3talrmxiQ",
+ "title": "[AST official] AST SpaceMobile: Transforming how the world connects",
+ "url": "https://youtu.be/OF3talrmxiQ",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 21.0,
+   "text": "AST SpaceMobile will be the world's first space-based cellular broadband network."
+  },
+  {
+   "start": 21.0,
+   "duration": 5.0,
+   "text": "What that means is existing smartphones will connect directly to SpaceMobile's satellites."
+  },
+  {
+   "start": 26.0,
+   "duration": 2.0,
+   "text": "No extra anything required."
+  },
+  {
+   "start": 28.0,
+   "duration": 6.0,
+   "text": "You get fast mobile broadband internet from nearly anywhere on Earth."
+  },
+  {
+   "start": 34.0,
+   "duration": 3.0,
+   "text": "This has never been achieved before."
+  },
+  {
+   "start": 37.0,
+   "duration": 2.0,
+   "text": "How does this work?"
+  },
+  {
+   "start": 39.0,
+   "duration": 2.0,
+   "text": "How is this even possible?"
+  },
+  {
+   "start": 41.0,
+   "duration": 6.0,
+   "text": "SpaceMobile may seem like magic, but it's the result of hundreds of engineers thinking differently"
+  },
+  {
+   "start": 47.0,
+   "duration": 4.0,
+   "text": "and forging partnerships with the most advanced wireless companies out there,"
+  },
+  {
+   "start": 51.0,
+   "duration": 4.0,
+   "text": "including Vodafone, American Tower, and Rakuten."
+  },
+  {
+   "start": 55.0,
+   "duration": 6.0,
+   "text": "Together, these partners provide access to billions of subscribers around the planet."
+  },
+  {
+   "start": 61.0,
+   "duration": 4.0,
+   "text": "To understand that magic, though, we have to go a little deeper."
+  },
+  {
+   "start": 65.0,
+   "duration": 4.0,
+   "text": "Let's start with satellites and how they get to space."
+  },
+  {
+   "start": 69.0,
+   "duration": 3.0,
+   "text": "Thousands of these human-made objects orbit the Earth."
+  },
+  {
+   "start": 72.0,
+   "duration": 7.0,
+   "text": "Most are a couple hundred miles high and orbit the planet at about 17,000 miles per hour."
+  },
+  {
+   "start": 79.0,
+   "duration": 6.0,
+   "text": "That's 27 times as fast as a commercial jet, 10 times as fast as a bullet."
+  },
+  {
+   "start": 85.0,
+   "duration": 5.0,
+   "text": "You need a rocket, a big and efficient one, to get up there."
+  },
+  {
+   "start": 90.0,
+   "duration": 6.0,
+   "text": "The rocket's job is to propel a payload out of Earth's atmosphere and into the vacuum of space."
+  },
+  {
+   "start": 96.0,
+   "duration": 4.0,
+   "text": "This is the equation for orbital velocity."
+  },
+  {
+   "start": 100.0,
+   "duration": 6.0,
+   "text": "It defines the speed, v, an object must go at a given distance from a planet's center, r,"
+  },
+  {
+   "start": 106.0,
+   "duration": 3.0,
+   "text": "in order to orbit it and stay in orbit."
+  },
+  {
+   "start": 109.0,
+   "duration": 3.0,
+   "text": "The mass of the orbiting object doesn't affect that speed, v."
+  },
+  {
+   "start": 112.0,
+   "duration": 7.0,
+   "text": "All that matters is the mass of Earth, m, and the distance of the object from its center, r."
+  },
+  {
+   "start": 119.0,
+   "duration": 4.0,
+   "text": "This magic means you can get something heavier than a car"
+  },
+  {
+   "start": 123.0,
+   "duration": 7.0,
+   "text": "or as big as the International Space Station to circle the Earth for years and years."
+  },
+  {
+   "start": 130.0,
+   "duration": 3.0,
+   "text": "You can then use that satellite for a number of applications,"
+  },
+  {
+   "start": 133.0,
+   "duration": 4.0,
+   "text": "including communications, Earth observation, GPS, radio, television,"
+  },
+  {
+   "start": 137.0,
+   "duration": 4.0,
+   "text": "and so many other technologies we can't live without today."
+  },
+  {
+   "start": 141.0,
+   "duration": 4.0,
+   "text": "Scientists knew about orbital physics for hundreds of years,"
+  },
+  {
+   "start": 145.0,
+   "duration": 4.0,
+   "text": "but it wasn't until 1945 that someone publicly said,"
+  },
+  {
+   "start": 149.0,
+   "duration": 4.0,
+   "text": "hey, can we use this to communicate over large parts of the Earth?"
+  },
+  {
+   "start": 153.0,
+   "duration": 7.0,
+   "text": "This was more than a decade before Sputnik, the first artificial satellite, launched into orbit."
+  },
+  {
+   "start": 160.0,
+   "duration": 3.0,
+   "text": "That person was Arthur C. Clarke,"
+  },
+  {
+   "start": 163.0,
+   "duration": 6.0,
+   "text": "the science fiction author who later and famously wrote 2001, A Space Odyssey."
+  },
+  {
+   "start": 169.0,
+   "duration": 6.0,
+   "text": "Clarke described a human-made satellite that stayed fixed in the sky above Earth's equator."
+  },
+  {
+   "start": 175.0,
+   "duration": 3.0,
+   "text": "From there, it relayed communication all over the planet."
+  },
+  {
+   "start": 178.0,
+   "duration": 5.0,
+   "text": "Today we call this orbit geostationary orbit, or GEO."
+  },
+  {
+   "start": 183.0,
+   "duration": 4.0,
+   "text": "Clarke's dream came true about 20 years later."
+  },
+  {
+   "start": 187.0,
+   "duration": 7.0,
+   "text": "Now, GEO is great for broadcasting live TV, and engineers later evolved it to beam Internet data."
+  },
+  {
+   "start": 194.0,
+   "duration": 7.0,
+   "text": "This concept completely revolutionized the life of people in countries with access to these technologies."
+  },
+  {
+   "start": 201.0,
+   "duration": 3.0,
+   "text": "But there are a few catches."
+  },
+  {
+   "start": 204.0,
+   "duration": 5.0,
+   "text": "GEO satellites orbit about 22,236 miles away."
+  },
+  {
+   "start": 209.0,
+   "duration": 7.0,
+   "text": "Their signals weaken over that great distance, requiring special antennas on Earth to receive them."
+  },
+  {
+   "start": 216.0,
+   "duration": 7.0,
+   "text": "Also, it takes light, including wireless signals, about 120 milliseconds to travel from a GEO satellite to Earth."
+  },
+  {
+   "start": 223.0,
+   "duration": 5.0,
+   "text": "A full round trip for data, though, is more like half a second."
+  },
+  {
+   "start": 228.0,
+   "duration": 6.0,
+   "text": "And that's not including the time it takes data to travel across the Web on Earth."
+  },
+  {
+   "start": 234.0,
+   "duration": 6.0,
+   "text": "Today, more and more satellites are flying to low Earth orbit, or LEO, instead of GEO."
+  },
+  {
+   "start": 240.0,
+   "duration": 2.0,
+   "text": "There are good reasons for that."
+  },
+  {
+   "start": 242.0,
+   "duration": 6.0,
+   "text": "LEO is a zone around our planet that extends about 1,200 miles into space."
+  },
+  {
+   "start": 248.0,
+   "duration": 6.0,
+   "text": "Space mobile satellites will orbit in that zone, from roughly 430 miles above the Earth."
+  },
+  {
+   "start": 254.0,
+   "duration": 4.0,
+   "text": "That's more than 50 times as close as a GEO satellite."
+  },
+  {
+   "start": 258.0,
+   "duration": 4.0,
+   "text": "This allows for high-speed, near-real-time communication."
+  },
+  {
+   "start": 262.0,
+   "duration": 5.0,
+   "text": "The signals from LEO arrive stronger and take a fraction of the time to make the trip."
+  },
+  {
+   "start": 267.0,
+   "duration": 5.0,
+   "text": "Space mobile satellites will circle the planet once every 90 minutes."
+  },
+  {
+   "start": 272.0,
+   "duration": 4.0,
+   "text": "This means they'll constantly rise and set."
+  },
+  {
+   "start": 276.0,
+   "duration": 4.0,
+   "text": "So space mobile will launch many satellites."
+  },
+  {
+   "start": 280.0,
+   "duration": 5.0,
+   "text": "As one vanishes over the horizon, another will be there to take over."
+  },
+  {
+   "start": 285.0,
+   "duration": 8.0,
+   "text": "Their large size and relatively close distance is what allows these satellites to communicate directly with smartphones on the ground."
+  },
+  {
+   "start": 294.0,
+   "duration": 7.0,
+   "text": "This is possible today because electronics have gotten so much smaller, faster, efficient, and more powerful."
+  },
+  {
+   "start": 301.0,
+   "duration": 4.0,
+   "text": "Rocket launches are also getting less and less expensive,"
+  },
+  {
+   "start": 305.0,
+   "duration": 4.0,
+   "text": "thanks to new innovations and increased competition from companies around the globe."
+  },
+  {
+   "start": 309.0,
+   "duration": 6.0,
+   "text": "Some companies are using LEO to deliver broadband Internet to rural homes and businesses."
+  },
+  {
+   "start": 315.0,
+   "duration": 3.0,
+   "text": "It's a great mission, equivalent to providing Wi-Fi to these locations,"
+  },
+  {
+   "start": 318.0,
+   "duration": 4.0,
+   "text": "but it requires special equipment to talk to the satellites."
+  },
+  {
+   "start": 322.0,
+   "duration": 5.0,
+   "text": "Space mobile, on the other hand, will provide broadband Internet directly to smartphones."
+  },
+  {
+   "start": 327.0,
+   "duration": 3.0,
+   "text": "This isn't as crazy as it sounds."
+  },
+  {
+   "start": 330.0,
+   "duration": 4.0,
+   "text": "Phones that can talk to satellites have existed for 25 years."
+  },
+  {
+   "start": 334.0,
+   "duration": 4.0,
+   "text": "However, their antennas are twice as big as a smartphone."
+  },
+  {
+   "start": 338.0,
+   "duration": 5.0,
+   "text": "Their batteries are several times as large, and they don't work with existing cellular systems."
+  },
+  {
+   "start": 343.0,
+   "duration": 5.0,
+   "text": "With space mobile, you just need a smartphone. That's it."
+  },
+  {
+   "start": 348.0,
+   "duration": 7.0,
+   "text": "This is possible because space mobile is making some of the most innovative satellites ever created."
+  },
+  {
+   "start": 355.0,
+   "duration": 5.0,
+   "text": "Everything about space mobile is designed to mimic terrestrial cellular network hardware."
+  },
+  {
+   "start": 360.0,
+   "duration": 5.0,
+   "text": "Basically, they're incredibly advanced cell towers in space."
+  },
+  {
+   "start": 365.0,
+   "duration": 6.0,
+   "text": "For this to work, space mobile's production satellites, called bluebirds, have to be big."
+  },
+  {
+   "start": 371.0,
+   "duration": 4.0,
+   "text": "Each bluebird production satellite will weigh about as much as a truck."
+  },
+  {
+   "start": 375.0,
+   "duration": 7.0,
+   "text": "And in space, it will be larger than a basketball court while keeping a thin, low profile, like a dinner plate."
+  },
+  {
+   "start": 382.0,
+   "duration": 3.0,
+   "text": "But they won't fly to space like that."
+  },
+  {
+   "start": 385.0,
+   "duration": 6.0,
+   "text": "Space mobile has designed their satellites to fold up to the size no bigger than a small car."
+  },
+  {
+   "start": 391.0,
+   "duration": 4.0,
+   "text": "They'll arrive to orbit in that stowed configuration."
+  },
+  {
+   "start": 395.0,
+   "duration": 6.0,
+   "text": "Once the rocket deploys a bluebird, it will automatically unfurl like a flower."
+  },
+  {
+   "start": 402.0,
+   "duration": 4.0,
+   "text": "One satellite can cover nearly 2.4 million square miles."
+  },
+  {
+   "start": 406.0,
+   "duration": 6.0,
+   "text": "To put this in perspective, that's the combined area of the 15 largest U.S. states."
+  },
+  {
+   "start": 412.0,
+   "duration": 12.0,
+   "text": "Kansas, Idaho, Utah, Minnesota, Michigan, Wyoming, Oregon, Colorado, Nevada, Arizona, New Mexico, Montana, California, Texas, and Alaska."
+  },
+  {
+   "start": 424.0,
+   "duration": 9.0,
+   "text": "It's also enough to cover three Mexicos, nearly two Indians, about six Egyptians, and more than half of Europe."
+  },
+  {
+   "start": 433.0,
+   "duration": 7.0,
+   "text": "This means space mobile won't need thousands of satellites to close cellular coverage gaps that affect billions of people."
+  },
+  {
+   "start": 440.0,
+   "duration": 8.0,
+   "text": "With less than 200 bluebirds, practically all of Earth will get high-speed cellular broadband from space."
+  },
+  {
+   "start": 448.0,
+   "duration": 12.0,
+   "text": "Bluebirds will be big enough to see a smartphone's signals on the ground and powerful enough to light up that phone with 2G, 3G, 4G, and 5G wireless frequencies."
+  },
+  {
+   "start": 460.0,
+   "duration": 6.0,
+   "text": "They'll do this through a modern marvel called a phased array antenna."
+  },
+  {
+   "start": 466.0,
+   "duration": 6.0,
+   "text": "Phased arrays are essentially compact clusters of many, many tiny antennas."
+  },
+  {
+   "start": 472.0,
+   "duration": 9.0,
+   "text": "They work together to electronically and almost instantly form and steer thousands of communications beams from the satellite to the ground."
+  },
+  {
+   "start": 481.0,
+   "duration": 8.0,
+   "text": "Each bluebird will carry many phased array panels, allowing the satellite to connect millions of mobile devices."
+  },
+  {
+   "start": 489.0,
+   "duration": 9.0,
+   "text": "Each bluebird will link those devices to the web through gateways connected to vital telecom and Internet infrastructure on the ground."
+  },
+  {
+   "start": 498.0,
+   "duration": 7.0,
+   "text": "So what seems like magic is in fact just different, different than anything that's ever been developed before."
+  },
+  {
+   "start": 505.0,
+   "duration": 6.0,
+   "text": "Part of the reason this is possible now is the company has figured out how to make their satellites modular."
+  },
+  {
+   "start": 511.0,
+   "duration": 5.0,
+   "text": "Many of the components, like building blocks, are exactly the same."
+  },
+  {
+   "start": 516.0,
+   "duration": 2.0,
+   "text": "They're called microns."
+  },
+  {
+   "start": 518.0,
+   "duration": 6.0,
+   "text": "Microns will be high-tech satellite parts that space mobile mass produces at low cost in Midland, Texas."
+  },
+  {
+   "start": 525.0,
+   "duration": 7.0,
+   "text": "They'll be made using the same manufacturing techniques as consumer electronics, but with special adaptations for space."
+  },
+  {
+   "start": 532.0,
+   "duration": 4.0,
+   "text": "The point is the technology is revolutionary."
+  },
+  {
+   "start": 536.0,
+   "duration": 7.0,
+   "text": "It's a whole new communications infrastructure, a space-based cellular broadband network."
+  },
+  {
+   "start": 543.0,
+   "duration": 8.0,
+   "text": "And this network will help more than 5 billion cell phones in use today stay connected no matter where they are on Earth."
+  },
+  {
+   "start": 551.0,
+   "duration": 10.0,
+   "text": "It will also help close a colossal digital divide, getting more than half a billion people online who have no mobile Internet access whatsoever."
+  },
+  {
+   "start": 561.0,
+   "duration": 2.0,
+   "text": "This is game-changing."
+  },
+  {
+   "start": 563.0,
+   "duration": 2.0,
+   "text": "This is revolutionary."
+  },
+  {
+   "start": 565.0,
+   "duration": 3.0,
+   "text": "This is space mobile."
+  },
+  {
+   "start": 581.0,
+   "duration": 6.0,
+   "text": "NASA Jet Propulsion Laboratory, California Institute of Technology"
+  }
+ ]
+}

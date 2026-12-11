@@ -1,0 +1,424 @@
+{
+ "video_id": "0TI3Tjrs9WQ",
+ "title": "[AST SpaceMobile Podcast] The ground side: gateways and the carrier core | AST SpaceMobile Explained (Episode 15)",
+ "url": "https://youtu.be/0TI3Tjrs9WQ",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 4.0,
+   "text": "This is Episode 15 in the series AST SpaceMobile Explained,"
+  },
+  {
+   "start": 4.0,
+   "duration": 4.0,
+   "text": "The Ground Side, Gateways, and the Carrier Core."
+  },
+  {
+   "start": 8.0,
+   "duration": 2.0,
+   "text": "Everyone talks about the satellites,"
+  },
+  {
+   "start": 10.0,
+   "duration": 3.0,
+   "text": "but a satellite network is only half a network."
+  },
+  {
+   "start": 13.0,
+   "duration": 4.0,
+   "text": "The other half is on the ground, and it is the part most people never see."
+  },
+  {
+   "start": 17.0,
+   "duration": 2.0,
+   "text": "It is called the gateway."
+  },
+  {
+   "start": 19.0,
+   "duration": 1.0,
+   "text": "Here is the role."
+  },
+  {
+   "start": 20.0,
+   "duration": 4.0,
+   "text": "A satellite in orbit cannot connect your call to the rest of the world by itself."
+  },
+  {
+   "start": 24.0,
+   "duration": 2.0,
+   "text": "It needs a link back to Earth,"
+  },
+  {
+   "start": 26.0,
+   "duration": 3.0,
+   "text": "to a ground station connected to your carrier's network."
+  },
+  {
+   "start": 29.0,
+   "duration": 2.0,
+   "text": "That ground station is the gateway."
+  },
+  {
+   "start": 31.0,
+   "duration": 2.0,
+   "text": "Think of the path of a text message."
+  },
+  {
+   "start": 33.0,
+   "duration": 3.0,
+   "text": "It leaves your phone, goes up to a satellite,"
+  },
+  {
+   "start": 36.0,
+   "duration": 1.0,
+   "text": "comes back down to a gateway,"
+  },
+  {
+   "start": 37.0,
+   "duration": 2.0,
+   "text": "enters your carrier's core network,"
+  },
+  {
+   "start": 39.0,
+   "duration": 2.0,
+   "text": "and from there goes to the person you are texting."
+  },
+  {
+   "start": 41.0,
+   "duration": 4.0,
+   "text": "The gateway is the hinge between space and the carrier."
+  },
+  {
+   "start": 45.0,
+   "duration": 1.0,
+   "text": "What is inside a gateway?"
+  },
+  {
+   "start": 46.0,
+   "duration": 3.0,
+   "text": "Large antennas that track satellites as they cross the sky,"
+  },
+  {
+   "start": 49.0,
+   "duration": 4.0,
+   "text": "radio equipment, and a connection to the carrier's network."
+  },
+  {
+   "start": 53.0,
+   "duration": 2.0,
+   "text": "Because satellites in low Earth orbit move quickly,"
+  },
+  {
+   "start": 55.0,
+   "duration": 3.0,
+   "text": "the gateway needs to hand over smoothly from one satellite to the next."
+  },
+  {
+   "start": 58.0,
+   "duration": 2.0,
+   "text": "How many are needed?"
+  },
+  {
+   "start": 60.0,
+   "duration": 2.0,
+   "text": "The company says it has nearly 50 gateways"
+  },
+  {
+   "start": 62.0,
+   "duration": 3.0,
+   "text": "in various stages of installation and completion around the world."
+  },
+  {
+   "start": 65.0,
+   "duration": 4.0,
+   "text": "And in the United States, the carriers are involved in the build-out."
+  },
+  {
+   "start": 69.0,
+   "duration": 2.0,
+   "text": "AT&T designs the gateways for its service,"
+  },
+  {
+   "start": 71.0,
+   "duration": 2.0,
+   "text": "and FirstNet, its public safety network,"
+  },
+  {
+   "start": 73.0,
+   "duration": 2.0,
+   "text": "uses the same ground infrastructure."
+  },
+  {
+   "start": 75.0,
+   "duration": 2.0,
+   "text": "Why does this part matter so much?"
+  },
+  {
+   "start": 77.0,
+   "duration": 2.0,
+   "text": "Four reasons."
+  },
+  {
+   "start": 79.0,
+   "duration": 2.0,
+   "text": "First, the carrier core."
+  },
+  {
+   "start": 81.0,
+   "duration": 2.0,
+   "text": "AST uses native cellular technology,"
+  },
+  {
+   "start": 83.0,
+   "duration": 2.0,
+   "text": "which means the carrier's own core network"
+  },
+  {
+   "start": 85.0,
+   "duration": 2.0,
+   "text": "sees the satellite as another cell."
+  },
+  {
+   "start": 87.0,
+   "duration": 2.0,
+   "text": "That is why a regular phone, a regular SIM,"
+  },
+  {
+   "start": 89.0,
+   "duration": 2.0,
+   "text": "and a regular plan can work."
+  },
+  {
+   "start": 91.0,
+   "duration": 2.0,
+   "text": "It also means the carrier must integrate, test,"
+  },
+  {
+   "start": 93.0,
+   "duration": 3.0,
+   "text": "and certify its core with the satellite network."
+  },
+  {
+   "start": 96.0,
+   "duration": 2.0,
+   "text": "That work is happening country by country,"
+  },
+  {
+   "start": 98.0,
+   "duration": 3.0,
+   "text": "with partners including AT&T, Verizon, Vodafone,"
+  },
+  {
+   "start": 101.0,
+   "duration": 2.0,
+   "text": "Rokuten, and others."
+  },
+  {
+   "start": 103.0,
+   "duration": 2.0,
+   "text": "Second, regulation."
+  },
+  {
+   "start": 105.0,
+   "duration": 2.0,
+   "text": "Gateways are on the ground in a specific country,"
+  },
+  {
+   "start": 107.0,
+   "duration": 2.0,
+   "text": "and that country's regulator has a say."
+  },
+  {
+   "start": 109.0,
+   "duration": 3.0,
+   "text": "A gateway can be required to sit on national soil,"
+  },
+  {
+   "start": 112.0,
+   "duration": 2.0,
+   "text": "which becomes important for sovereignty,"
+  },
+  {
+   "start": 114.0,
+   "duration": 2.0,
+   "text": "a topic we cover later."
+  },
+  {
+   "start": 116.0,
+   "duration": 2.0,
+   "text": "Third, coverage."
+  },
+  {
+   "start": 118.0,
+   "duration": 3.0,
+   "text": "A satellite is only useful when it can reach a gateway."
+  },
+  {
+   "start": 121.0,
+   "duration": 2.0,
+   "text": "The more gateways, and the better place they are,"
+  },
+  {
+   "start": 123.0,
+   "duration": 3.0,
+   "text": "the more continuously the network can serve."
+  },
+  {
+   "start": 126.0,
+   "duration": 2.0,
+   "text": "Fourth, revenue."
+  },
+  {
+   "start": 128.0,
+   "duration": 2.0,
+   "text": "Gateways are a business too."
+  },
+  {
+   "start": 130.0,
+   "duration": 3.0,
+   "text": "The company has recorded revenue from gateway deliveries to partners,"
+  },
+  {
+   "start": 133.0,
+   "duration": 3.0,
+   "text": "which shows how the ground infrastructure is part of the commercial model."
+  },
+  {
+   "start": 136.0,
+   "duration": 4.0,
+   "text": "And there is a growing list of places where this integration is taking place."
+  },
+  {
+   "start": 140.0,
+   "duration": 3.0,
+   "text": "The company has said it is scaling ground integration across markets"
+  },
+  {
+   "start": 143.0,
+   "duration": 3.0,
+   "text": "with a combined population of about 2.9 billion people,"
+  },
+  {
+   "start": 146.0,
+   "duration": 5.0,
+   "text": "including the United States, Canada, the United Kingdom, India, Brazil,"
+  },
+  {
+   "start": 151.0,
+   "duration": 5.0,
+   "text": "Germany, France, Spain, Saudi Arabia, Japan, Kenya, and Nigeria."
+  },
+  {
+   "start": 156.0,
+   "duration": 2.0,
+   "text": "What is the challenge?"
+  },
+  {
+   "start": 158.0,
+   "duration": 4.0,
+   "text": "Building and licensing ground stations in dozens of countries takes time,"
+  },
+  {
+   "start": 162.0,
+   "duration": 3.0,
+   "text": "and a missing gateway can delay a launch of service in that market,"
+  },
+  {
+   "start": 165.0,
+   "duration": 2.0,
+   "text": "even if the satellites are overhead."
+  },
+  {
+   "start": 168.0,
+   "duration": 3.0,
+   "text": "What does the future of the ground segment look like?"
+  },
+  {
+   "start": 171.0,
+   "duration": 3.0,
+   "text": "Over time, more of the system will be automated,"
+  },
+  {
+   "start": 174.0,
+   "duration": 3.0,
+   "text": "and some processing may move closer to the satellite itself."
+  },
+  {
+   "start": 177.0,
+   "duration": 3.0,
+   "text": "The company has said it is developing AI edge computing"
+  },
+  {
+   "start": 180.0,
+   "duration": 2.0,
+   "text": "and spectrum management features for its satellites,"
+  },
+  {
+   "start": 182.0,
+   "duration": 3.0,
+   "text": "targeted for integration by the end of this year."
+  },
+  {
+   "start": 185.0,
+   "duration": 2.0,
+   "text": "And as the constellation grows,"
+  },
+  {
+   "start": 187.0,
+   "duration": 3.0,
+   "text": "the number of satellites each gateway has to track increases,"
+  },
+  {
+   "start": 190.0,
+   "duration": 4.0,
+   "text": "so the software that schedules those links becomes as important as the dishes."
+  },
+  {
+   "start": 194.0,
+   "duration": 2.0,
+   "text": "Whoever can run the ground network efficiently,"
+  },
+  {
+   "start": 196.0,
+   "duration": 2.0,
+   "text": "with the fewest gateways and the best handovers,"
+  },
+  {
+   "start": 198.0,
+   "duration": 3.0,
+   "text": "can serve more people at a lower cost."
+  },
+  {
+   "start": 201.0,
+   "duration": 2.0,
+   "text": "So the next time you see a picture of a big satellite,"
+  },
+  {
+   "start": 203.0,
+   "duration": 2.0,
+   "text": "remember the other half."
+  },
+  {
+   "start": 205.0,
+   "duration": 3.0,
+   "text": "The dishes on the ground, the cables, and the core network."
+  },
+  {
+   "start": 208.0,
+   "duration": 3.0,
+   "text": "That is where the satellite becomes a phone call."
+  },
+  {
+   "start": 211.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 212.0,
+   "duration": 4.0,
+   "text": "This was Episode 15 in the series AST Space Mobile Explained."
+  }
+ ]
+}

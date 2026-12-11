@@ -1,0 +1,339 @@
+{
+ "video_id": "GK1TK6dVUCA",
+ "title": "[AST SpaceMobile Podcast] What is AST SpaceMobile? | AST SpaceMobile Explained (Episode 1)",
+ "url": "https://youtu.be/GK1TK6dVUCA",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 5.0,
+   "text": "This is Episode 1 in the series AST SpaceMobile Explained."
+  },
+  {
+   "start": 5.0,
+   "duration": 3.0,
+   "text": "What is AST SpaceMobile?"
+  },
+  {
+   "start": 8.0,
+   "duration": 6.0,
+   "text": "Imagine your phone just works, on a mountain road, in the middle of a desert, out at sea."
+  },
+  {
+   "start": 14.0,
+   "duration": 4.0,
+   "text": "No dish, no special phone, no satellite subscription."
+  },
+  {
+   "start": 18.0,
+   "duration": 3.0,
+   "text": "Just a phone you already own showing signal."
+  },
+  {
+   "start": 21.0,
+   "duration": 3.0,
+   "text": "That is the idea behind AST SpaceMobile."
+  },
+  {
+   "start": 24.0,
+   "duration": 3.0,
+   "text": "AST SpaceMobile is a company based in Midland, Texas."
+  },
+  {
+   "start": 27.0,
+   "duration": 3.0,
+   "text": "And it is building a cellular network in space."
+  },
+  {
+   "start": 30.0,
+   "duration": 2.0,
+   "text": "Not towers on the ground."
+  },
+  {
+   "start": 32.0,
+   "duration": 6.0,
+   "text": "Very large satellites flying in low earth orbit that act like cell towers in the sky."
+  },
+  {
+   "start": 38.0,
+   "duration": 2.0,
+   "text": "Here is the part that matters most."
+  },
+  {
+   "start": 40.0,
+   "duration": 4.0,
+   "text": "These satellites are designed to connect to ordinary smartphones."
+  },
+  {
+   "start": 44.0,
+   "duration": 4.0,
+   "text": "The company says no new hardware and no special app is needed."
+  },
+  {
+   "start": 48.0,
+   "duration": 2.0,
+   "text": "You stay with your normal mobile carrier."
+  },
+  {
+   "start": 50.0,
+   "duration": 4.0,
+   "text": "When you move out of reach of the towers, your phone connects to a satellite instead."
+  },
+  {
+   "start": 54.0,
+   "duration": 3.0,
+   "text": "Why can a regular phone do that?"
+  },
+  {
+   "start": 57.0,
+   "duration": 5.0,
+   "text": "Your phone already talks to cell towers using standard 4G and 5G technology."
+  },
+  {
+   "start": 62.0,
+   "duration": 3.0,
+   "text": "AST satellites speak that same language."
+  },
+  {
+   "start": 65.0,
+   "duration": 2.0,
+   "text": "To your phone, a satellite is just another tower."
+  },
+  {
+   "start": 67.0,
+   "duration": 3.0,
+   "text": "One that happens to be a few hundred kilometers overhead."
+  },
+  {
+   "start": 70.0,
+   "duration": 2.0,
+   "text": "Why does this matter?"
+  },
+  {
+   "start": 72.0,
+   "duration": 2.0,
+   "text": "Because towers have limits."
+  },
+  {
+   "start": 74.0,
+   "duration": 3.0,
+   "text": "They are expensive to build and to power."
+  },
+  {
+   "start": 77.0,
+   "duration": 2.0,
+   "text": "And each one only covers a small area."
+  },
+  {
+   "start": 79.0,
+   "duration": 5.0,
+   "text": "Mountains, oceans, forests, deserts, and remote villages are hard to cover."
+  },
+  {
+   "start": 84.0,
+   "duration": 3.0,
+   "text": "A single satellite can see a huge area at once."
+  },
+  {
+   "start": 87.0,
+   "duration": 3.0,
+   "text": "The business model is simple to state."
+  },
+  {
+   "start": 90.0,
+   "duration": 2.0,
+   "text": "AST does not sell service to you directly."
+  },
+  {
+   "start": 92.0,
+   "duration": 3.0,
+   "text": "It sells to mobile network operators."
+  },
+  {
+   "start": 95.0,
+   "duration": 3.0,
+   "text": "In the United States, that means AT&T and Verizon."
+  },
+  {
+   "start": 98.0,
+   "duration": 1.0,
+   "text": "In Europe, Vodafone."
+  },
+  {
+   "start": 99.0,
+   "duration": 2.0,
+   "text": "In Japan, Rakuten."
+  },
+  {
+   "start": 101.0,
+   "duration": 6.0,
+   "text": "Altogether, the company says it has more than 60 operator partners, covering over 3 billion subscribers."
+  },
+  {
+   "start": 107.0,
+   "duration": 2.0,
+   "text": "You would use the service through your own carrier."
+  },
+  {
+   "start": 109.0,
+   "duration": 3.0,
+   "text": "What makes the design different is size."
+  },
+  {
+   "start": 112.0,
+   "duration": 7.0,
+   "text": "The company's next generation satellites carry a flat antenna, called a phased array, of about 2,400 square feet."
+  },
+  {
+   "start": 119.0,
+   "duration": 4.0,
+   "text": "That is roughly the footprint of a big house, unfolded in space."
+  },
+  {
+   "start": 123.0,
+   "duration": 6.0,
+   "text": "A bigger antenna can pick up the faint signal from a small phone and send a stronger signal back."
+  },
+  {
+   "start": 129.0,
+   "duration": 2.0,
+   "text": "We will dig into why in a later video."
+  },
+  {
+   "start": 131.0,
+   "duration": 2.0,
+   "text": "Has it been shown to work?"
+  },
+  {
+   "start": 133.0,
+   "duration": 7.0,
+   "text": "The company made what it calls the first space-based voice call and video call to standard smartphones back in 2023."
+  },
+  {
+   "start": 140.0,
+   "duration": 6.0,
+   "text": "It has since reported speeds close to 100 megabits per second to an unmodified phone from its first generation satellites."
+  },
+  {
+   "start": 146.0,
+   "duration": 4.0,
+   "text": "Those are company-reported results, and the real test is service at scale."
+  },
+  {
+   "start": 150.0,
+   "duration": 2.0,
+   "text": "So where is this going?"
+  },
+  {
+   "start": 152.0,
+   "duration": 4.0,
+   "text": "The plan is to build and launch dozens of satellites, switch on service with carriers,"
+  },
+  {
+   "start": 156.0,
+   "duration": 4.0,
+   "text": "and grow from coverage that comes and goes to coverage that is continuous."
+  },
+  {
+   "start": 160.0,
+   "duration": 6.0,
+   "text": "The company has told investors it expects around 90 satellites to deliver continuous service across its target markets,"
+  },
+  {
+   "start": 166.0,
+   "duration": 4.0,
+   "text": "and it holds a United States authorization for up to 248."
+  },
+  {
+   "start": 170.0,
+   "duration": 2.0,
+   "text": "And it is not only about consumers."
+  },
+  {
+   "start": 172.0,
+   "duration": 4.0,
+   "text": "Emergency services, governments, and defense customers are a big part of the plan"
+  },
+  {
+   "start": 176.0,
+   "duration": 4.0,
+   "text": "because they need connectivity in exactly the places towers do not reach."
+  },
+  {
+   "start": 180.0,
+   "duration": 2.0,
+   "text": "Here is how to read the numbers behind the plan."
+  },
+  {
+   "start": 182.0,
+   "duration": 6.0,
+   "text": "The company reported a contracted revenue backlog of about $1.3 billion in mid-2026,"
+  },
+  {
+   "start": 188.0,
+   "duration": 3.0,
+   "text": "a mix of commercial agreements and government awards."
+  },
+  {
+   "start": 191.0,
+   "duration": 3.0,
+   "text": "In April 2026, the United States regulator, the FCC,"
+  },
+  {
+   "start": 194.0,
+   "duration": 5.0,
+   "text": "granted authorization for commercial service using up to 248 satellites."
+  },
+  {
+   "start": 199.0,
+   "duration": 4.0,
+   "text": "And the company says it holds about 3,900 patent and patent-pending claims"
+  },
+  {
+   "start": 203.0,
+   "duration": 3.0,
+   "text": "covering its antenna, chip, and network design."
+  },
+  {
+   "start": 206.0,
+   "duration": 2.0,
+   "text": "None of these numbers prove success on its own."
+  },
+  {
+   "start": 208.0,
+   "duration": 6.0,
+   "text": "A backlog is a promise to buy, not cash, and an authorization is permission, not a working network."
+  },
+  {
+   "start": 214.0,
+   "duration": 4.0,
+   "text": "But together, they show a company that has moved from an idea to a plan,"
+  },
+  {
+   "start": 218.0,
+   "duration": 3.0,
+   "text": "with contracts, licenses, and hardware behind it."
+  },
+  {
+   "start": 221.0,
+   "duration": 2.0,
+   "text": "So, in one sentence,"
+  },
+  {
+   "start": 223.0,
+   "duration": 4.0,
+   "text": "AST Space Mobile wants to turn the sky into a cell tower for the phone you already have."
+  },
+  {
+   "start": 227.0,
+   "duration": 1.0,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 228.0,
+   "duration": 4.0,
+   "text": "This was Episode 1 in the series AST Space Mobile Explained."
+  }
+ ]
+}

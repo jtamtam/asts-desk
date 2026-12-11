@@ -1,0 +1,239 @@
+{
+ "video_id": "7cXztO3FLIc",
+ "title": "[AST SpaceMobile Podcast] AST SpaceMobile Government Contracts: SHIELD, SDA and FirstNet | Space Connectivity Explained #18",
+ "url": "https://youtu.be/7cXztO3FLIc",
+ "auto_generated": true,
+ "transcribed_by": "openai whisper-1",
+ "segments": [
+  {
+   "start": 0.0,
+   "duration": 6.0,
+   "text": "This is Episode 18 in the series Space Connectivity Explained, Government and Defense Customers."
+  },
+  {
+   "start": 6.0,
+   "duration": 4.3,
+   "text": "When people think of satellite to phone service, they think of hikers and road trips,"
+  },
+  {
+   "start": 10.3,
+   "duration": 5.6,
+   "text": "but governments think of something else, communications that keep working when everything else fails."
+  },
+  {
+   "start": 15.9,
+   "duration": 5.06,
+   "text": "That is why defense and public safety have become an important part of AST's story."
+  },
+  {
+   "start": 20.96,
+   "duration": 1.64,
+   "text": "Let's begin with the money."
+  },
+  {
+   "start": 22.6,
+   "duration": 4.56,
+   "text": "AST reports that government awards total more than $125 million."
+  },
+  {
+   "start": 27.26,
+   "duration": 3.0,
+   "text": "That is small compared with the total plan, but it matters,"
+  },
+  {
+   "start": 30.26,
+   "duration": 4.1,
+   "text": "because governments are a customer who pays early and cares about reliability."
+  },
+  {
+   "start": 34.36,
+   "duration": 1.8,
+   "text": "Here are the main pieces."
+  },
+  {
+   "start": 36.16,
+   "duration": 5.4,
+   "text": "In June 2025, a demonstration in Hawaii with the name Fairwinds tested tactical network access"
+  },
+  {
+   "start": 41.56,
+   "duration": 3.8,
+   "text": "for the United States Navy, Marine Corps, Army, and Space Command."
+  },
+  {
+   "start": 45.36,
+   "duration": 4.6,
+   "text": "Soldiers used a standard tactical application over a satellite link to a regular device."
+  },
+  {
+   "start": 49.96,
+   "duration": 6.6,
+   "text": "In February 2025, the Space Development Agency awarded about $43 million through a prime contractor."
+  },
+  {
+   "start": 56.56,
+   "duration": 5.6,
+   "text": "In February 2026, there was a $30 million prime contract under a program called Halo Europa,"
+  },
+  {
+   "start": 62.16,
+   "duration": 3.3,
+   "text": "with demonstrations due by December 2027."
+  },
+  {
+   "start": 65.46,
+   "duration": 5.9,
+   "text": "Then comes the big headline, the Missile Defense Agency's SHIELD program in January 2026."
+  },
+  {
+   "start": 71.36,
+   "duration": 3.0,
+   "text": "AST secured a position as a prime contractor."
+  },
+  {
+   "start": 74.36,
+   "duration": 4.9,
+   "text": "SHIELD has a shared ceiling of $151 billion through 2035."
+  },
+  {
+   "start": 79.26,
+   "duration": 1.2,
+   "text": "Be careful with that number."
+  },
+  {
+   "start": 80.46,
+   "duration": 4.4,
+   "text": "A ceiling is the maximum the whole program could spend, shared among many companies."
+  },
+  {
+   "start": 84.86,
+   "duration": 2.9,
+   "text": "At the time of award, no money was committed to AST."
+  },
+  {
+   "start": 87.76,
+   "duration": 2.8,
+   "text": "It is a hunting license, not a paycheck."
+  },
+  {
+   "start": 90.56,
+   "duration": 3.3,
+   "text": "Another interesting mention is positioning, navigation, and timing."
+  },
+  {
+   "start": 93.86,
+   "duration": 4.0,
+   "text": "AST's own wording says it can offer dedicated secure frequency partitions"
+  },
+  {
+   "start": 97.86,
+   "duration": 2.1,
+   "text": "and alternative secure data routes."
+  },
+  {
+   "start": 99.96,
+   "duration": 4.3,
+   "text": "The company has not published details, and it is not a claim that it replaces GPS."
+  },
+  {
+   "start": 104.26,
+   "duration": 2.2,
+   "text": "Be careful with that."
+  },
+  {
+   "start": 106.46,
+   "duration": 1.5,
+   "text": "Now public safety."
+  },
+  {
+   "start": 107.96,
+   "duration": 5.0,
+   "text": "AT&T's FirstNet network, built for first responders, is working with AST."
+  },
+  {
+   "start": 112.96,
+   "duration": 2.1,
+   "text": "A FirstNet executive was quoted saying,"
+  },
+  {
+   "start": 115.06,
+   "duration": 2.5,
+   "text": "emergencies do not have a zip code."
+  },
+  {
+   "start": 117.56,
+   "duration": 5.1,
+   "text": "Several agencies, including state police and the Border Patrol, have taken part in tests."
+  },
+  {
+   "start": 122.66,
+   "duration": 3.5,
+   "text": "Texas, Colorado, and others are named in reports."
+  },
+  {
+   "start": 126.16,
+   "duration": 1.9,
+   "text": "Why are governments interested?"
+  },
+  {
+   "start": 128.06,
+   "duration": 4.5,
+   "text": "Because satellites do not depend on local towers, and they cover oceans and borders."
+  },
+  {
+   "start": 132.56,
+   "duration": 5.6,
+   "text": "After fires and storms, a satellite link can give responders a way to reach each other and the public."
+  },
+  {
+   "start": 138.16,
+   "duration": 1.3,
+   "text": "What are the risks?"
+  },
+  {
+   "start": 139.46,
+   "duration": 3.9,
+   "text": "Government contracts can be small at first, delayed, or canceled."
+  },
+  {
+   "start": 143.36,
+   "duration": 4.8,
+   "text": "Security requirements are strict, and ceilings are not revenue."
+  },
+  {
+   "start": 148.16,
+   "duration": 1.4,
+   "text": "What should you watch?"
+  },
+  {
+   "start": 149.56,
+   "duration": 3.9,
+   "text": "Actual funded task orders, whether demos turn into operations,"
+  },
+  {
+   "start": 153.46,
+   "duration": 2.7,
+   "text": "and how the company reports government revenue."
+  },
+  {
+   "start": 156.16,
+   "duration": 4.5,
+   "text": "The key idea, government work adds credibility and some early revenue,"
+  },
+  {
+   "start": 160.66,
+   "duration": 4.8,
+   "text": "but always ask the difference between a ceiling, a demo, and a paid contract."
+  },
+  {
+   "start": 165.46,
+   "duration": 0.9,
+   "text": "Thanks for watching."
+  },
+  {
+   "start": 166.36,
+   "duration": 3.3,
+   "text": "This was Episode 18 in the series, Space Connectivity Explained."
+  }
+ ]
+}
