@@ -14,6 +14,7 @@ The 15 graded questions and their expected answers are in [`questions.json`](que
 | 1 | [run-20261211-1630](reports/run-20261211-1630.md) | 14/15 | 4/5 | 1 | never |
 | 2 | [run-20261211-1844](reports/run-20261211-1844.md) | 15/15 | 4/5 | 0 | never |
 | 3 | [run-20261211-1951](reports/run-20261211-1951.md) | 14/15 | 4/5 | 1 | never |
+| 4 | [run-20261211-2008](reports/run-20261211-2008.md) | 15/15 | 4/5 | 0 | never |
 
 Each report ends with a summary of what changed between runs and why.
 
